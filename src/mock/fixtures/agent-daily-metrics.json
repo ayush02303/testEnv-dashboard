@@ -1,0 +1,6554 @@
+[
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-04-16",
+    "accuracy": 0.803,
+    "averageConfidence": 0.841,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-04-17",
+    "accuracy": 0.867,
+    "averageConfidence": 0.869,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-04-18",
+    "accuracy": 0.799,
+    "averageConfidence": 0.853,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-04-19",
+    "accuracy": 0.738,
+    "averageConfidence": 0.807,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-04-20",
+    "accuracy": 0.621,
+    "averageConfidence": 0.694,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-04-21",
+    "accuracy": 0.674,
+    "averageConfidence": 0.712,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-04-22",
+    "accuracy": 0.774,
+    "averageConfidence": 0.827,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-04-23",
+    "accuracy": 0.503,
+    "averageConfidence": 0.579,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-04-24",
+    "accuracy": 0.71,
+    "averageConfidence": 0.738,
+    "throughput": 5,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-04-25",
+    "accuracy": 0.618,
+    "averageConfidence": 0.63,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-04-26",
+    "accuracy": 0.846,
+    "averageConfidence": 0.907,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-04-27",
+    "accuracy": 0.557,
+    "averageConfidence": 0.592,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-04-28",
+    "accuracy": 0.821,
+    "averageConfidence": 0.83,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-04-29",
+    "accuracy": 0.899,
+    "averageConfidence": 0.904,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-04-30",
+    "accuracy": 0.792,
+    "averageConfidence": 0.807,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-01",
+    "accuracy": 0.718,
+    "averageConfidence": 0.794,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-02",
+    "accuracy": 0.733,
+    "averageConfidence": 0.753,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-03",
+    "accuracy": 0.553,
+    "averageConfidence": 0.584,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-04",
+    "accuracy": 0.856,
+    "averageConfidence": 0.908,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-05",
+    "accuracy": 0.72,
+    "averageConfidence": 0.721,
+    "throughput": 5,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-06",
+    "accuracy": 0.833,
+    "averageConfidence": 0.867,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-07",
+    "accuracy": 0.863,
+    "averageConfidence": 0.891,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-08",
+    "accuracy": 0.83,
+    "averageConfidence": 0.907,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-09",
+    "accuracy": 0.774,
+    "averageConfidence": 0.782,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-10",
+    "accuracy": 0.612,
+    "averageConfidence": 0.687,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-11",
+    "accuracy": 0.873,
+    "averageConfidence": 0.883,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-12",
+    "accuracy": 0.739,
+    "averageConfidence": 0.788,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-13",
+    "accuracy": 0.744,
+    "averageConfidence": 0.767,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-14",
+    "accuracy": 0.801,
+    "averageConfidence": 0.809,
+    "throughput": 9,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-15",
+    "accuracy": 0.61,
+    "averageConfidence": 0.655,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-16",
+    "accuracy": 0.887,
+    "averageConfidence": 0.92,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-17",
+    "accuracy": 0.885,
+    "averageConfidence": 0.899,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-18",
+    "accuracy": 0.779,
+    "averageConfidence": 0.828,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-19",
+    "accuracy": 0.749,
+    "averageConfidence": 0.784,
+    "throughput": 6,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-20",
+    "accuracy": 0.783,
+    "averageConfidence": 0.805,
+    "throughput": 7,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-21",
+    "accuracy": 0.5,
+    "averageConfidence": 0.553,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-22",
+    "accuracy": 0.753,
+    "averageConfidence": 0.792,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-23",
+    "accuracy": 0.874,
+    "averageConfidence": 0.901,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-24",
+    "accuracy": 0.519,
+    "averageConfidence": 0.597,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-25",
+    "accuracy": 0.622,
+    "averageConfidence": 0.675,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-26",
+    "accuracy": 0.825,
+    "averageConfidence": 0.85,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-27",
+    "accuracy": 0.697,
+    "averageConfidence": 0.736,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-28",
+    "accuracy": 0.604,
+    "averageConfidence": 0.628,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-29",
+    "accuracy": 0.634,
+    "averageConfidence": 0.662,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-30",
+    "accuracy": 0.74,
+    "averageConfidence": 0.786,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-31",
+    "accuracy": 0.65,
+    "averageConfidence": 0.68,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-01",
+    "accuracy": 0.621,
+    "averageConfidence": 0.652,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-02",
+    "accuracy": 0.781,
+    "averageConfidence": 0.792,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-03",
+    "accuracy": 0.7,
+    "averageConfidence": 0.708,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-04",
+    "accuracy": 0.635,
+    "averageConfidence": 0.685,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-05",
+    "accuracy": 0.63,
+    "averageConfidence": 0.709,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-06",
+    "accuracy": 0.731,
+    "averageConfidence": 0.733,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-07",
+    "accuracy": 0.751,
+    "averageConfidence": 0.754,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-08",
+    "accuracy": 0.721,
+    "averageConfidence": 0.786,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-09",
+    "accuracy": 0.767,
+    "averageConfidence": 0.839,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-10",
+    "accuracy": 0.875,
+    "averageConfidence": 0.901,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-11",
+    "accuracy": 0.558,
+    "averageConfidence": 0.596,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-12",
+    "accuracy": 0.78,
+    "averageConfidence": 0.825,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-13",
+    "accuracy": 0.744,
+    "averageConfidence": 0.793,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-14",
+    "accuracy": 0.564,
+    "averageConfidence": 0.626,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-15",
+    "accuracy": 0.731,
+    "averageConfidence": 0.785,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-16",
+    "accuracy": 0.74,
+    "averageConfidence": 0.752,
+    "throughput": 5,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-17",
+    "accuracy": 0.727,
+    "averageConfidence": 0.786,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-18",
+    "accuracy": 0.759,
+    "averageConfidence": 0.781,
+    "throughput": 5,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-19",
+    "accuracy": 0.759,
+    "averageConfidence": 0.784,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-20",
+    "accuracy": 0.894,
+    "averageConfidence": 0.941,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-21",
+    "accuracy": 0.738,
+    "averageConfidence": 0.799,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-22",
+    "accuracy": 0.81,
+    "averageConfidence": 0.862,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-23",
+    "accuracy": 0.73,
+    "averageConfidence": 0.785,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-24",
+    "accuracy": 0.636,
+    "averageConfidence": 0.698,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-25",
+    "accuracy": 0.851,
+    "averageConfidence": 0.924,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-26",
+    "accuracy": 0.767,
+    "averageConfidence": 0.835,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-27",
+    "accuracy": 0.794,
+    "averageConfidence": 0.818,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-28",
+    "accuracy": 0.783,
+    "averageConfidence": 0.845,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-29",
+    "accuracy": 0.559,
+    "averageConfidence": 0.597,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-30",
+    "accuracy": 0.736,
+    "averageConfidence": 0.805,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-07-01",
+    "accuracy": 0.894,
+    "averageConfidence": 0.937,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-07-02",
+    "accuracy": 0.579,
+    "averageConfidence": 0.59,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-07-03",
+    "accuracy": 0.748,
+    "averageConfidence": 0.82,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-07-04",
+    "accuracy": 0.782,
+    "averageConfidence": 0.824,
+    "throughput": 6,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-07-05",
+    "accuracy": 0.787,
+    "averageConfidence": 0.804,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-07-06",
+    "accuracy": 0.736,
+    "averageConfidence": 0.757,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-07-07",
+    "accuracy": 0.69,
+    "averageConfidence": 0.748,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-07-08",
+    "accuracy": 0.73,
+    "averageConfidence": 0.791,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-07-09",
+    "accuracy": 0.708,
+    "averageConfidence": 0.726,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-07-10",
+    "accuracy": 0.815,
+    "averageConfidence": 0.827,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-07-11",
+    "accuracy": 0.752,
+    "averageConfidence": 0.799,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-07-12",
+    "accuracy": 0.801,
+    "averageConfidence": 0.838,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-07-13",
+    "accuracy": 0.72,
+    "averageConfidence": 0.766,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-07-14",
+    "accuracy": 0.982,
+    "averageConfidence": 0.99,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-07-15",
+    "accuracy": 0.882,
+    "averageConfidence": 0.89,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-04-16",
+    "accuracy": 0.544,
+    "averageConfidence": 0.588,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-04-17",
+    "accuracy": 0.829,
+    "averageConfidence": 0.842,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-04-18",
+    "accuracy": 0.711,
+    "averageConfidence": 0.723,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-04-19",
+    "accuracy": 0.737,
+    "averageConfidence": 0.792,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-04-20",
+    "accuracy": 0.793,
+    "averageConfidence": 0.868,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-04-21",
+    "accuracy": 0.766,
+    "averageConfidence": 0.83,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-04-22",
+    "accuracy": 0.796,
+    "averageConfidence": 0.823,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-04-23",
+    "accuracy": 0.734,
+    "averageConfidence": 0.749,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-04-24",
+    "accuracy": 0.659,
+    "averageConfidence": 0.734,
+    "throughput": 5,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-04-25",
+    "accuracy": 0.715,
+    "averageConfidence": 0.765,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-04-26",
+    "accuracy": 0.881,
+    "averageConfidence": 0.931,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-04-27",
+    "accuracy": 0.85,
+    "averageConfidence": 0.914,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-04-28",
+    "accuracy": 0.689,
+    "averageConfidence": 0.749,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-04-29",
+    "accuracy": 0.718,
+    "averageConfidence": 0.786,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-04-30",
+    "accuracy": 0.738,
+    "averageConfidence": 0.759,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-01",
+    "accuracy": 0.748,
+    "averageConfidence": 0.815,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-02",
+    "accuracy": 0.764,
+    "averageConfidence": 0.799,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-03",
+    "accuracy": 0.967,
+    "averageConfidence": 0.98,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-04",
+    "accuracy": 0.766,
+    "averageConfidence": 0.772,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-05",
+    "accuracy": 0.795,
+    "averageConfidence": 0.81,
+    "throughput": 5,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-06",
+    "accuracy": 0.678,
+    "averageConfidence": 0.744,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-07",
+    "accuracy": 0.923,
+    "averageConfidence": 0.957,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-08",
+    "accuracy": 0.773,
+    "averageConfidence": 0.783,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-09",
+    "accuracy": 0.818,
+    "averageConfidence": 0.862,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-10",
+    "accuracy": 0.746,
+    "averageConfidence": 0.774,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-11",
+    "accuracy": 0.819,
+    "averageConfidence": 0.843,
+    "throughput": 3,
+    "failureCount": 1,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-12",
+    "accuracy": 0.782,
+    "averageConfidence": 0.827,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-13",
+    "accuracy": 0.686,
+    "averageConfidence": 0.751,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-14",
+    "accuracy": 0.621,
+    "averageConfidence": 0.68,
+    "throughput": 9,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-15",
+    "accuracy": 0.805,
+    "averageConfidence": 0.822,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-16",
+    "accuracy": 0.769,
+    "averageConfidence": 0.776,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-17",
+    "accuracy": 0.766,
+    "averageConfidence": 0.834,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-18",
+    "accuracy": 0.718,
+    "averageConfidence": 0.744,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-19",
+    "accuracy": 0.637,
+    "averageConfidence": 0.706,
+    "throughput": 5,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-20",
+    "accuracy": 0.693,
+    "averageConfidence": 0.759,
+    "throughput": 7,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-21",
+    "accuracy": 0.788,
+    "averageConfidence": 0.789,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-22",
+    "accuracy": 0.863,
+    "averageConfidence": 0.874,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-23",
+    "accuracy": 0.841,
+    "averageConfidence": 0.906,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-24",
+    "accuracy": 0.812,
+    "averageConfidence": 0.867,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-25",
+    "accuracy": 0.63,
+    "averageConfidence": 0.696,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-26",
+    "accuracy": 0.804,
+    "averageConfidence": 0.813,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-27",
+    "accuracy": 0.725,
+    "averageConfidence": 0.728,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-28",
+    "accuracy": 0.601,
+    "averageConfidence": 0.619,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-29",
+    "accuracy": 0.772,
+    "averageConfidence": 0.784,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-30",
+    "accuracy": 0.746,
+    "averageConfidence": 0.779,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-31",
+    "accuracy": 0.582,
+    "averageConfidence": 0.645,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-01",
+    "accuracy": 0.67,
+    "averageConfidence": 0.672,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-02",
+    "accuracy": 0.845,
+    "averageConfidence": 0.894,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-03",
+    "accuracy": 0.683,
+    "averageConfidence": 0.711,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-04",
+    "accuracy": 0.647,
+    "averageConfidence": 0.649,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-05",
+    "accuracy": 0.852,
+    "averageConfidence": 0.873,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-06",
+    "accuracy": 0.647,
+    "averageConfidence": 0.679,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-07",
+    "accuracy": 0.943,
+    "averageConfidence": 0.965,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-08",
+    "accuracy": 0.645,
+    "averageConfidence": 0.659,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-09",
+    "accuracy": 0.533,
+    "averageConfidence": 0.555,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-10",
+    "accuracy": 0.717,
+    "averageConfidence": 0.785,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-11",
+    "accuracy": 0.873,
+    "averageConfidence": 0.896,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-12",
+    "accuracy": 0.561,
+    "averageConfidence": 0.603,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-13",
+    "accuracy": 0.599,
+    "averageConfidence": 0.676,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-14",
+    "accuracy": 0.64,
+    "averageConfidence": 0.653,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-15",
+    "accuracy": 0.74,
+    "averageConfidence": 0.756,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-16",
+    "accuracy": 0.757,
+    "averageConfidence": 0.774,
+    "throughput": 5,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-17",
+    "accuracy": 0.754,
+    "averageConfidence": 0.769,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-18",
+    "accuracy": 0.836,
+    "averageConfidence": 0.884,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-19",
+    "accuracy": 0.826,
+    "averageConfidence": 0.893,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-20",
+    "accuracy": 0.556,
+    "averageConfidence": 0.621,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-21",
+    "accuracy": 0.717,
+    "averageConfidence": 0.756,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-22",
+    "accuracy": 0.588,
+    "averageConfidence": 0.646,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-23",
+    "accuracy": 0.734,
+    "averageConfidence": 0.746,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-24",
+    "accuracy": 0.721,
+    "averageConfidence": 0.781,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-25",
+    "accuracy": 0.613,
+    "averageConfidence": 0.69,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-26",
+    "accuracy": 0.739,
+    "averageConfidence": 0.786,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-27",
+    "accuracy": 0.755,
+    "averageConfidence": 0.775,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-28",
+    "accuracy": 0.685,
+    "averageConfidence": 0.74,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-29",
+    "accuracy": 0.662,
+    "averageConfidence": 0.681,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-30",
+    "accuracy": 0.761,
+    "averageConfidence": 0.804,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-07-01",
+    "accuracy": 0.574,
+    "averageConfidence": 0.588,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-07-02",
+    "accuracy": 0.668,
+    "averageConfidence": 0.728,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-07-03",
+    "accuracy": 0.832,
+    "averageConfidence": 0.899,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-07-04",
+    "accuracy": 0.751,
+    "averageConfidence": 0.765,
+    "throughput": 6,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-07-05",
+    "accuracy": 0.789,
+    "averageConfidence": 0.831,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-07-06",
+    "accuracy": 0.656,
+    "averageConfidence": 0.678,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-07-07",
+    "accuracy": 0.958,
+    "averageConfidence": 0.964,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-07-08",
+    "accuracy": 0.736,
+    "averageConfidence": 0.794,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-07-09",
+    "accuracy": 0.798,
+    "averageConfidence": 0.853,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-07-10",
+    "accuracy": 0.752,
+    "averageConfidence": 0.826,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-07-11",
+    "accuracy": 0.733,
+    "averageConfidence": 0.81,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-07-12",
+    "accuracy": 0.784,
+    "averageConfidence": 0.795,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-07-13",
+    "accuracy": 0.795,
+    "averageConfidence": 0.845,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-07-14",
+    "accuracy": 0.908,
+    "averageConfidence": 0.945,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-07-15",
+    "accuracy": 0.877,
+    "averageConfidence": 0.894,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-04-16",
+    "accuracy": 0.647,
+    "averageConfidence": 0.68,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-04-17",
+    "accuracy": 0.84,
+    "averageConfidence": 0.904,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-04-18",
+    "accuracy": 0.624,
+    "averageConfidence": 0.668,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-04-19",
+    "accuracy": 0.642,
+    "averageConfidence": 0.706,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-04-20",
+    "accuracy": 0.766,
+    "averageConfidence": 0.823,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-04-21",
+    "accuracy": 0.826,
+    "averageConfidence": 0.84,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-04-22",
+    "accuracy": 0.83,
+    "averageConfidence": 0.9,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-04-23",
+    "accuracy": 0.531,
+    "averageConfidence": 0.569,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-04-24",
+    "accuracy": 0.605,
+    "averageConfidence": 0.613,
+    "throughput": 5,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-04-25",
+    "accuracy": 0.684,
+    "averageConfidence": 0.718,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-04-26",
+    "accuracy": 0.575,
+    "averageConfidence": 0.578,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-04-27",
+    "accuracy": 0.649,
+    "averageConfidence": 0.662,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-04-28",
+    "accuracy": 0.732,
+    "averageConfidence": 0.784,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-04-29",
+    "accuracy": 0.722,
+    "averageConfidence": 0.801,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-04-30",
+    "accuracy": 0.893,
+    "averageConfidence": 0.923,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-01",
+    "accuracy": 0.838,
+    "averageConfidence": 0.855,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-02",
+    "accuracy": 0.655,
+    "averageConfidence": 0.727,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-03",
+    "accuracy": 0.881,
+    "averageConfidence": 0.917,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-04",
+    "accuracy": 0.762,
+    "averageConfidence": 0.841,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-05",
+    "accuracy": 0.617,
+    "averageConfidence": 0.674,
+    "throughput": 5,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-06",
+    "accuracy": 0.79,
+    "averageConfidence": 0.841,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-07",
+    "accuracy": 0.737,
+    "averageConfidence": 0.795,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-08",
+    "accuracy": 0.75,
+    "averageConfidence": 0.769,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-09",
+    "accuracy": 0.615,
+    "averageConfidence": 0.647,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-10",
+    "accuracy": 0.605,
+    "averageConfidence": 0.659,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-11",
+    "accuracy": 0.71,
+    "averageConfidence": 0.786,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-12",
+    "accuracy": 0.818,
+    "averageConfidence": 0.853,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-13",
+    "accuracy": 0.686,
+    "averageConfidence": 0.747,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-14",
+    "accuracy": 0.678,
+    "averageConfidence": 0.715,
+    "throughput": 9,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-15",
+    "accuracy": 0.53,
+    "averageConfidence": 0.581,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-16",
+    "accuracy": 0.662,
+    "averageConfidence": 0.715,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-17",
+    "accuracy": 0.751,
+    "averageConfidence": 0.795,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-18",
+    "accuracy": 0.77,
+    "averageConfidence": 0.825,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-19",
+    "accuracy": 0.672,
+    "averageConfidence": 0.688,
+    "throughput": 5,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-20",
+    "accuracy": 0.737,
+    "averageConfidence": 0.755,
+    "throughput": 7,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-21",
+    "accuracy": 0.914,
+    "averageConfidence": 0.942,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-22",
+    "accuracy": 0.791,
+    "averageConfidence": 0.866,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-23",
+    "accuracy": 0.855,
+    "averageConfidence": 0.917,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-24",
+    "accuracy": 0.82,
+    "averageConfidence": 0.84,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-25",
+    "accuracy": 0.742,
+    "averageConfidence": 0.796,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-26",
+    "accuracy": 0.907,
+    "averageConfidence": 0.975,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-27",
+    "accuracy": 0.748,
+    "averageConfidence": 0.792,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-28",
+    "accuracy": 0.752,
+    "averageConfidence": 0.756,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-29",
+    "accuracy": 0.689,
+    "averageConfidence": 0.7,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-30",
+    "accuracy": 0.758,
+    "averageConfidence": 0.762,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-31",
+    "accuracy": 0.738,
+    "averageConfidence": 0.749,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-01",
+    "accuracy": 0.587,
+    "averageConfidence": 0.648,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-02",
+    "accuracy": 0.781,
+    "averageConfidence": 0.855,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-03",
+    "accuracy": 0.64,
+    "averageConfidence": 0.651,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-04",
+    "accuracy": 0.729,
+    "averageConfidence": 0.794,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-05",
+    "accuracy": 0.833,
+    "averageConfidence": 0.885,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-06",
+    "accuracy": 0.654,
+    "averageConfidence": 0.732,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-07",
+    "accuracy": 0.972,
+    "averageConfidence": 0.981,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-08",
+    "accuracy": 0.711,
+    "averageConfidence": 0.762,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-09",
+    "accuracy": 0.848,
+    "averageConfidence": 0.88,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-10",
+    "accuracy": 0.798,
+    "averageConfidence": 0.85,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-11",
+    "accuracy": 0.728,
+    "averageConfidence": 0.773,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-12",
+    "accuracy": 0.84,
+    "averageConfidence": 0.88,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-13",
+    "accuracy": 0.784,
+    "averageConfidence": 0.794,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-14",
+    "accuracy": 0.787,
+    "averageConfidence": 0.84,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-15",
+    "accuracy": 0.74,
+    "averageConfidence": 0.765,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-16",
+    "accuracy": 0.837,
+    "averageConfidence": 0.873,
+    "throughput": 5,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-17",
+    "accuracy": 0.731,
+    "averageConfidence": 0.792,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-18",
+    "accuracy": 0.616,
+    "averageConfidence": 0.635,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-19",
+    "accuracy": 0.927,
+    "averageConfidence": 0.928,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-20",
+    "accuracy": 0.761,
+    "averageConfidence": 0.791,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-21",
+    "accuracy": 0.845,
+    "averageConfidence": 0.899,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-22",
+    "accuracy": 0.688,
+    "averageConfidence": 0.759,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-23",
+    "accuracy": 0.745,
+    "averageConfidence": 0.779,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-24",
+    "accuracy": 0.65,
+    "averageConfidence": 0.694,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-25",
+    "accuracy": 0.736,
+    "averageConfidence": 0.762,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-26",
+    "accuracy": 0.715,
+    "averageConfidence": 0.782,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-27",
+    "accuracy": 0.748,
+    "averageConfidence": 0.806,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-28",
+    "accuracy": 0.664,
+    "averageConfidence": 0.726,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-29",
+    "accuracy": 0.796,
+    "averageConfidence": 0.799,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-30",
+    "accuracy": 0.672,
+    "averageConfidence": 0.708,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-07-01",
+    "accuracy": 0.756,
+    "averageConfidence": 0.794,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-07-02",
+    "accuracy": 0.841,
+    "averageConfidence": 0.92,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-07-03",
+    "accuracy": 0.854,
+    "averageConfidence": 0.855,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-07-04",
+    "accuracy": 0.668,
+    "averageConfidence": 0.72,
+    "throughput": 6,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-07-05",
+    "accuracy": 0.717,
+    "averageConfidence": 0.747,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-07-06",
+    "accuracy": 0.781,
+    "averageConfidence": 0.809,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-07-07",
+    "accuracy": 0.79,
+    "averageConfidence": 0.815,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-07-08",
+    "accuracy": 0.764,
+    "averageConfidence": 0.814,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-07-09",
+    "accuracy": 0.595,
+    "averageConfidence": 0.658,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-07-10",
+    "accuracy": 0.564,
+    "averageConfidence": 0.641,
+    "throughput": 2,
+    "failureCount": 1,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-07-11",
+    "accuracy": 0.729,
+    "averageConfidence": 0.786,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-07-12",
+    "accuracy": 0.753,
+    "averageConfidence": 0.818,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-07-13",
+    "accuracy": 0.746,
+    "averageConfidence": 0.816,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-07-14",
+    "accuracy": 0.584,
+    "averageConfidence": 0.65,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-07-15",
+    "accuracy": 0.873,
+    "averageConfidence": 0.882,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-04-16",
+    "accuracy": 0.72,
+    "averageConfidence": 0.793,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-04-17",
+    "accuracy": 0.893,
+    "averageConfidence": 0.897,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-04-18",
+    "accuracy": 0.653,
+    "averageConfidence": 0.7,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-04-19",
+    "accuracy": 0.685,
+    "averageConfidence": 0.75,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-04-20",
+    "accuracy": 0.826,
+    "averageConfidence": 0.837,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-04-21",
+    "accuracy": 0.682,
+    "averageConfidence": 0.707,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-04-22",
+    "accuracy": 0.717,
+    "averageConfidence": 0.759,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-04-23",
+    "accuracy": 0.607,
+    "averageConfidence": 0.676,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-04-24",
+    "accuracy": 0.79,
+    "averageConfidence": 0.802,
+    "throughput": 5,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-04-25",
+    "accuracy": 0.644,
+    "averageConfidence": 0.684,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-04-26",
+    "accuracy": 0.962,
+    "averageConfidence": 0.969,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-04-27",
+    "accuracy": 0.872,
+    "averageConfidence": 0.925,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-04-28",
+    "accuracy": 0.695,
+    "averageConfidence": 0.709,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-04-29",
+    "accuracy": 0.837,
+    "averageConfidence": 0.901,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-04-30",
+    "accuracy": 0.723,
+    "averageConfidence": 0.727,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-01",
+    "accuracy": 0.817,
+    "averageConfidence": 0.868,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-02",
+    "accuracy": 0.791,
+    "averageConfidence": 0.802,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-03",
+    "accuracy": 0.718,
+    "averageConfidence": 0.778,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-04",
+    "accuracy": 0.741,
+    "averageConfidence": 0.762,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-05",
+    "accuracy": 0.668,
+    "averageConfidence": 0.719,
+    "throughput": 5,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-06",
+    "accuracy": 0.559,
+    "averageConfidence": 0.589,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-07",
+    "accuracy": 0.623,
+    "averageConfidence": 0.642,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-08",
+    "accuracy": 0.707,
+    "averageConfidence": 0.776,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-09",
+    "accuracy": 0.766,
+    "averageConfidence": 0.797,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-10",
+    "accuracy": 0.74,
+    "averageConfidence": 0.791,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-11",
+    "accuracy": 0.676,
+    "averageConfidence": 0.708,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-12",
+    "accuracy": 0.825,
+    "averageConfidence": 0.827,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-13",
+    "accuracy": 0.735,
+    "averageConfidence": 0.77,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-14",
+    "accuracy": 0.747,
+    "averageConfidence": 0.786,
+    "throughput": 9,
+    "failureCount": 1,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-15",
+    "accuracy": 0.794,
+    "averageConfidence": 0.806,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-16",
+    "accuracy": 0.867,
+    "averageConfidence": 0.907,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-17",
+    "accuracy": 0.781,
+    "averageConfidence": 0.852,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-18",
+    "accuracy": 0.761,
+    "averageConfidence": 0.776,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-19",
+    "accuracy": 0.851,
+    "averageConfidence": 0.868,
+    "throughput": 5,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-20",
+    "accuracy": 0.762,
+    "averageConfidence": 0.794,
+    "throughput": 7,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-21",
+    "accuracy": 0.879,
+    "averageConfidence": 0.903,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-22",
+    "accuracy": 0.779,
+    "averageConfidence": 0.788,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-23",
+    "accuracy": 0.879,
+    "averageConfidence": 0.884,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-24",
+    "accuracy": 0.753,
+    "averageConfidence": 0.767,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-25",
+    "accuracy": 0.64,
+    "averageConfidence": 0.715,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-26",
+    "accuracy": 0.587,
+    "averageConfidence": 0.619,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-27",
+    "accuracy": 0.759,
+    "averageConfidence": 0.798,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-28",
+    "accuracy": 0.654,
+    "averageConfidence": 0.672,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-29",
+    "accuracy": 0.733,
+    "averageConfidence": 0.772,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-30",
+    "accuracy": 0.818,
+    "averageConfidence": 0.836,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-31",
+    "accuracy": 0.705,
+    "averageConfidence": 0.731,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-01",
+    "accuracy": 0.751,
+    "averageConfidence": 0.807,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-02",
+    "accuracy": 0.794,
+    "averageConfidence": 0.824,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-03",
+    "accuracy": 0.743,
+    "averageConfidence": 0.796,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-04",
+    "accuracy": 0.781,
+    "averageConfidence": 0.821,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-05",
+    "accuracy": 0.767,
+    "averageConfidence": 0.783,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-06",
+    "accuracy": 0.711,
+    "averageConfidence": 0.753,
+    "throughput": 2,
+    "failureCount": 1,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-07",
+    "accuracy": 0.883,
+    "averageConfidence": 0.954,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-08",
+    "accuracy": 0.818,
+    "averageConfidence": 0.819,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-09",
+    "accuracy": 0.756,
+    "averageConfidence": 0.805,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-10",
+    "accuracy": 0.789,
+    "averageConfidence": 0.799,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-11",
+    "accuracy": 0.814,
+    "averageConfidence": 0.822,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-12",
+    "accuracy": 0.633,
+    "averageConfidence": 0.69,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-13",
+    "accuracy": 0.739,
+    "averageConfidence": 0.783,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-14",
+    "accuracy": 0.875,
+    "averageConfidence": 0.948,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-15",
+    "accuracy": 0.854,
+    "averageConfidence": 0.86,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-16",
+    "accuracy": 0.708,
+    "averageConfidence": 0.764,
+    "throughput": 5,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-17",
+    "accuracy": 0.72,
+    "averageConfidence": 0.787,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-18",
+    "accuracy": 0.797,
+    "averageConfidence": 0.826,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-19",
+    "accuracy": 0.926,
+    "averageConfidence": 0.952,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-20",
+    "accuracy": 0.703,
+    "averageConfidence": 0.756,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-21",
+    "accuracy": 0.716,
+    "averageConfidence": 0.764,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-22",
+    "accuracy": 0.72,
+    "averageConfidence": 0.782,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-23",
+    "accuracy": 0.861,
+    "averageConfidence": 0.907,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-24",
+    "accuracy": 0.732,
+    "averageConfidence": 0.785,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-25",
+    "accuracy": 0.743,
+    "averageConfidence": 0.744,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-26",
+    "accuracy": 0.843,
+    "averageConfidence": 0.852,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-27",
+    "accuracy": 0.815,
+    "averageConfidence": 0.841,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-28",
+    "accuracy": 0.571,
+    "averageConfidence": 0.639,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-29",
+    "accuracy": 0.832,
+    "averageConfidence": 0.905,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-30",
+    "accuracy": 0.613,
+    "averageConfidence": 0.651,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-07-01",
+    "accuracy": 0.896,
+    "averageConfidence": 0.939,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-07-02",
+    "accuracy": 0.655,
+    "averageConfidence": 0.699,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-07-03",
+    "accuracy": 0.638,
+    "averageConfidence": 0.651,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-07-04",
+    "accuracy": 0.813,
+    "averageConfidence": 0.82,
+    "throughput": 6,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-07-05",
+    "accuracy": 0.689,
+    "averageConfidence": 0.759,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-07-06",
+    "accuracy": 0.813,
+    "averageConfidence": 0.871,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-07-07",
+    "accuracy": 0.923,
+    "averageConfidence": 0.948,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-07-08",
+    "accuracy": 0.654,
+    "averageConfidence": 0.733,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-07-09",
+    "accuracy": 0.853,
+    "averageConfidence": 0.92,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-07-10",
+    "accuracy": 0.828,
+    "averageConfidence": 0.882,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-07-11",
+    "accuracy": 0.732,
+    "averageConfidence": 0.771,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-07-12",
+    "accuracy": 0.856,
+    "averageConfidence": 0.861,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-07-13",
+    "accuracy": 0.915,
+    "averageConfidence": 0.918,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-07-14",
+    "accuracy": 0.743,
+    "averageConfidence": 0.818,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-07-15",
+    "accuracy": 0.796,
+    "averageConfidence": 0.874,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-04-16",
+    "accuracy": 0.625,
+    "averageConfidence": 0.685,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 4
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-04-17",
+    "accuracy": 0.887,
+    "averageConfidence": 0.897,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-04-18",
+    "accuracy": 0.679,
+    "averageConfidence": 0.698,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 2
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-04-19",
+    "accuracy": 0.819,
+    "averageConfidence": 0.876,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 2
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-04-20",
+    "accuracy": 0.69,
+    "averageConfidence": 0.755,
+    "throughput": 2,
+    "failureCount": 1,
+    "editCount": 3
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-04-21",
+    "accuracy": 0.787,
+    "averageConfidence": 0.856,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 6
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-04-22",
+    "accuracy": 0.757,
+    "averageConfidence": 0.813,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-04-23",
+    "accuracy": 0.919,
+    "averageConfidence": 0.927,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-04-24",
+    "accuracy": 0.767,
+    "averageConfidence": 0.84,
+    "throughput": 5,
+    "failureCount": 0,
+    "editCount": 15
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-04-25",
+    "accuracy": 0.705,
+    "averageConfidence": 0.734,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-04-26",
+    "accuracy": 0.897,
+    "averageConfidence": 0.901,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-04-27",
+    "accuracy": 0.875,
+    "averageConfidence": 0.882,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 2
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-04-28",
+    "accuracy": 0.695,
+    "averageConfidence": 0.725,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 8
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-04-29",
+    "accuracy": 0.786,
+    "averageConfidence": 0.859,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-04-30",
+    "accuracy": 0.727,
+    "averageConfidence": 0.756,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 6
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-01",
+    "accuracy": 0.891,
+    "averageConfidence": 0.903,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-02",
+    "accuracy": 0.687,
+    "averageConfidence": 0.765,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 6
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-03",
+    "accuracy": 0.65,
+    "averageConfidence": 0.687,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-04",
+    "accuracy": 0.568,
+    "averageConfidence": 0.639,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-05",
+    "accuracy": 0.72,
+    "averageConfidence": 0.78,
+    "throughput": 5,
+    "failureCount": 0,
+    "editCount": 15
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-06",
+    "accuracy": 0.592,
+    "averageConfidence": 0.633,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 5
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-07",
+    "accuracy": 0.805,
+    "averageConfidence": 0.85,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 5
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-08",
+    "accuracy": 0.744,
+    "averageConfidence": 0.811,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-09",
+    "accuracy": 0.649,
+    "averageConfidence": 0.725,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 2
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-10",
+    "accuracy": 0.745,
+    "averageConfidence": 0.748,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 5
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-11",
+    "accuracy": 0.635,
+    "averageConfidence": 0.696,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 2
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-12",
+    "accuracy": 0.868,
+    "averageConfidence": 0.897,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-13",
+    "accuracy": 0.738,
+    "averageConfidence": 0.795,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 7
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-14",
+    "accuracy": 0.78,
+    "averageConfidence": 0.83,
+    "throughput": 8,
+    "failureCount": 0,
+    "editCount": 16
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-15",
+    "accuracy": 0.581,
+    "averageConfidence": 0.627,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 2
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-16",
+    "accuracy": 0.566,
+    "averageConfidence": 0.589,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 1
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-17",
+    "accuracy": 0.834,
+    "averageConfidence": 0.849,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-18",
+    "accuracy": 0.715,
+    "averageConfidence": 0.72,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 9
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-19",
+    "accuracy": 0.76,
+    "averageConfidence": 0.766,
+    "throughput": 5,
+    "failureCount": 0,
+    "editCount": 12
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-20",
+    "accuracy": 0.637,
+    "averageConfidence": 0.682,
+    "throughput": 6,
+    "failureCount": 0,
+    "editCount": 21
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-21",
+    "accuracy": 0.655,
+    "averageConfidence": 0.71,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 1
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-22",
+    "accuracy": 0.834,
+    "averageConfidence": 0.871,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-23",
+    "accuracy": 0.817,
+    "averageConfidence": 0.896,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-24",
+    "accuracy": 0.778,
+    "averageConfidence": 0.822,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-25",
+    "accuracy": 0.685,
+    "averageConfidence": 0.7,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 1
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-26",
+    "accuracy": 0.918,
+    "averageConfidence": 0.96,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 1
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-27",
+    "accuracy": 0.77,
+    "averageConfidence": 0.8,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 9
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-28",
+    "accuracy": 0.675,
+    "averageConfidence": 0.71,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 6
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-29",
+    "accuracy": 0.693,
+    "averageConfidence": 0.75,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 3
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-30",
+    "accuracy": 0.815,
+    "averageConfidence": 0.856,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-31",
+    "accuracy": 0.767,
+    "averageConfidence": 0.83,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 8
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-01",
+    "accuracy": 0.842,
+    "averageConfidence": 0.845,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 3
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-02",
+    "accuracy": 0.888,
+    "averageConfidence": 0.89,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-03",
+    "accuracy": 0.732,
+    "averageConfidence": 0.768,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 3
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-04",
+    "accuracy": 0.69,
+    "averageConfidence": 0.71,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 1
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-05",
+    "accuracy": 0.836,
+    "averageConfidence": 0.86,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 5
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-06",
+    "accuracy": 0.873,
+    "averageConfidence": 0.9,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 2
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-07",
+    "accuracy": 0.967,
+    "averageConfidence": 0.979,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 2
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-08",
+    "accuracy": 0.583,
+    "averageConfidence": 0.613,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 5
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-09",
+    "accuracy": 0.651,
+    "averageConfidence": 0.725,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 1
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-10",
+    "accuracy": 0.749,
+    "averageConfidence": 0.757,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 6
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-11",
+    "accuracy": 0.661,
+    "averageConfidence": 0.661,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-12",
+    "accuracy": 0.632,
+    "averageConfidence": 0.637,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 4
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-13",
+    "accuracy": 0.773,
+    "averageConfidence": 0.85,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 5
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-14",
+    "accuracy": 0.737,
+    "averageConfidence": 0.799,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 2
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-15",
+    "accuracy": 0.787,
+    "averageConfidence": 0.812,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-16",
+    "accuracy": 0.776,
+    "averageConfidence": 0.777,
+    "throughput": 5,
+    "failureCount": 0,
+    "editCount": 12
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-17",
+    "accuracy": 0.698,
+    "averageConfidence": 0.736,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 11
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-18",
+    "accuracy": 0.57,
+    "averageConfidence": 0.634,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-19",
+    "accuracy": 0.618,
+    "averageConfidence": 0.653,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 1
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-20",
+    "accuracy": 0.737,
+    "averageConfidence": 0.764,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 2
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-21",
+    "accuracy": 0.808,
+    "averageConfidence": 0.831,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 5
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-22",
+    "accuracy": 0.81,
+    "averageConfidence": 0.84,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 8
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-23",
+    "accuracy": 0.799,
+    "averageConfidence": 0.843,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 3
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-24",
+    "accuracy": 0.642,
+    "averageConfidence": 0.698,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 7
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-25",
+    "accuracy": 0.809,
+    "averageConfidence": 0.814,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 9
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-26",
+    "accuracy": 0.831,
+    "averageConfidence": 0.878,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-27",
+    "accuracy": 0.682,
+    "averageConfidence": 0.756,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-28",
+    "accuracy": 0.727,
+    "averageConfidence": 0.742,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 4
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-29",
+    "accuracy": 0.795,
+    "averageConfidence": 0.799,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 5
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-30",
+    "accuracy": 0.562,
+    "averageConfidence": 0.587,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 3
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-07-01",
+    "accuracy": 0.886,
+    "averageConfidence": 0.946,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-07-02",
+    "accuracy": 0.59,
+    "averageConfidence": 0.597,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 3
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-07-03",
+    "accuracy": 0.944,
+    "averageConfidence": 0.952,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-07-04",
+    "accuracy": 0.721,
+    "averageConfidence": 0.778,
+    "throughput": 6,
+    "failureCount": 0,
+    "editCount": 12
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-07-05",
+    "accuracy": 0.854,
+    "averageConfidence": 0.891,
+    "throughput": 3,
+    "failureCount": 1,
+    "editCount": 4
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-07-06",
+    "accuracy": 0.604,
+    "averageConfidence": 0.628,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 11
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-07-07",
+    "accuracy": 0.778,
+    "averageConfidence": 0.81,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 5
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-07-08",
+    "accuracy": 0.803,
+    "averageConfidence": 0.804,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 6
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-07-09",
+    "accuracy": 0.943,
+    "averageConfidence": 0.97,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 2
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-07-10",
+    "accuracy": 0.722,
+    "averageConfidence": 0.765,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 3
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-07-11",
+    "accuracy": 0.732,
+    "averageConfidence": 0.779,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-07-12",
+    "accuracy": 0.868,
+    "averageConfidence": 0.906,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-07-13",
+    "accuracy": 0.796,
+    "averageConfidence": 0.824,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-07-14",
+    "accuracy": 0.966,
+    "averageConfidence": 0.983,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 2
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-07-15",
+    "accuracy": 0.697,
+    "averageConfidence": 0.766,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-04-16",
+    "accuracy": 0.646,
+    "averageConfidence": 0.708,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-04-17",
+    "accuracy": 0.852,
+    "averageConfidence": 0.891,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-04-18",
+    "accuracy": 0.8,
+    "averageConfidence": 0.833,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-04-19",
+    "accuracy": 0.804,
+    "averageConfidence": 0.855,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-04-20",
+    "accuracy": 0.87,
+    "averageConfidence": 0.904,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-04-21",
+    "accuracy": 0.59,
+    "averageConfidence": 0.619,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-04-22",
+    "accuracy": 0.848,
+    "averageConfidence": 0.883,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-04-23",
+    "accuracy": 0.726,
+    "averageConfidence": 0.797,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-04-24",
+    "accuracy": 0.619,
+    "averageConfidence": 0.668,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-04-25",
+    "accuracy": 0.69,
+    "averageConfidence": 0.744,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-04-26",
+    "accuracy": 0.879,
+    "averageConfidence": 0.882,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-04-27",
+    "accuracy": 0.796,
+    "averageConfidence": 0.812,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-04-28",
+    "accuracy": 0.57,
+    "averageConfidence": 0.611,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-04-29",
+    "accuracy": 0.896,
+    "averageConfidence": 0.911,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-04-30",
+    "accuracy": 0.733,
+    "averageConfidence": 0.737,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-01",
+    "accuracy": 0.779,
+    "averageConfidence": 0.85,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-02",
+    "accuracy": 0.811,
+    "averageConfidence": 0.816,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-03",
+    "accuracy": 0.694,
+    "averageConfidence": 0.761,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-04",
+    "accuracy": 0.578,
+    "averageConfidence": 0.657,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-05",
+    "accuracy": 0.792,
+    "averageConfidence": 0.862,
+    "throughput": 5,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-06",
+    "accuracy": 0.742,
+    "averageConfidence": 0.758,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-07",
+    "accuracy": 0.544,
+    "averageConfidence": 0.616,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-08",
+    "accuracy": 0.854,
+    "averageConfidence": 0.893,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-09",
+    "accuracy": 0.551,
+    "averageConfidence": 0.624,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-10",
+    "accuracy": 0.688,
+    "averageConfidence": 0.699,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-11",
+    "accuracy": 0.874,
+    "averageConfidence": 0.947,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-12",
+    "accuracy": 0.772,
+    "averageConfidence": 0.799,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-13",
+    "accuracy": 0.608,
+    "averageConfidence": 0.674,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-14",
+    "accuracy": 0.693,
+    "averageConfidence": 0.773,
+    "throughput": 5,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-15",
+    "accuracy": 0.653,
+    "averageConfidence": 0.704,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-16",
+    "accuracy": 0.737,
+    "averageConfidence": 0.765,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-17",
+    "accuracy": 0.899,
+    "averageConfidence": 0.909,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-18",
+    "accuracy": 0.655,
+    "averageConfidence": 0.718,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-19",
+    "accuracy": 0.647,
+    "averageConfidence": 0.714,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-20",
+    "accuracy": 0.691,
+    "averageConfidence": 0.77,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-21",
+    "accuracy": 0.809,
+    "averageConfidence": 0.837,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-22",
+    "accuracy": 0.901,
+    "averageConfidence": 0.906,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-23",
+    "accuracy": 0.84,
+    "averageConfidence": 0.855,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-24",
+    "accuracy": 0.829,
+    "averageConfidence": 0.869,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-25",
+    "accuracy": 0.82,
+    "averageConfidence": 0.879,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-26",
+    "accuracy": 0.787,
+    "averageConfidence": 0.85,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-27",
+    "accuracy": 0.685,
+    "averageConfidence": 0.744,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-28",
+    "accuracy": 0.826,
+    "averageConfidence": 0.842,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-29",
+    "accuracy": 0.753,
+    "averageConfidence": 0.791,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-30",
+    "accuracy": 0.732,
+    "averageConfidence": 0.807,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-31",
+    "accuracy": 0.803,
+    "averageConfidence": 0.829,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-01",
+    "accuracy": 0.787,
+    "averageConfidence": 0.824,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-02",
+    "accuracy": 0.722,
+    "averageConfidence": 0.755,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-03",
+    "accuracy": 0.722,
+    "averageConfidence": 0.798,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-04",
+    "accuracy": 0.529,
+    "averageConfidence": 0.588,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-05",
+    "accuracy": 0.832,
+    "averageConfidence": 0.911,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-06",
+    "accuracy": 0.822,
+    "averageConfidence": 0.881,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-07",
+    "accuracy": 0.818,
+    "averageConfidence": 0.834,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-08",
+    "accuracy": 0.72,
+    "averageConfidence": 0.766,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-09",
+    "accuracy": 0.564,
+    "averageConfidence": 0.578,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-10",
+    "accuracy": 0.719,
+    "averageConfidence": 0.78,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-11",
+    "accuracy": 0.711,
+    "averageConfidence": 0.763,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-12",
+    "accuracy": 0.844,
+    "averageConfidence": 0.884,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-13",
+    "accuracy": 0.729,
+    "averageConfidence": 0.796,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-14",
+    "accuracy": 0.58,
+    "averageConfidence": 0.594,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-15",
+    "accuracy": 0.887,
+    "averageConfidence": 0.919,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-16",
+    "accuracy": 0.794,
+    "averageConfidence": 0.858,
+    "throughput": 3,
+    "failureCount": 1,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-17",
+    "accuracy": 0.819,
+    "averageConfidence": 0.825,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-18",
+    "accuracy": 0.816,
+    "averageConfidence": 0.82,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-19",
+    "accuracy": 0.57,
+    "averageConfidence": 0.586,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-20",
+    "accuracy": 0.834,
+    "averageConfidence": 0.893,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-21",
+    "accuracy": 0.836,
+    "averageConfidence": 0.867,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-22",
+    "accuracy": 0.766,
+    "averageConfidence": 0.789,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-23",
+    "accuracy": 0.718,
+    "averageConfidence": 0.794,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-24",
+    "accuracy": 0.682,
+    "averageConfidence": 0.702,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-25",
+    "accuracy": 0.758,
+    "averageConfidence": 0.802,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-26",
+    "accuracy": 0.825,
+    "averageConfidence": 0.866,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-27",
+    "accuracy": 0.748,
+    "averageConfidence": 0.787,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-28",
+    "accuracy": 0.901,
+    "averageConfidence": 0.928,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-29",
+    "accuracy": 0.616,
+    "averageConfidence": 0.65,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-30",
+    "accuracy": 0.599,
+    "averageConfidence": 0.631,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-07-01",
+    "accuracy": 0.513,
+    "averageConfidence": 0.565,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-07-02",
+    "accuracy": 0.798,
+    "averageConfidence": 0.809,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-07-03",
+    "accuracy": 0.625,
+    "averageConfidence": 0.652,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-07-04",
+    "accuracy": 0.708,
+    "averageConfidence": 0.76,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-07-05",
+    "accuracy": 0.773,
+    "averageConfidence": 0.784,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-07-06",
+    "accuracy": 0.688,
+    "averageConfidence": 0.75,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-07-07",
+    "accuracy": 0.514,
+    "averageConfidence": 0.589,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-07-08",
+    "accuracy": 0.924,
+    "averageConfidence": 0.937,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-07-09",
+    "accuracy": 0.775,
+    "averageConfidence": 0.795,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-07-10",
+    "accuracy": 0.518,
+    "averageConfidence": 0.563,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-07-11",
+    "accuracy": 0.795,
+    "averageConfidence": 0.846,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-07-12",
+    "accuracy": 0.814,
+    "averageConfidence": 0.882,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-07-13",
+    "accuracy": 0.691,
+    "averageConfidence": 0.771,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-07-14",
+    "accuracy": 0.582,
+    "averageConfidence": 0.612,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-07-15",
+    "accuracy": 0.709,
+    "averageConfidence": 0.76,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-04-16",
+    "accuracy": 0.795,
+    "averageConfidence": 0.831,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-04-17",
+    "accuracy": 0.753,
+    "averageConfidence": 0.83,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-04-18",
+    "accuracy": 0.746,
+    "averageConfidence": 0.757,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 1
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-04-19",
+    "accuracy": 0.731,
+    "averageConfidence": 0.772,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-04-20",
+    "accuracy": 0.754,
+    "averageConfidence": 0.805,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-04-21",
+    "accuracy": 0.883,
+    "averageConfidence": 0.889,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 5
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-04-22",
+    "accuracy": 0.86,
+    "averageConfidence": 0.901,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-04-23",
+    "accuracy": 0.719,
+    "averageConfidence": 0.784,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-04-24",
+    "accuracy": 0.658,
+    "averageConfidence": 0.735,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 4
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-04-25",
+    "accuracy": 0.543,
+    "averageConfidence": 0.587,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 4
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-04-26",
+    "accuracy": 0.742,
+    "averageConfidence": 0.751,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-04-27",
+    "accuracy": 0.791,
+    "averageConfidence": 0.807,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-04-28",
+    "accuracy": 0.737,
+    "averageConfidence": 0.772,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 5
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-04-29",
+    "accuracy": 0.773,
+    "averageConfidence": 0.845,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-04-30",
+    "accuracy": 0.648,
+    "averageConfidence": 0.724,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 5
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-01",
+    "accuracy": 0.766,
+    "averageConfidence": 0.791,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-02",
+    "accuracy": 0.698,
+    "averageConfidence": 0.765,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 10
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-03",
+    "accuracy": 0.833,
+    "averageConfidence": 0.905,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-04",
+    "accuracy": 0.833,
+    "averageConfidence": 0.895,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 3
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-05",
+    "accuracy": 0.716,
+    "averageConfidence": 0.785,
+    "throughput": 5,
+    "failureCount": 0,
+    "editCount": 9
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-06",
+    "accuracy": 0.754,
+    "averageConfidence": 0.803,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 3
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-07",
+    "accuracy": 0.907,
+    "averageConfidence": 0.954,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 2
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-08",
+    "accuracy": 0.888,
+    "averageConfidence": 0.907,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-09",
+    "accuracy": 0.731,
+    "averageConfidence": 0.804,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 5
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-10",
+    "accuracy": 0.565,
+    "averageConfidence": 0.609,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 3
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-11",
+    "accuracy": 0.537,
+    "averageConfidence": 0.569,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-12",
+    "accuracy": 0.807,
+    "averageConfidence": 0.862,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-13",
+    "accuracy": 0.789,
+    "averageConfidence": 0.839,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 1
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-14",
+    "accuracy": 0.777,
+    "averageConfidence": 0.818,
+    "throughput": 5,
+    "failureCount": 0,
+    "editCount": 3
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-15",
+    "accuracy": 0.582,
+    "averageConfidence": 0.599,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 5
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-16",
+    "accuracy": 0.675,
+    "averageConfidence": 0.738,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-17",
+    "accuracy": 0.859,
+    "averageConfidence": 0.885,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-18",
+    "accuracy": 0.832,
+    "averageConfidence": 0.844,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 3
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-19",
+    "accuracy": 0.884,
+    "averageConfidence": 0.94,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 3
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-20",
+    "accuracy": 0.767,
+    "averageConfidence": 0.792,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 8
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-21",
+    "accuracy": 0.957,
+    "averageConfidence": 0.985,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 5
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-22",
+    "accuracy": 0.814,
+    "averageConfidence": 0.865,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-23",
+    "accuracy": 0.774,
+    "averageConfidence": 0.849,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-24",
+    "accuracy": 0.887,
+    "averageConfidence": 0.891,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-25",
+    "accuracy": 0.646,
+    "averageConfidence": 0.684,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 2
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-26",
+    "accuracy": 0.685,
+    "averageConfidence": 0.754,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-27",
+    "accuracy": 0.892,
+    "averageConfidence": 0.928,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 10
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-28",
+    "accuracy": 0.68,
+    "averageConfidence": 0.759,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-29",
+    "accuracy": 0.939,
+    "averageConfidence": 0.988,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 5
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-30",
+    "accuracy": 0.774,
+    "averageConfidence": 0.813,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-31",
+    "accuracy": 0.785,
+    "averageConfidence": 0.822,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 13
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-01",
+    "accuracy": 0.797,
+    "averageConfidence": 0.848,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-02",
+    "accuracy": 0.882,
+    "averageConfidence": 0.899,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-03",
+    "accuracy": 0.626,
+    "averageConfidence": 0.69,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 5
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-04",
+    "accuracy": 0.55,
+    "averageConfidence": 0.602,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-05",
+    "accuracy": 0.786,
+    "averageConfidence": 0.83,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-06",
+    "accuracy": 0.738,
+    "averageConfidence": 0.756,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 4
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-07",
+    "accuracy": 0.888,
+    "averageConfidence": 0.891,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-08",
+    "accuracy": 0.594,
+    "averageConfidence": 0.65,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-09",
+    "accuracy": 0.877,
+    "averageConfidence": 0.919,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 3
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-10",
+    "accuracy": 0.704,
+    "averageConfidence": 0.744,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 2
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-11",
+    "accuracy": 0.841,
+    "averageConfidence": 0.865,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-12",
+    "accuracy": 0.836,
+    "averageConfidence": 0.863,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 1
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-13",
+    "accuracy": 0.677,
+    "averageConfidence": 0.695,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 9
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-14",
+    "accuracy": 0.855,
+    "averageConfidence": 0.924,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 2
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-15",
+    "accuracy": 0.857,
+    "averageConfidence": 0.904,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-16",
+    "accuracy": 0.679,
+    "averageConfidence": 0.728,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 8
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-17",
+    "accuracy": 0.779,
+    "averageConfidence": 0.807,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 3
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-18",
+    "accuracy": 0.688,
+    "averageConfidence": 0.711,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 4
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-19",
+    "accuracy": 0.781,
+    "averageConfidence": 0.783,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 4
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-20",
+    "accuracy": 0.928,
+    "averageConfidence": 0.928,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 5
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-21",
+    "accuracy": 0.911,
+    "averageConfidence": 0.925,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 7
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-22",
+    "accuracy": 0.777,
+    "averageConfidence": 0.843,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 7
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-23",
+    "accuracy": 0.685,
+    "averageConfidence": 0.71,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 1
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-24",
+    "accuracy": 0.729,
+    "averageConfidence": 0.79,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 5
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-25",
+    "accuracy": 0.7,
+    "averageConfidence": 0.774,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-26",
+    "accuracy": 0.816,
+    "averageConfidence": 0.859,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-27",
+    "accuracy": 0.766,
+    "averageConfidence": 0.787,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-28",
+    "accuracy": 0.801,
+    "averageConfidence": 0.881,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 3
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-29",
+    "accuracy": 0.71,
+    "averageConfidence": 0.774,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 5
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-30",
+    "accuracy": 0.889,
+    "averageConfidence": 0.899,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 1
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-07-01",
+    "accuracy": 0.916,
+    "averageConfidence": 0.989,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-07-02",
+    "accuracy": 0.782,
+    "averageConfidence": 0.859,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-07-03",
+    "accuracy": 0.573,
+    "averageConfidence": 0.613,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 3
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-07-04",
+    "accuracy": 0.71,
+    "averageConfidence": 0.756,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 13
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-07-05",
+    "accuracy": 0.9,
+    "averageConfidence": 0.963,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 1
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-07-06",
+    "accuracy": 0.789,
+    "averageConfidence": 0.803,
+    "throughput": 3,
+    "failureCount": 0,
+    "editCount": 3
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-07-07",
+    "accuracy": 0.812,
+    "averageConfidence": 0.891,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 1
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-07-08",
+    "accuracy": 0.678,
+    "averageConfidence": 0.724,
+    "throughput": 4,
+    "failureCount": 0,
+    "editCount": 13
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-07-09",
+    "accuracy": 0.666,
+    "averageConfidence": 0.698,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 4
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-07-10",
+    "accuracy": 0.795,
+    "averageConfidence": 0.823,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-07-11",
+    "accuracy": 0.798,
+    "averageConfidence": 0.859,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-07-12",
+    "accuracy": 0.772,
+    "averageConfidence": 0.807,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-07-13",
+    "accuracy": 0.802,
+    "averageConfidence": 0.845,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-07-14",
+    "accuracy": 0.756,
+    "averageConfidence": 0.772,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 1
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-07-15",
+    "accuracy": 0.698,
+    "averageConfidence": 0.767,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-04-16",
+    "accuracy": 0.881,
+    "averageConfidence": 0.897,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-04-17",
+    "accuracy": 0.757,
+    "averageConfidence": 0.832,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-04-18",
+    "accuracy": 0.898,
+    "averageConfidence": 0.957,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-04-19",
+    "accuracy": 0.761,
+    "averageConfidence": 0.835,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-04-20",
+    "accuracy": 0.863,
+    "averageConfidence": 0.904,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-04-21",
+    "accuracy": 0.751,
+    "averageConfidence": 0.757,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-04-22",
+    "accuracy": 0.721,
+    "averageConfidence": 0.772,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-04-23",
+    "accuracy": 0.796,
+    "averageConfidence": 0.809,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-04-24",
+    "accuracy": 0.78,
+    "averageConfidence": 0.791,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-04-25",
+    "accuracy": 0.679,
+    "averageConfidence": 0.73,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-04-26",
+    "accuracy": 0.741,
+    "averageConfidence": 0.81,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-04-27",
+    "accuracy": 0.746,
+    "averageConfidence": 0.768,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-04-28",
+    "accuracy": 0.896,
+    "averageConfidence": 0.92,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-04-29",
+    "accuracy": 0.858,
+    "averageConfidence": 0.894,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-04-30",
+    "accuracy": 0.853,
+    "averageConfidence": 0.908,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-01",
+    "accuracy": 0.849,
+    "averageConfidence": 0.892,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-02",
+    "accuracy": 0.505,
+    "averageConfidence": 0.58,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-03",
+    "accuracy": 0.812,
+    "averageConfidence": 0.812,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-04",
+    "accuracy": 0.885,
+    "averageConfidence": 0.892,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-05",
+    "accuracy": 0.572,
+    "averageConfidence": 0.604,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-06",
+    "accuracy": 0.682,
+    "averageConfidence": 0.76,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-07",
+    "accuracy": 0.753,
+    "averageConfidence": 0.793,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-08",
+    "accuracy": 0.769,
+    "averageConfidence": 0.788,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-09",
+    "accuracy": 0.757,
+    "averageConfidence": 0.806,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-10",
+    "accuracy": 0.819,
+    "averageConfidence": 0.832,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-11",
+    "accuracy": 0.693,
+    "averageConfidence": 0.77,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-12",
+    "accuracy": 0.747,
+    "averageConfidence": 0.773,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-13",
+    "accuracy": 0.895,
+    "averageConfidence": 0.901,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-14",
+    "accuracy": 0.841,
+    "averageConfidence": 0.907,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-15",
+    "accuracy": 0.613,
+    "averageConfidence": 0.642,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-16",
+    "accuracy": 0.786,
+    "averageConfidence": 0.847,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-17",
+    "accuracy": 0.833,
+    "averageConfidence": 0.901,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-18",
+    "accuracy": 0.854,
+    "averageConfidence": 0.919,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-19",
+    "accuracy": 0.715,
+    "averageConfidence": 0.742,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-20",
+    "accuracy": 0.619,
+    "averageConfidence": 0.677,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-21",
+    "accuracy": 0.721,
+    "averageConfidence": 0.789,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-22",
+    "accuracy": 0.837,
+    "averageConfidence": 0.87,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-23",
+    "accuracy": 0.908,
+    "averageConfidence": 0.91,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-24",
+    "accuracy": 0.792,
+    "averageConfidence": 0.813,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-25",
+    "accuracy": 0.492,
+    "averageConfidence": 0.57,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-26",
+    "accuracy": 0.853,
+    "averageConfidence": 0.854,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-27",
+    "accuracy": 0.53,
+    "averageConfidence": 0.568,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-28",
+    "accuracy": 0.847,
+    "averageConfidence": 0.874,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-29",
+    "accuracy": 0.72,
+    "averageConfidence": 0.753,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-30",
+    "accuracy": 0.768,
+    "averageConfidence": 0.803,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-31",
+    "accuracy": 0.954,
+    "averageConfidence": 0.961,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-01",
+    "accuracy": 0.807,
+    "averageConfidence": 0.858,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-02",
+    "accuracy": 0.771,
+    "averageConfidence": 0.846,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-03",
+    "accuracy": 0.823,
+    "averageConfidence": 0.826,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-04",
+    "accuracy": 0.628,
+    "averageConfidence": 0.664,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-05",
+    "accuracy": 0.819,
+    "averageConfidence": 0.887,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-06",
+    "accuracy": 0.699,
+    "averageConfidence": 0.777,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-07",
+    "accuracy": 0.749,
+    "averageConfidence": 0.762,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-08",
+    "accuracy": 0.632,
+    "averageConfidence": 0.691,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-09",
+    "accuracy": 0.733,
+    "averageConfidence": 0.783,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-10",
+    "accuracy": 0.774,
+    "averageConfidence": 0.822,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-11",
+    "accuracy": 0.759,
+    "averageConfidence": 0.785,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-12",
+    "accuracy": 0.675,
+    "averageConfidence": 0.748,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-13",
+    "accuracy": 0.889,
+    "averageConfidence": 0.908,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-14",
+    "accuracy": 0.735,
+    "averageConfidence": 0.767,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-15",
+    "accuracy": 0.78,
+    "averageConfidence": 0.836,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-16",
+    "accuracy": 0.888,
+    "averageConfidence": 0.961,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-17",
+    "accuracy": 0.823,
+    "averageConfidence": 0.848,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-18",
+    "accuracy": 0.753,
+    "averageConfidence": 0.755,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-19",
+    "accuracy": 0.695,
+    "averageConfidence": 0.765,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-20",
+    "accuracy": 0.862,
+    "averageConfidence": 0.909,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-21",
+    "accuracy": 0.788,
+    "averageConfidence": 0.798,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-22",
+    "accuracy": 0.804,
+    "averageConfidence": 0.875,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-23",
+    "accuracy": 0.746,
+    "averageConfidence": 0.798,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-24",
+    "accuracy": 0.904,
+    "averageConfidence": 0.913,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-25",
+    "accuracy": 0.59,
+    "averageConfidence": 0.611,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-26",
+    "accuracy": 0.78,
+    "averageConfidence": 0.858,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-27",
+    "accuracy": 0.86,
+    "averageConfidence": 0.873,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-28",
+    "accuracy": 0.804,
+    "averageConfidence": 0.852,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-29",
+    "accuracy": 0.921,
+    "averageConfidence": 0.927,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-30",
+    "accuracy": 0.792,
+    "averageConfidence": 0.866,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-07-01",
+    "accuracy": 0.761,
+    "averageConfidence": 0.838,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-07-02",
+    "accuracy": 0.781,
+    "averageConfidence": 0.798,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-07-03",
+    "accuracy": 0.736,
+    "averageConfidence": 0.794,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-07-04",
+    "accuracy": 0.748,
+    "averageConfidence": 0.811,
+    "throughput": 2,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-07-05",
+    "accuracy": 0.736,
+    "averageConfidence": 0.785,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-07-06",
+    "accuracy": 0.839,
+    "averageConfidence": 0.866,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-07-07",
+    "accuracy": 0.726,
+    "averageConfidence": 0.748,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-07-08",
+    "accuracy": 0.867,
+    "averageConfidence": 0.946,
+    "throughput": 1,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-07-09",
+    "accuracy": 0.85,
+    "averageConfidence": 0.914,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-07-10",
+    "accuracy": 0.846,
+    "averageConfidence": 0.889,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-07-11",
+    "accuracy": 0.769,
+    "averageConfidence": 0.827,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-07-12",
+    "accuracy": 0.734,
+    "averageConfidence": 0.777,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-07-13",
+    "accuracy": 0.825,
+    "averageConfidence": 0.861,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-07-14",
+    "accuracy": 0.881,
+    "averageConfidence": 0.886,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-07-15",
+    "accuracy": 0.845,
+    "averageConfidence": 0.892,
+    "throughput": 0,
+    "failureCount": 0,
+    "editCount": 0
+  }
+]

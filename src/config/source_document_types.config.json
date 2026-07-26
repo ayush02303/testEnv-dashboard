@@ -1,0 +1,10 @@
+{
+  "documentTypes": [
+    { "id": "doc-word", "label": "Word", "extensions": [".doc", ".docx"], "description": "Word-processed source documents." },
+    { "id": "doc-pdf", "label": "PDF", "extensions": [".pdf"], "description": "Portable document format source files, including scanned images requiring OCR." },
+    { "id": "doc-spl", "label": "SPL", "extensions": [".spl", ".xml"], "description": "Structured Product Labeling XML documents." },
+    { "id": "doc-xml", "label": "XML", "extensions": [".xml"], "description": "Generic structured XML source documents." },
+    { "id": "doc-custom-xml", "label": "Custom XML", "extensions": [".xml"], "description": "Organization-specific custom XML schemas requiring bespoke parsing rules." },
+    { "id": "doc-artwork", "label": "Artwork Files", "extensions": [".ai", ".eps", ".pdf"], "description": "Packaging and labeling artwork files, typically image-heavy and requiring OCR." }
+  ]
+}

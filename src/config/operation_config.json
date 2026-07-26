@@ -1,0 +1,80 @@
+{
+  "pipelines": [
+    {
+      "id": "pipeline-epi-conversion-v1",
+      "name": "ePI Conversion Pipeline",
+      "description": "Converts source documents (Word, PDF, SPL, XML, Custom XML, Artwork) into validated FHIR ePI bundles through eight agents and two human-in-the-loop gates, with a quarantine path for items agents cannot resolve.",
+      "documentArea": "epi",
+      "entryNodeId": "n1",
+      "nodes": [
+        { "id": "n1", "type": "agent", "refId": "agt-ingestion", "label": "Ingestion & Intake Quality Gate", "position": { "x": 0, "y": 0 } },
+        { "id": "n2", "type": "agent", "refId": "agt-classifier", "label": "Classification", "position": { "x": 220, "y": 0 } },
+        { "id": "n3", "type": "agent", "refId": "agt-extractor", "label": "Extraction", "position": { "x": 440, "y": 0 } },
+        { "id": "n4", "type": "agent", "refId": "agt-mapper", "label": "Mapping", "position": { "x": 660, "y": 0 } },
+        { "id": "n5", "type": "agent", "refId": "agt-coder", "label": "Coding (Termite / SciBite)", "position": { "x": 880, "y": 0 } },
+        { "id": "n6", "type": "hitl", "gateId": "gate-1-ontology-qa", "label": "HITL Gate 1: Ontology / Technical / QA", "severityDefault": "critical", "position": { "x": 1100, "y": 0 } },
+        { "id": "n7", "type": "agent", "refId": "agt-assembler", "label": "Content Assembly + FHIR/Fidelity QC", "position": { "x": 1320, "y": 0 } },
+        { "id": "n8", "type": "agent", "refId": "agt-reporting", "label": "Reporting", "position": { "x": 1540, "y": 0 } },
+        { "id": "n9", "type": "hitl", "gateId": "gate-2-labeling", "label": "HITL Gate 2: Labeling (SME)", "severityDefault": "medium", "position": { "x": 1760, "y": 0 } },
+        { "id": "n10", "type": "terminal", "label": "Final", "outcome": "accepted", "position": { "x": 1980, "y": 0 } },
+        { "id": "n11", "type": "terminal", "label": "Quarantine", "outcome": "quarantined", "position": { "x": 1100, "y": 240 } },
+        { "id": "n12", "type": "agent", "refId": "agt-disposition", "label": "Disposition", "position": { "x": 550, "y": 240 } }
+      ],
+      "edges": [
+        { "from": "n1", "to": "n2" },
+        { "from": "n1", "to": "n11", "condition": "rejected" },
+        { "from": "n2", "to": "n3" },
+        { "from": "n3", "to": "n4" },
+        { "from": "n4", "to": "n5" },
+        { "from": "n5", "to": "n6" },
+        { "from": "n6", "to": "n7", "condition": "accepted" },
+        { "from": "n6", "to": "n11", "condition": "rejected" },
+        { "from": "n6", "to": "n12", "condition": "disposition" },
+        { "from": "n7", "to": "n8" },
+        { "from": "n7", "to": "n6", "condition": "rejected" },
+        { "from": "n8", "to": "n9" },
+        { "from": "n9", "to": "n10", "condition": "accepted" },
+        { "from": "n9", "to": "n12", "condition": "disposition" },
+        { "from": "n12", "to": "n1" }
+      ],
+      "sections": [
+        {
+          "id": "sec-ingestion-intake",
+          "label": "Ingestion and Intake Quality Gate",
+          "description": "Picks up documents from GCS, parses with the Gemini API, scans for sensitive data and language, and enforces the fit-for-purpose OCR confidence gate. Failing documents are routed to the quarantine path.",
+          "nodeIds": ["n1", "n11"]
+        },
+        {
+          "id": "sec-classification-extraction-mapping-coding",
+          "label": "AI Classification, Extraction, Mapping & Coding",
+          "description": "Four agents in sequence: Classification, Extraction, Mapping to the ePI structure, and Coding against clinical/regulatory ontologies via Termite and SciBite.",
+          "nodeIds": ["n2", "n3", "n4", "n5"]
+        },
+        {
+          "id": "sec-hitl-gate-1-assembly",
+          "label": "Ontology/Technical/QA HITL Gate 1 & Content Assembly",
+          "description": "SMEs review coded output and accept, reject, or disposition it for rework. Accepted items proceed to the Assembler Agent, which builds the ePI bundle as a single provenance-capturing transaction.",
+          "nodeIds": ["n6", "n7", "n12"]
+        },
+        {
+          "id": "sec-fhir-fidelity-qc",
+          "label": "FHIR Validation & Fidelity QC",
+          "description": "The assembled bundle is structurally validated against the FHIR JSON footprint, then scored for fidelity via a zero-modification difference comparison against a golden baseline. Bundles that pass move to Reporting; bundles that fail return to HITL Gate 1.",
+          "nodeIds": ["n7"]
+        },
+        {
+          "id": "sec-labeling-hitl-gate-2",
+          "label": "Labeling HITL Gate 2",
+          "description": "The Reporting Agent publishes the validated bundle to the FHIR Store as a draft and notifies SMEs. Gate 2 SMEs confirm the draft as final or send it to Disposition for reprocessing.",
+          "nodeIds": ["n8", "n9"]
+        },
+        {
+          "id": "sec-cross-cutting-governance",
+          "label": "Cross Cutting: Data, Provenance & Governance",
+          "description": "Spans every stage above — provenance capture, KPI monitoring across the 5-layer framework, and governed evidence for audit. Not a discrete pipeline node.",
+          "nodeIds": []
+        }
+      ]
+    }
+  ]
+}

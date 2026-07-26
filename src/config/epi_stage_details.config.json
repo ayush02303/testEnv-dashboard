@@ -1,0 +1,51 @@
+{
+  "stages": [
+    {
+      "agentId": "agt-ingestion",
+      "summary": "Enforces the fit-for-purpose gate before a document is admitted to the pipeline: OCR confidence must exceed 95%, and the document must be free of disqualifying sensitive-data or language violations.",
+      "fields": [
+        { "label": "Accepted Input Formats", "value": "Word, PDF, SPL, XML, Custom XML, Artwork Files" },
+        { "label": "OCR Confidence Threshold", "value": ">= 95%" },
+        { "label": "Parsing Model", "value": "Gemini API" },
+        { "label": "Violation Categories Tracked", "value": "Sensitive data, unsupported language, OCR confidence, malformed structure" },
+        { "label": "On Failure", "value": "Routed to Quarantine path; document path, name, and violation list surfaced in dashboard" }
+      ]
+    },
+    {
+      "agentId": "agt-coder",
+      "summary": "Performs clinical/regulatory coding by calling out to three external ontology services. Their availability and latency directly affect Coder Agent throughput.",
+      "fields": [
+        { "label": "Connected Systems", "value": "CENTree, SciBite, Termite" },
+        { "label": "Monitoring Requirement", "value": "External system stability tracked and shown on the pipeline dashboard" }
+      ]
+    },
+    {
+      "agentId": "agt-assembler",
+      "summary": "Builds the ePI bundle as a provenance record — the target bundle, source document, and model/prompt used are captured together in a single transaction. Also runs FHIR structural validation and fidelity QC against a golden baseline.",
+      "fields": [
+        { "label": "Provenance Captured", "value": "Target bundle, source document, model/prompt used" },
+        { "label": "Transaction Model", "value": "Single atomic write" },
+        { "label": "FHIR Structural Validation", "value": "Validated against the FHIR JSON footprint; invalid bundles are logged" },
+        { "label": "Fidelity Scoring", "value": "Zero-modification difference score vs. golden baseline" },
+        { "label": "On Fidelity Pass", "value": "Bundle proceeds to Reporting" },
+        { "label": "On Fidelity Fail", "value": "Bundle returns to HITL Gate 1" }
+      ]
+    },
+    {
+      "agentId": "agt-reporting",
+      "summary": "Publishes the assembled and validated bundle to the FHIR Store as a draft, then notifies HITL Gate 2 SMEs for final labeling review.",
+      "fields": [
+        { "label": "Publish Target", "value": "FHIR Store (draft status)" },
+        { "label": "Downstream Notification", "value": "HITL Gate 2 (Labeling SMEs)" }
+      ]
+    },
+    {
+      "agentId": "agt-disposition",
+      "summary": "Sends failed or disputed items back upstream for reprocessing. If an item fails a second time, it is routed to the quarantine path for HITL review.",
+      "fields": [
+        { "label": "Reprocessing Target", "value": "Ingestion & Intake Quality Gate" },
+        { "label": "Second-Failure Policy", "value": "Routed to Quarantine path for HITL review" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "roles": [
+    {
+      "id": "reader",
+      "label": "Reader",
+      "description": "Ingests and classifies the source document — the first pass over raw, unstructured input.",
+      "agentIds": ["agt-ingestion", "agt-classifier"],
+      "gateIds": []
+    },
+    {
+      "id": "mapper",
+      "label": "Mapper",
+      "description": "Extracts data from the classified document and aligns it to the target ePI structure.",
+      "agentIds": ["agt-extractor", "agt-mapper"],
+      "gateIds": []
+    },
+    {
+      "id": "builder",
+      "label": "Builder",
+      "description": "Codes, assembles, and publishes the ePI bundle — the agents that produce the artifact of record.",
+      "agentIds": ["agt-coder", "agt-assembler", "agt-reporting"],
+      "gateIds": []
+    },
+    {
+      "id": "inspector",
+      "label": "Inspector: QC Gate & HITL Workbench",
+      "description": "Reworks failed items and gives humans the final say — the pipeline's quality control layer.",
+      "agentIds": ["agt-disposition"],
+      "gateIds": ["gate-1-ontology-qa", "gate-2-labeling"]
+    }
+  ]
+}

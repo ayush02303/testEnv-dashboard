@@ -1,0 +1,25 @@
+{
+  "sources": [
+    {
+      "id": "onto-centree",
+      "name": "CENTree",
+      "vendor": "IQVIA / MedDRA hosting",
+      "appliesToAreas": ["epi"],
+      "description": "Curated clinical terminology hierarchies used by the Coder Agent."
+    },
+    {
+      "id": "onto-scibite",
+      "name": "SciBite",
+      "vendor": "Elsevier",
+      "appliesToAreas": ["epi"],
+      "description": "Ontology-driven named entity recognition and semantic tagging for scientific and clinical terms."
+    },
+    {
+      "id": "onto-termite",
+      "name": "Termite",
+      "vendor": "SciBite",
+      "appliesToAreas": ["epi"],
+      "description": "Text-mining engine that identifies and normalizes clinical/regulatory terms against controlled vocabularies."
+    }
+  ]
+}

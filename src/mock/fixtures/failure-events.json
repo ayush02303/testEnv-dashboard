@@ -1,0 +1,58 @@
+[
+  {
+    "id": "failure-case-0009-n5-0",
+    "pipelineId": "pipeline-epi-conversion-v1",
+    "agentId": "agt-coder",
+    "nodeId": "n5",
+    "reason": "Upstream input payload malformed.",
+    "occurredAt": "2026-04-20T04:35:05.462Z"
+  },
+  {
+    "id": "failure-case-0012-n7-0",
+    "pipelineId": "pipeline-epi-conversion-v1",
+    "agentId": "agt-assembler",
+    "nodeId": "n7",
+    "reason": "Upstream input payload malformed.",
+    "occurredAt": "2026-06-16T05:07:09.848Z"
+  },
+  {
+    "id": "failure-case-0049-n4-0",
+    "pipelineId": "pipeline-epi-conversion-v1",
+    "agentId": "agt-mapper",
+    "nodeId": "n4",
+    "reason": "Output failed schema validation.",
+    "occurredAt": "2026-05-14T05:12:36.821Z"
+  },
+  {
+    "id": "failure-case-0061-n5-0",
+    "pipelineId": "pipeline-epi-conversion-v1",
+    "agentId": "agt-coder",
+    "nodeId": "n5",
+    "reason": "Timeout while awaiting model response.",
+    "occurredAt": "2026-07-05T14:38:04.711Z"
+  },
+  {
+    "id": "failure-case-0069-n4-0",
+    "pipelineId": "pipeline-epi-conversion-v1",
+    "agentId": "agt-mapper",
+    "nodeId": "n4",
+    "reason": "Model returned low-confidence output below execution threshold.",
+    "occurredAt": "2026-06-06T15:09:16.265Z"
+  },
+  {
+    "id": "failure-case-0122-n2-0",
+    "pipelineId": "pipeline-epi-conversion-v1",
+    "agentId": "agt-classifier",
+    "nodeId": "n2",
+    "reason": "Timeout while awaiting model response.",
+    "occurredAt": "2026-05-11T19:34:44.441Z"
+  },
+  {
+    "id": "failure-case-0141-n3-0",
+    "pipelineId": "pipeline-epi-conversion-v1",
+    "agentId": "agt-extractor",
+    "nodeId": "n3",
+    "reason": "Output failed schema validation.",
+    "occurredAt": "2026-07-10T11:48:57.520Z"
+  }
+]

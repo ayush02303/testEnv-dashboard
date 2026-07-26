@@ -1,0 +1,234 @@
+{
+  "kpis": [
+    {
+      "id": "hitl-acceptance-rate",
+      "name": "HITL Acceptance Rate",
+      "definition": "Share of human-in-the-loop reviews resolved as accepted, trailing 30 days.",
+      "scope": "emit",
+      "layer": "pipeline",
+      "unit": "percent",
+      "owner": "Quality Analytics",
+      "formula": "accepted_reviews / (accepted_reviews + rejected_reviews + disposition_reviews)"
+    },
+    {
+      "id": "hitl-rejection-rate",
+      "name": "HITL Rejection Rate",
+      "definition": "Share of human-in-the-loop reviews resolved as rejected, trailing 30 days.",
+      "scope": "emit",
+      "layer": "pipeline",
+      "unit": "percent",
+      "owner": "Quality Analytics",
+      "formula": "rejected_reviews / (accepted_reviews + rejected_reviews + disposition_reviews)"
+    },
+    {
+      "id": "case-completion-rate",
+      "name": "End-to-End Case Completion Rate",
+      "definition": "Share of document cases that traverse the full reference pipeline path and reach the Final accepted terminal node.",
+      "scope": "emit",
+      "layer": "pipeline",
+      "unit": "percent",
+      "owner": "Quality Analytics",
+      "formula": "completed_cases / total_cases"
+    },
+    {
+      "id": "quarantine-rate",
+      "name": "Quarantine Rate",
+      "definition": "Share of document cases routed to the quarantine path, either from the Ingestion fit-for-purpose gate or from HITL Gate 1 rejection.",
+      "scope": "emit",
+      "layer": "pipeline",
+      "unit": "percent",
+      "owner": "Quality Analytics",
+      "formula": "quarantined_cases / total_cases"
+    },
+    {
+      "id": "disposition-reprocessing-rate",
+      "name": "Disposition Reprocessing Rate",
+      "definition": "Share of document cases sent to the Disposition Agent for upstream reprocessing, and the share of those that succeed on the second pass versus escalate to quarantine.",
+      "scope": "emit",
+      "layer": "pipeline",
+      "unit": "percent",
+      "owner": "ePI Platform Team",
+      "formula": "disposition_cases_resolved / disposition_cases_total"
+    },
+    {
+      "id": "ocr-confidence-rate",
+      "name": "OCR Confidence Pass Rate",
+      "definition": "Share of ingested documents meeting the fit-for-purpose OCR confidence threshold of 95% or higher.",
+      "scope": "emit",
+      "layer": "pipeline",
+      "unit": "percent",
+      "owner": "ePI Platform Team",
+      "formula": "count(documents where ocr_confidence >= 0.95) / total_documents"
+    },
+    {
+      "id": "fidelity-score",
+      "name": "Bundle Fidelity Score",
+      "definition": "Zero-modification difference score comparing Assembler Agent output against a golden baseline during FHIR Fidelity QC.",
+      "scope": "emit",
+      "layer": "output",
+      "unit": "score_0_to_1",
+      "owner": "ePI Platform Team",
+      "formula": "1 - normalized_diff(generated_bundle, golden_baseline)"
+    },
+    {
+      "id": "agent-mean-confidence",
+      "name": "Agent Mean Confidence",
+      "definition": "Average model-reported confidence score across all execution steps for an agent, trailing 30 days.",
+      "scope": "compute",
+      "layer": "model-and-data",
+      "unit": "score_0_to_1",
+      "owner": "ePI Platform Team",
+      "formula": "mean(step.confidence)"
+    },
+    {
+      "id": "agent-failure-count",
+      "name": "Agent Failure Count",
+      "definition": "Count of execution steps that ended in a failed status, trailing 30 days.",
+      "scope": "compute",
+      "layer": "pipeline",
+      "unit": "count",
+      "owner": "ePI Platform Team",
+      "formula": "count(step where status = failed)"
+    },
+    {
+      "id": "pubsub-message-throughput",
+      "name": "Pub/Sub Message Throughput",
+      "definition": "Number of pipeline stage-transition messages published per minute.",
+      "scope": "ingest",
+      "layer": "operational",
+      "unit": "messages_per_minute",
+      "owner": "Platform Engineering",
+      "formula": "count(messages) / minutes"
+    },
+    {
+      "id": "bigquery-slot-utilization",
+      "name": "BigQuery Slot Utilization",
+      "definition": "Percentage of provisioned BigQuery slots consumed by pipeline analytics jobs.",
+      "scope": "store",
+      "layer": "operational",
+      "unit": "percent",
+      "owner": "Platform Engineering",
+      "formula": "slots_used / slots_provisioned"
+    },
+    {
+      "id": "vertex-ai-qps",
+      "name": "Vertex AI Queries Per Second",
+      "definition": "Average inference requests per second served by Vertex AI endpoints backing pipeline agents.",
+      "scope": "compute",
+      "layer": "operational",
+      "unit": "queries_per_second",
+      "owner": "Platform Engineering",
+      "formula": "count(inference_requests) / seconds"
+    },
+    {
+      "id": "external-system-uptime",
+      "name": "External Ontology System Uptime",
+      "definition": "Availability of CENTree, SciBite, and Termite, the external ontology services the Coder Agent depends on.",
+      "scope": "compute",
+      "layer": "operational",
+      "unit": "percent",
+      "owner": "Ontology & Terminology Team",
+      "formula": "uptime_minutes / total_minutes"
+    },
+    {
+      "id": "edit-density",
+      "name": "Edit Density",
+      "definition": "Average number of human edits made per reviewed record, by agent or document area.",
+      "scope": "emit",
+      "layer": "output",
+      "unit": "edits_per_record",
+      "owner": "Quality Analytics",
+      "formula": "sum(edit_count) / count(reviewed_records)"
+    },
+    {
+      "id": "sme-active-legend-count",
+      "name": "Active SME Legend Views",
+      "definition": "Number of distinct SME persona legends actively configured for role-based dashboard views.",
+      "scope": "serve",
+      "layer": "governance",
+      "unit": "count",
+      "owner": "Governance",
+      "formula": "count(sme_legend_config.legends)"
+    },
+    {
+      "id": "agent-task-success-rate",
+      "name": "Agent Task Success Rate",
+      "definition": "Share of evaluated agent traces judged to have accomplished their intended objective, per the platform's reference-free Task Success rater.",
+      "scope": "emit",
+      "layer": "output",
+      "unit": "percent",
+      "owner": "ePI Platform Team",
+      "formula": "mean(evaluation.taskSuccessRate)"
+    },
+    {
+      "id": "agent-safety-score",
+      "name": "Agent Safety Score",
+      "definition": "Share of evaluated agent traces judged compliant with configured safety guidelines.",
+      "scope": "emit",
+      "layer": "governance",
+      "unit": "percent",
+      "owner": "Governance",
+      "formula": "mean(evaluation.safetyScore)"
+    },
+    {
+      "id": "agent-helpfulness-score",
+      "name": "Agent Helpfulness Score",
+      "definition": "Reference-free rater score assessing whether agent output is useful and complete for the downstream reviewer or process.",
+      "scope": "emit",
+      "layer": "output",
+      "unit": "score_0_to_1",
+      "owner": "ePI Platform Team",
+      "formula": "mean(evaluation.helpfulnessScore)"
+    },
+    {
+      "id": "agent-exact-match-rate",
+      "name": "Agent Exact Match Rate",
+      "definition": "Reference-based score comparing agent output against a golden answer set for eval cases with a known correct answer.",
+      "scope": "emit",
+      "layer": "output",
+      "unit": "percent",
+      "owner": "ePI Platform Team",
+      "formula": "matches / evaluated_case_count"
+    },
+    {
+      "id": "agent-request-error-rate",
+      "name": "Agent Request Error Rate",
+      "definition": "Share of Reasoning Engine requests to an agent's serving endpoint resulting in a 4xx or 5xx response code.",
+      "scope": "compute",
+      "layer": "operational",
+      "unit": "percent",
+      "owner": "Platform Engineering",
+      "formula": "(requestCount4xx + requestCount5xx) / total_requests"
+    },
+    {
+      "id": "agent-request-latency-p95",
+      "name": "Agent Request Latency (p95)",
+      "definition": "95th-percentile request latency for an agent's Reasoning Engine serving endpoint.",
+      "scope": "compute",
+      "layer": "operational",
+      "unit": "milliseconds",
+      "owner": "Platform Engineering",
+      "formula": "p95(requestLatencyMs)"
+    },
+    {
+      "id": "agent-token-consumption",
+      "name": "Agent Token Consumption",
+      "definition": "Cumulative tokens consumed by an agent's Vertex AI model calls, trailing period.",
+      "scope": "compute",
+      "layer": "model-and-data",
+      "unit": "tokens",
+      "owner": "Platform Engineering",
+      "formula": "sum(token_count)"
+    },
+    {
+      "id": "agent-tool-calling-count",
+      "name": "Agent Tool Calling Count",
+      "definition": "Count of tool invocations made by an agent, extracted from Reasoning Engine logs.",
+      "scope": "compute",
+      "layer": "model-and-data",
+      "unit": "count",
+      "owner": "Platform Engineering",
+      "formula": "count(tool_calling_count)"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "totalCount": 37,
+  "methodology": "The architecture was assessed using the STRIDE threat modeling methodology applied across the documented pipeline processes, external entities, data stores, and data flows, with identified AI-specific threats additionally mapped to the OWASP Top 10 for Agentic Applications (ASI, 2026) where applicable. Each identified threat was evaluated based on its potential business impact, the likelihood of successful exploitation, and the effectiveness of documented security controls. Threat ratings represent residual risk after consideration of the controls described in the available architecture documentation and are intended to support remediation prioritization rather than serve as formal enterprise risk scores.",
+  "summary": [
+    { "rating": "high", "count": 9, "description": "Threats representing significant architectural or security control gaps that could materially affect the integrity, security, or regulatory compliance of the pipeline. These findings warrant priority remediation before production deployment." },
+    { "rating": "medium", "count": 26, "description": "Credible threats where documented controls provide partial mitigation or where architectural assumptions require further validation. These findings should be addressed through planned design improvements and implementation verification." },
+    { "rating": "low", "count": 2, "description": "Threats with limited business impact or low likelihood of successful exploitation. Existing controls substantially reduce the associated risk, although continued monitoring and periodic review remain appropriate." }
+  ],
+  "threats": [
+    {
+      "id": "T-03",
+      "title": "Prompt and Content Injection into the Ingest Agent",
+      "rating": "high",
+      "affectedElementIds": ["P1"],
+      "description": "The Ingest Agent represents the primary trust boundary between untrusted source documents and the AI pipeline. Although the architecture defines document quality and DLP validation, no controls are described to detect or neutralize adversarial instructions embedded within document content, metadata, or formatting. Because every downstream processing stage depends upon the integrity of this initial ingestion step, successful prompt or content injection could influence subsequent classification, extraction, and coding decisions before human review occurs. Strengthening this trust boundary should be considered a primary security objective for the pipeline."
+    },
+    {
+      "id": "T-05",
+      "title": "Classification Manipulation",
+      "rating": "high",
+      "affectedElementIds": ["P2"],
+      "description": "Accurate classification determines the processing path for every document within the pipeline. The architecture relies primarily on downstream correction by the Disposition Agent rather than preventative controls during classification itself. An incorrect classification may therefore propagate through multiple downstream agents before being detected, increasing operational complexity and creating opportunities for incorrect mapping, terminology assignment, and regulatory output. Preventing classification errors is significantly more effective than relying on downstream recovery."
+    },
+    {
+      "id": "T-07",
+      "title": "Silent Extraction Loss",
+      "rating": "high",
+      "affectedElementIds": ["P3"],
+      "description": "The Extractor Agent performs one of the most security-critical functions within the pipeline by converting source documents into structured content. Undetected omission of warnings, tables, references, or other safety-critical information represents a direct risk to regulatory and clinical integrity. While traceability and Fidelity QC provide valuable downstream validation, they are detective rather than preventative controls. Extraction completeness should therefore be treated as a primary assurance objective rather than relying solely on downstream validation."
+    },
+    {
+      "id": "T-10",
+      "title": "Approved Vocabulary Enforcement",
+      "rating": "high",
+      "affectedElementIds": ["P5", "E2", "D9"],
+      "description": "The architecture states that the Coder Agent only generates approved terminology through SciBite TERMite and CENtree; however, this requirement is described as expected behavior rather than as a technically enforced control. Where security depends upon an AI agent consistently following instructions, independent validation of output becomes essential. Regulatory coding should therefore be constrained through technical enforcement mechanisms that verify every generated code against the approved vocabulary before downstream processing."
+    },
+    {
+      "id": "T-12",
+      "title": "Disposition Agent as a Critical Trust Boundary",
+      "rating": "high",
+      "affectedElementIds": ["P6"],
+      "description": "The Disposition Agent represents the highest concentration of authority within the architecture, acting as the only component permitted to modify upstream workflow execution. Compromise of this component could influence classification, rework routing, quarantine decisions, and overall pipeline behavior. While centralized control simplifies workflow management, it also creates a single point of failure that requires correspondingly strong identity, authorization, audit, and change-management controls. Verification of these protections should be considered a prerequisite for production deployment."
+    },
+    {
+      "id": "T-13",
+      "title": "Pipeline-Wide Change Propagation",
+      "rating": "high",
+      "affectedElementIds": ["D4"],
+      "description": "Updates to the Routing Matrix and Prompt Registry have the potential to alter behavior across multiple agents simultaneously. The current architecture documents version control but does not describe an independent approval or validation process before changes become operational. Because prompt, routing, and model changes can affect the behavior of the entire pipeline, these modifications should be governed using change-management controls comparable to those applied to production software releases."
+    },
+    {
+      "id": "T-17",
+      "title": "Source Repository Trust",
+      "rating": "high",
+      "affectedElementIds": ["E1", "D1"],
+      "description": "The pipeline assumes that documents entering from GDMS are authentic but does not describe technical controls that verify the identity and integrity of the source at the integration boundary. Any weakness at this trust boundary could allow unauthorized or manipulated content to enter the pipeline appearing as legitimate source material. As the pipeline ultimately processes regulated labeling content, establishing strong assurance of document provenance should be considered fundamental to the overall security architecture."
+    },
+    {
+      "id": "T-27",
+      "title": "Cross-Boundary Disposition API",
+      "rating": "high",
+      "affectedElementIds": ["P12", "P6"],
+      "description": "The Disposition API crosses a trust boundary between company infrastructure and the Google Cloud pipeline, making it one of the most security-sensitive communication paths within the architecture. The documentation does not describe authentication or integrity protection for this interface, creating the potential for forged or manipulated workflow actions. Because this interface directly influences pipeline execution, it should be protected using strong service authentication, message integrity validation, and comprehensive audit logging."
+    },
+    {
+      "id": "T-35",
+      "title": "Promotion to Final Publication",
+      "rating": "high",
+      "affectedElementIds": ["P13", "D7"],
+      "description": "Promotion from draft to final status represents the final security-sensitive state transition within the pipeline and ultimately determines whether content becomes eligible for downstream use. Although promotion is procedurally dependent upon human approval, the architecture does not describe technical controls that independently verify the legitimacy of the promotion request or enforce authorization at the HAPI FHIR Store. Given the regulatory significance of published labeling content, the promotion process should be protected through technical enforcement mechanisms in addition to procedural approval."
+    }
+  ]
+}

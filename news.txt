@@ -1,0 +1,125 @@
+37 threats — risk concentrates at the AI trust boundaries
+
+This assessment evaluates the cybersecurity posture of the Labeling Pipeline as documented in the ePI Conversion Pipeline Architecture. The assessment focuses on the architecture, trust boundaries, and data flows that comprise the pipeline, including the AI agents, deterministic processing components, human review gates, supporting data stores, external integrations, and inter-component communications.
+The assessment considers the following architectural elements:
+•	Pipeline processes and AI agents 
+•	External entities and third-party services 
+•	Data stores and repositories 
+•	Data flows and trust boundaries 
+•	Human-in-the-loop (HITL) review processes 
+•	Security controls documented within the architecture 
+The following items are outside the scope of this assessment:
+•	Source code implementation and software quality 
+•	Infrastructure configuration and cloud platform hardening 
+•	Operating systems, network infrastructure, and endpoint security 
+•	Enterprise identity and access management beyond documented architectural interfaces 
+•	Security posture of external systems (for example, GDMS, ePI Navigator, SciBite TERMite, and Google Cloud services), except where those systems introduce risks at documented integration points 
+•	Operational processes, monitoring, and incident response activities not described within the architecture documentation 
+This assessment evaluates the security characteristics of the documented architecture and identifies potential threats and control gaps based on the available design information. It does not constitute a security certification, penetration test, secure code review, or implementation verification.
+
+
+Element ID	Type	Name	Description
+P1	Process	Ingest Agent	Gemini API; parses source documents (DOCX, PDF, SPL XML, Custom XML, Artwork) plus GDMS metadata file; runs DLP scan, language detection, computes document hash and retains source URI; produces reject-all and accept-all tracked copies; enforces the fitness-for-purpose gate (OCR/schema confidence > 0.95, DLP-clean) before releasing to the Classifier Agent.
+P2	Process	Classifier Agent	Classifies document/content type and section; accepts re-classification requests routed back from the Disposition Agent (P6) without reprocessing the full batch.
+P3	Process	Extractor Agent	Extracts structured content (text, tables, references); captures page, section, and offset references for every extracted element; writes the extracted intermediate representation (IR) to Cloud Storage as a versioned artifact (D2).
+P4	Process	Mapper Agent	Maps extracted content to FHIR structural elements; consults Canonical DB Metadata (D8, read-only) to resolve structural mappings; flags content that cannot be confidently mapped for downstream coding rather than guessing.
+P5	Process	Coder Agent	Applies controlled-vocabulary coding via SciBite TERMite (E2) and CENtree (D9) only; never generates a free-text or model-invented code; escalates to human review after a repeated no-code condition (“3x exceeded”).
+P6	Process	Disposition Agent	Central exception-routing hub. Receives HITL G1 rejections, HL7 structural-validation failures, and HITL G2 rejections; routes each flagged item to the specific upstream agent responsible for the defect (P2/P3/P4/P5), routes systemic issues to the Routing Matrix + Prompt Registry (D4), and routes uncorrectable items to Quarantine (D3). The only agent architecturally permitted to write back into upstream pipeline stages.
+P7	Process	Assembler Agent	Built on Gemini + python-fhir; assembles the FHIR-conformant ePI bundle from HITL G1-approved coded content; captures P2 (assembler) provenance linking the resulting bundle to its source document and to the model/prompt combination used.
+P8	Process	HL7 Validator + Router	Validates the structural conformance of the assembled bundle against ePI Type 1–3 bundle definitions and expected JSON footprint; routes valid bundles to Fidelity QC and invalid bundles back to the Disposition Agent for correction. NOTE: marked proposed/unconfirmed on the source architecture diagram — build status should be confirmed before this control is relied upon (see T-20 in the companion threat register).
+P9	Process	Fidelity QC	Computes a zero-modification diff — a similarity score comparing the bundle's content to the original source — benchmarked against a golden baseline with drift monitoring (±5% vs. the Sprint-1 baseline); bundles failing the fidelity threshold return to HITL G1 for re-review.
+P10	Process	HITL G1 (Tiered Review Gate)	Human-in-the-loop checkpoint positioned after the Coder Agent and before the Assembler Agent. Review depth scales with a risk/confidence tier. Approve → proceeds to the Assembler Agent; flag/reject → routed to the Disposition Agent for re-routing. Decisions also feed the Routing Matrix so systemic issues can update routing/prompt rules.
+P11	Process	Reporter Agent	Finalizes the fidelity-passed bundle; writes the ePI bundle and its provenance record as a single atomic transaction, generating two independent provenance events (generation and verification), consistent with the AI Transparency on FHIR pattern; hands off to the HAPI FHIR store.
+P12	Process	HITL G2 (Tier Final Sign-off, P3)	Final human sign-off positioned after the ePI Navigator Review Queue, immediately before promotion. Approve → Promotion → END; reject → routed back to the Disposition Agent via the Disposition API.
+P13	Process	Promotion	Flips the HAPI FHIR record from draft to final status upon HITL G2 approval; pipeline run ends.
+E1	External Entity	GDMS (Global Document Management System)	company's existing source repository for labeling documents (USPI, SmPC, PIL and related artwork/metadata). Internal design is out of scope for this program — treated strictly as an integration point via Cloud Storage labels.
+E2	External Entity	SciBite TERMite	Third-party concept/code recognition engine used by the Coder Agent (P5) for terminology matching. Selects only from CENtree/Canonical DB Metadata-approved vocabulary — never generates a free code.
+E3	External Entity	Event Notification (AWS S3 today; ADR-02 proposes GCS)	Cross-cloud handoff mechanism that alerts ePI Navigator once a draft bundle has been written to the HAPI FHIR store. Subject to open ADR-02: whether the pipeline moves this notification from AWS S3 to a GCS event notification, and whether ePI Navigator can read from GCS.
+E4	External Entity	ePI Navigator (+ native Review Queue)	Existing company downstream publication/review application; places promoted-candidate bundles into a review queue where reason codes are applied before HITL G2. Internal design out of scope for this program; carried as a dependency, since its correct operation depends on this pipeline's validation gates functioning as designed.
+E5	External Entity	Human Reviewers (HITL G1, Tiered)	The human reviewer population operating the Tier 1 review gate after the Coder Agent.
+E6	External Entity	Human Reviewers (HITL G2, Final)	The human reviewer population operating the final sign-off gate immediately before promotion.
+D1	Data Store	Cloud Storage (Source Docs + GDMS metadata)	Raw labels (DOCX, PDF, SPL XML, Custom XML, Artwork) plus the accompanying GDMS metadata file, organized using GDMS labels.
+D2	Data Store	Cloud Storage (Versioned IR – Extractor output)	Versioned intermediate representation written by the Extractor Agent (P3); supports side-by-side comparison across extraction attempts and traceability back to an exact source location (page, section, offset).
+D3	Data Store	Quarantine	Terminal store for items failing the ingestion fitness-for-purpose gate or judged not correctable by the Disposition Agent. Logged with reason codes; excluded from promotion; never silently dropped.
+D4	Data Store	Routing Matrix + Prompt Registry (versioned)	Versioned rules determining which agent/prompt-version combination handles a given content type or review tier. Systemic issues identified by the Disposition Agent update this registry rather than only correcting a single item; underpins reproducibility of any given conversion.
+D5	Data Store	BigQuery	Central sink for QC findings, HITL decisions, KPIs, audit records, conversion manifests, drift monitoring (±5% vs. the Sprint-1 baseline), and tier promotion/demotion history.
+D6	Data Store	Looker Dashboard	Dashboarding layer reading from BigQuery for KPI and audit reporting.
+D7	Data Store	HAPI FHIR Store	Target store for finished ePI bundles; holds both draft and final states. Hosting model subject to open ADR-01: self-hosted (current state) vs. GCP-managed.
+D8	Data Store	Canonical DB Metadata	company-owned canonical reference metadata; read-only lookup by the Mapper Agent (P4) and an input feed to SciBite TERMite (E2).
+D9	Data Store	CENtree Controlled Vocabularies	company-owned controlled-vocabulary source of truth; read-only; syncs to SciBite TERMite (E2).
+F1	Data Flow	Ingestion	E1 (GDMS) -> D1 (Cloud Storage): GDMS labels — source documents and metadata land in Cloud Storage.
+F2	Data Flow	Source File Read	D1 -> P1 (Ingest Agent): source files read for parsing.
+F3	Data Flow	Fitness-for-Purpose Pass	P1 -> P2 (Classifier): validated documents proceed after the fitness-for-purpose gate.
+F4	Data Flow	Fitness-for-Purpose Fail	P1 -> D3 (Quarantine): fitness-for-purpose gate failure, logged with reason code.
+F5	Data Flow	Classification Handoff	P2 -> P3 (Extractor): classified content handed off unmodified.
+F6	Data Flow	Versioned IR Write	P3 -> D2 (Versioned IR): versioned intermediate representation written to Cloud Storage.
+F7	Data Flow	Extraction Handoff	P3 -> P4 (Mapper): extracted content (text, tables, references, offsets).
+F8	Data Flow	Mapping Handoff	P4 -> P5 (Coder): mapped, uncoded FHIR draft content.
+F9	Data Flow	Submit for Review	P5 -> P10 (HITL G1): coded content submitted for tiered human review.
+F10	Data Flow	HITL G1 Approve	P10 -> P7 (Assembler): approve — content proceeds to bundle assembly.
+F11	Data Flow	Assembly Handoff	P7 -> P8 (HL7 Validator): assembled FHIR bundle (JSON).
+F12	Data Flow	Structural Valid	P8 -> P9 (Fidelity QC): valid condition — structurally conformant bundle proceeds.
+F13	Data Flow	Fidelity Pass	P9 -> P11 (Reporter): pass-fidelity condition — bundle meets the zero-modification threshold.
+F14	Data Flow	Bundle Publication	P11 -> D7 (HAPI FHIR Store): JSON bundle + provenance written as a single atomic transaction — GCP-to-company trust boundary crossing.
+F15	Data Flow	Draft Written	D7 -> E3 (Event Notification): draft written; triggers the cross-cloud notification.
+F16	Data Flow	Event Notification	E3 -> E4 (ePI Navigator): event notification alerts ePI Navigator of a promotion candidate.
+F17	Data Flow	Promotion Candidate	E4 -> P12 (HITL G2): promotion candidate plus reason codes applied in the Review Queue.
+F18	Data Flow	HITL G2 Approve	P12 -> P13 (Promotion): approve — final sign-off granted.
+F19	Data Flow	Pipeline End	P13 -> END: final status; pipeline run ends.
+F20	Data Flow	Structural Lookup	D8 (Canonical DB Metadata) -> P4 (Mapper): read-only structural lookup.
+F21	Data Flow	Canonical Feed to TERMite	D8 -> E2 (SciBite TERMite): canonical reference data feeds TERMite's recognition model.
+F22	Data Flow	CENtree Feed to TERMite	D9 (CENtree) -> E2 (SciBite TERMite): controlled vocabulary feeds TERMite's recognition model.
+F23	Data Flow	Approved Codes Only	E2 -> P5 (Coder): approved codes only — no free-code generation permitted.
+F24	Data Flow	HITL G1 Reject	P10 -> P6 (Disposition Agent): reject/flag plus reason code.
+F25	Data Flow	Rework - Misclassification	P6 -> P2 (Classifier): rework instruction — misclassification.
+F26	Data Flow	Rework - Extraction	P6 -> P3 (Extractor): rework instruction — extraction incomplete or mis-scoped.
+F27	Data Flow	Rework - Mapping	P6 -> P4 (Mapper): rework instruction — incorrect structural mapping.
+F28	Data Flow	Rework - Terminology	P6 -> P5 (Coder): rework instruction — coding/terminology error or unresolved no-code condition.
+F29	Data Flow	Systemic Issue Routing	P6 -> D4 (Routing Matrix): systemic issue traced to a prompt or routing rule rather than a single item.
+F30	Data Flow	Not Correctable	P6 -> D3 (Quarantine): not-correctable determination, logged with reason code.
+F31	Data Flow	Versioned Tiering Rules	D4 -> P10 (HITL G1): versioned routing/tiering rules govern review depth.
+F32	Data Flow	Structurally Invalid	P8 -> P6 (Disposition Agent): structurally invalid bundle routed for correction.
+F33	Data Flow	Fidelity Failed	P9 -> P10 (HITL G1): fidelity check failed; bundle returns for re-review.
+F34	Data Flow	HITL G2 Reject	P12 -> P6 (Disposition Agent): reject via the Disposition API — crosses back over the company-infrastructure trust boundary into the GCP pipeline.
+F35	Data Flow	Items for Review (Tier 1)	P10 -> E5 (Human Reviewers, Tier 1): items routed for review.
+F36	Data Flow	Review Decisions (Tier 1)	E5 -> P10: review decisions returned.
+F37	Data Flow	Items for Review (Tier 2)	P12 -> E6 (Human Reviewers, Tier 2): final items routed for review.
+F38	Data Flow	Review Decisions (Tier 2)	E6 -> P12: sign-off decision returned.
+F39	Data Flow	Ingestion Log	P1 -> D5 (BigQuery): ingestion log (reject + reason).
+F40	Data Flow	Disposition Decisions Log	P6 -> D5 (BigQuery): disposition decisions logged for audit and KPI purposes.
+F41	Data Flow	Validation Outcomes Log	P8 -> D5 (BigQuery): validation outcomes logged.
+F42	Data Flow	Drift Monitor Log	P9 -> D5 (BigQuery): drift-monitor findings logged.
+F43	Data Flow	Final Disposition Log	P11 -> D5 (BigQuery): final disposition log.
+F44	Data Flow	HITL Decisions Log	P10 -> D5 (BigQuery): HITL decisions logged.
+F45	Data Flow	Tier Promotion/Demotion Log	P12 -> D5 (BigQuery): tier promotion/demotion history — crosses back over the company-infrastructure trust boundary.
+F46	Data Flow	Dashboard Feed	D5 -> D6 (Looker Dashboard): BigQuery feeds the Looker dashboarding layer.
+6.	Threat Register Summary
+The architecture was assessed using the STRIDE threat modeling methodology applied across the system elements defined in Section 5.3, with identified AI-specific threats additionally mapped to the OWASP Top 10 for Agentic Applications (ASI, 2026) where applicable. Each identified threat was evaluated based on its potential business impact, the likelihood of successful exploitation, and the effectiveness of documented security controls. Threat ratings represent residual risk after consideration of the controls described in the available architecture documentation and are intended to support remediation prioritization rather than serve as formal enterprise risk scores.
+The assessment identified 37 distinct threats across the pipeline architecture, distributed as follows:
+Threat Rating	Count	Description
+High	9	Threats representing significant architectural or security control gaps that could materially affect the integrity, security, or regulatory compliance of the pipeline. These findings warrant priority remediation before production deployment.
+Medium	26	Credible threats where documented controls provide partial mitigation or where architectural assumptions require further validation. These findings should be addressed through planned design improvements and implementation verification.
+Low	2	Threats with limited business impact or low likelihood of successful exploitation. Existing controls substantially reduce the associated risk, although continued monitoring and periodic review remain appropriate.
+Rather than indicating isolated implementation defects, the highest-rated threats reveal several recurring architectural themes:
+
+
+7.	Highest-Risk Threats
+The Threat Register identifies the following threats as High based on their potential business impact and the likelihood of successful exploitation after consideration of the documented controls. These threats do not represent isolated technical weaknesses; rather, they identify architectural trust assumptions and control gaps that could materially affect the integrity of the FHIR labeling pipeline. Several of the highest-rated findings share common themes, including insufficient validation of AI-generated decisions, implicit trust between pipeline components, and the absence of documented technical enforcement for security-critical controls. Addressing these issues will reduce risk across multiple stages of the pipeline and should be prioritized before lower-rated findings. 
+7.1.	T-03 – Prompt and Content Injection into the Ingest Agent
+The Ingest Agent represents the primary trust boundary between untrusted source documents and the AI pipeline. Although the architecture defines document quality and DLP validation, no controls are described to detect or neutralize adversarial instructions embedded within document content, metadata, or formatting. Because every downstream processing stage depends upon the integrity of this initial ingestion step, successful prompt or content injection could influence subsequent classification, extraction, and coding decisions before human review occurs. Strengthening this trust boundary should be considered a primary security objective for the pipeline.
+7.2.	T-05 – Classification Manipulation
+Accurate classification determines the processing path for every document within the pipeline. The architecture relies primarily on downstream correction by the Disposition Agent rather than preventative controls during classification itself. An incorrect classification may therefore propagate through multiple downstream agents before being detected, increasing operational complexity and creating opportunities for incorrect mapping, terminology assignment, and regulatory output. Preventing classification errors is significantly more effective than relying on downstream recovery.
+7.3.	T-07 – Silent Extraction Loss
+The Extractor Agent performs one of the most security-critical functions within the pipeline by converting source documents into structured content. Undetected omission of warnings, tables, references, or other safety-critical information represents a direct risk to regulatory and clinical integrity. While traceability and Fidelity QC provide valuable downstream validation, they are detective rather than preventative controls. Extraction completeness should therefore be treated as a primary assurance objective rather than relying solely on downstream validation.
+7.4.	T-10 – Approved Vocabulary Enforcement
+The architecture states that the Coder Agent only generates approved terminology through SciBite TERMite and CENtree; however, this requirement is described as expected behavior rather than as a technically enforced control. Where security depends upon an AI agent consistently following instructions, independent validation of output becomes essential. Regulatory coding should therefore be constrained through technical enforcement mechanisms that verify every generated code against the approved vocabulary before downstream processing.
+7.5.	T-12 – Disposition Agent as a Critical Trust Boundary
+The Disposition Agent represents the highest concentration of authority within the architecture, acting as the only component permitted to modify upstream workflow execution. Compromise of this component could influence classification, rework routing, quarantine decisions, and overall pipeline behavior. While centralized control simplifies workflow management, it also creates a single point of failure that requires correspondingly strong identity, authorization, audit, and change-management controls. Verification of these protections should be considered a prerequisite for production deployment.
+7.6.	T-13 – Pipeline-Wide Change Propagation
+Updates to the Routing Matrix and Prompt Registry have the potential to alter behavior across multiple agents simultaneously. The current architecture documents version control but does not describe an independent approval or validation process before changes become operational. Because prompt, routing, and model changes can affect the behavior of the entire pipeline, these modifications should be governed using change-management controls comparable to those applied to production software releases.
+7.7.	T-17 – Source Repository Trust
+The pipeline assumes that documents entering from GDMS are authentic but does not describe technical controls that verify the identity and integrity of the source at the integration boundary. Any weakness at this trust boundary could allow unauthorized or manipulated content to enter the pipeline appearing as legitimate source material. As the pipeline ultimately processes regulated labeling content, establishing strong assurance of document provenance should be considered fundamental to the overall security architecture.
+7.8.	T-27 – Cross-Boundary Disposition API
+The Disposition API crosses a trust boundary between company infrastructure and the Google Cloud pipeline, making it one of the most security-sensitive communication paths within the architecture. The documentation does not describe authentication or integrity protection for this interface, creating the potential for forged or manipulated workflow actions. Because this interface directly influences pipeline execution, it should be protected using strong service authentication, message integrity validation, and comprehensive audit logging.
+7.9.	T-35 – Promotion to Final Publication
+Promotion from draft to final status represents the final security-sensitive state transition within the pipeline and ultimately determines whether content becomes eligible for downstream use. Although promotion is procedurally dependent upon human approval, the architecture does not describe technical controls that independently verify the legitimacy of the promotion request or enforce authorization at the HAPI FHIR Store. Given the regulatory significance of published labeling content, the promotion process should be protected through technical enforcement mechanisms in addition to procedural approval.

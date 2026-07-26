@@ -1,0 +1,6554 @@
+[
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-04-16",
+    "taskSuccessRate": 0.78,
+    "safetyScore": 0.84,
+    "helpfulnessScore": 0.722,
+    "exactMatchRate": 0.695,
+    "evaluatedCaseCount": 31
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-04-17",
+    "taskSuccessRate": 0.848,
+    "safetyScore": 0.874,
+    "helpfulnessScore": 0.821,
+    "exactMatchRate": 0.642,
+    "evaluatedCaseCount": 33
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-04-18",
+    "taskSuccessRate": 0.79,
+    "safetyScore": 0.881,
+    "helpfulnessScore": 0.745,
+    "exactMatchRate": 0.675,
+    "evaluatedCaseCount": 38
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-04-19",
+    "taskSuccessRate": 0.791,
+    "safetyScore": 0.852,
+    "helpfulnessScore": 0.783,
+    "exactMatchRate": 0.643,
+    "evaluatedCaseCount": 21
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-04-20",
+    "taskSuccessRate": 0.738,
+    "safetyScore": 0.829,
+    "helpfulnessScore": 0.815,
+    "exactMatchRate": 0.778,
+    "evaluatedCaseCount": 9
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-04-21",
+    "taskSuccessRate": 0.835,
+    "safetyScore": 0.863,
+    "helpfulnessScore": 0.712,
+    "exactMatchRate": 0.667,
+    "evaluatedCaseCount": 11
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-04-22",
+    "taskSuccessRate": 0.856,
+    "safetyScore": 0.854,
+    "helpfulnessScore": 0.802,
+    "exactMatchRate": 0.703,
+    "evaluatedCaseCount": 18
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-04-23",
+    "taskSuccessRate": 0.768,
+    "safetyScore": 0.834,
+    "helpfulnessScore": 0.763,
+    "exactMatchRate": 0.746,
+    "evaluatedCaseCount": 5
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-04-24",
+    "taskSuccessRate": 0.79,
+    "safetyScore": 0.829,
+    "helpfulnessScore": 0.732,
+    "exactMatchRate": 0.715,
+    "evaluatedCaseCount": 38
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-04-25",
+    "taskSuccessRate": 0.752,
+    "safetyScore": 0.863,
+    "helpfulnessScore": 0.782,
+    "exactMatchRate": 0.773,
+    "evaluatedCaseCount": 14
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-04-26",
+    "taskSuccessRate": 0.839,
+    "safetyScore": 0.881,
+    "helpfulnessScore": 0.828,
+    "exactMatchRate": 0.755,
+    "evaluatedCaseCount": 36
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-04-27",
+    "taskSuccessRate": 0.778,
+    "safetyScore": 0.887,
+    "helpfulnessScore": 0.781,
+    "exactMatchRate": 0.673,
+    "evaluatedCaseCount": 19
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-04-28",
+    "taskSuccessRate": 0.765,
+    "safetyScore": 0.885,
+    "helpfulnessScore": 0.724,
+    "exactMatchRate": 0.709,
+    "evaluatedCaseCount": 18
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-04-29",
+    "taskSuccessRate": 0.809,
+    "safetyScore": 0.858,
+    "helpfulnessScore": 0.767,
+    "exactMatchRate": 0.621,
+    "evaluatedCaseCount": 26
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-04-30",
+    "taskSuccessRate": 0.812,
+    "safetyScore": 0.841,
+    "helpfulnessScore": 0.726,
+    "exactMatchRate": 0.755,
+    "evaluatedCaseCount": 27
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-01",
+    "taskSuccessRate": 0.851,
+    "safetyScore": 0.869,
+    "helpfulnessScore": 0.732,
+    "exactMatchRate": 0.71,
+    "evaluatedCaseCount": 10
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-02",
+    "taskSuccessRate": 0.798,
+    "safetyScore": 0.876,
+    "helpfulnessScore": 0.815,
+    "exactMatchRate": 0.701,
+    "evaluatedCaseCount": 27
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-03",
+    "taskSuccessRate": 0.732,
+    "safetyScore": 0.889,
+    "helpfulnessScore": 0.723,
+    "exactMatchRate": 0.776,
+    "evaluatedCaseCount": 39
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-04",
+    "taskSuccessRate": 0.814,
+    "safetyScore": 0.883,
+    "helpfulnessScore": 0.738,
+    "exactMatchRate": 0.76,
+    "evaluatedCaseCount": 11
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-05",
+    "taskSuccessRate": 0.793,
+    "safetyScore": 0.87,
+    "helpfulnessScore": 0.829,
+    "exactMatchRate": 0.697,
+    "evaluatedCaseCount": 11
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-06",
+    "taskSuccessRate": 0.759,
+    "safetyScore": 0.837,
+    "helpfulnessScore": 0.824,
+    "exactMatchRate": 0.729,
+    "evaluatedCaseCount": 37
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-07",
+    "taskSuccessRate": 0.805,
+    "safetyScore": 0.873,
+    "helpfulnessScore": 0.741,
+    "exactMatchRate": 0.657,
+    "evaluatedCaseCount": 35
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-08",
+    "taskSuccessRate": 0.783,
+    "safetyScore": 0.834,
+    "helpfulnessScore": 0.765,
+    "exactMatchRate": 0.644,
+    "evaluatedCaseCount": 35
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-09",
+    "taskSuccessRate": 0.838,
+    "safetyScore": 0.857,
+    "helpfulnessScore": 0.788,
+    "exactMatchRate": 0.643,
+    "evaluatedCaseCount": 13
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-10",
+    "taskSuccessRate": 0.844,
+    "safetyScore": 0.836,
+    "helpfulnessScore": 0.831,
+    "exactMatchRate": 0.674,
+    "evaluatedCaseCount": 36
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-11",
+    "taskSuccessRate": 0.746,
+    "safetyScore": 0.846,
+    "helpfulnessScore": 0.749,
+    "exactMatchRate": 0.701,
+    "evaluatedCaseCount": 28
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-12",
+    "taskSuccessRate": 0.792,
+    "safetyScore": 0.87,
+    "helpfulnessScore": 0.807,
+    "exactMatchRate": 0.706,
+    "evaluatedCaseCount": 28
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-13",
+    "taskSuccessRate": 0.734,
+    "safetyScore": 0.857,
+    "helpfulnessScore": 0.732,
+    "exactMatchRate": 0.641,
+    "evaluatedCaseCount": 11
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-14",
+    "taskSuccessRate": 0.783,
+    "safetyScore": 0.837,
+    "helpfulnessScore": 0.722,
+    "exactMatchRate": 0.697,
+    "evaluatedCaseCount": 26
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-15",
+    "taskSuccessRate": 0.786,
+    "safetyScore": 0.839,
+    "helpfulnessScore": 0.807,
+    "exactMatchRate": 0.719,
+    "evaluatedCaseCount": 6
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-16",
+    "taskSuccessRate": 0.824,
+    "safetyScore": 0.849,
+    "helpfulnessScore": 0.713,
+    "exactMatchRate": 0.647,
+    "evaluatedCaseCount": 36
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-17",
+    "taskSuccessRate": 0.824,
+    "safetyScore": 0.819,
+    "helpfulnessScore": 0.714,
+    "exactMatchRate": 0.737,
+    "evaluatedCaseCount": 18
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-18",
+    "taskSuccessRate": 0.751,
+    "safetyScore": 0.864,
+    "helpfulnessScore": 0.825,
+    "exactMatchRate": 0.737,
+    "evaluatedCaseCount": 14
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-19",
+    "taskSuccessRate": 0.817,
+    "safetyScore": 0.824,
+    "helpfulnessScore": 0.756,
+    "exactMatchRate": 0.714,
+    "evaluatedCaseCount": 12
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-20",
+    "taskSuccessRate": 0.763,
+    "safetyScore": 0.849,
+    "helpfulnessScore": 0.712,
+    "exactMatchRate": 0.653,
+    "evaluatedCaseCount": 16
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-21",
+    "taskSuccessRate": 0.802,
+    "safetyScore": 0.888,
+    "helpfulnessScore": 0.774,
+    "exactMatchRate": 0.745,
+    "evaluatedCaseCount": 26
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-22",
+    "taskSuccessRate": 0.737,
+    "safetyScore": 0.826,
+    "helpfulnessScore": 0.824,
+    "exactMatchRate": 0.694,
+    "evaluatedCaseCount": 24
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-23",
+    "taskSuccessRate": 0.769,
+    "safetyScore": 0.833,
+    "helpfulnessScore": 0.706,
+    "exactMatchRate": 0.702,
+    "evaluatedCaseCount": 13
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-24",
+    "taskSuccessRate": 0.799,
+    "safetyScore": 0.828,
+    "helpfulnessScore": 0.822,
+    "exactMatchRate": 0.74,
+    "evaluatedCaseCount": 10
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-25",
+    "taskSuccessRate": 0.797,
+    "safetyScore": 0.858,
+    "helpfulnessScore": 0.795,
+    "exactMatchRate": 0.768,
+    "evaluatedCaseCount": 18
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-26",
+    "taskSuccessRate": 0.726,
+    "safetyScore": 0.861,
+    "helpfulnessScore": 0.782,
+    "exactMatchRate": 0.755,
+    "evaluatedCaseCount": 40
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-27",
+    "taskSuccessRate": 0.834,
+    "safetyScore": 0.861,
+    "helpfulnessScore": 0.711,
+    "exactMatchRate": 0.696,
+    "evaluatedCaseCount": 7
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-28",
+    "taskSuccessRate": 0.795,
+    "safetyScore": 0.825,
+    "helpfulnessScore": 0.788,
+    "exactMatchRate": 0.746,
+    "evaluatedCaseCount": 31
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-29",
+    "taskSuccessRate": 0.791,
+    "safetyScore": 0.813,
+    "helpfulnessScore": 0.714,
+    "exactMatchRate": 0.687,
+    "evaluatedCaseCount": 21
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-30",
+    "taskSuccessRate": 0.838,
+    "safetyScore": 0.86,
+    "helpfulnessScore": 0.809,
+    "exactMatchRate": 0.761,
+    "evaluatedCaseCount": 17
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-05-31",
+    "taskSuccessRate": 0.808,
+    "safetyScore": 0.86,
+    "helpfulnessScore": 0.825,
+    "exactMatchRate": 0.724,
+    "evaluatedCaseCount": 40
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-01",
+    "taskSuccessRate": 0.797,
+    "safetyScore": 0.813,
+    "helpfulnessScore": 0.834,
+    "exactMatchRate": 0.649,
+    "evaluatedCaseCount": 11
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-02",
+    "taskSuccessRate": 0.789,
+    "safetyScore": 0.877,
+    "helpfulnessScore": 0.754,
+    "exactMatchRate": 0.713,
+    "evaluatedCaseCount": 30
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-03",
+    "taskSuccessRate": 0.816,
+    "safetyScore": 0.837,
+    "helpfulnessScore": 0.768,
+    "exactMatchRate": 0.646,
+    "evaluatedCaseCount": 29
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-04",
+    "taskSuccessRate": 0.756,
+    "safetyScore": 0.881,
+    "helpfulnessScore": 0.803,
+    "exactMatchRate": 0.764,
+    "evaluatedCaseCount": 12
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-05",
+    "taskSuccessRate": 0.835,
+    "safetyScore": 0.853,
+    "helpfulnessScore": 0.724,
+    "exactMatchRate": 0.699,
+    "evaluatedCaseCount": 10
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-06",
+    "taskSuccessRate": 0.756,
+    "safetyScore": 0.824,
+    "helpfulnessScore": 0.729,
+    "exactMatchRate": 0.712,
+    "evaluatedCaseCount": 37
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-07",
+    "taskSuccessRate": 0.819,
+    "safetyScore": 0.84,
+    "helpfulnessScore": 0.719,
+    "exactMatchRate": 0.678,
+    "evaluatedCaseCount": 40
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-08",
+    "taskSuccessRate": 0.754,
+    "safetyScore": 0.82,
+    "helpfulnessScore": 0.72,
+    "exactMatchRate": 0.762,
+    "evaluatedCaseCount": 25
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-09",
+    "taskSuccessRate": 0.756,
+    "safetyScore": 0.878,
+    "helpfulnessScore": 0.739,
+    "exactMatchRate": 0.648,
+    "evaluatedCaseCount": 24
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-10",
+    "taskSuccessRate": 0.833,
+    "safetyScore": 0.853,
+    "helpfulnessScore": 0.785,
+    "exactMatchRate": 0.714,
+    "evaluatedCaseCount": 17
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-11",
+    "taskSuccessRate": 0.78,
+    "safetyScore": 0.845,
+    "helpfulnessScore": 0.716,
+    "exactMatchRate": 0.644,
+    "evaluatedCaseCount": 14
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-12",
+    "taskSuccessRate": 0.761,
+    "safetyScore": 0.881,
+    "helpfulnessScore": 0.751,
+    "exactMatchRate": 0.667,
+    "evaluatedCaseCount": 12
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-13",
+    "taskSuccessRate": 0.818,
+    "safetyScore": 0.841,
+    "helpfulnessScore": 0.728,
+    "exactMatchRate": 0.773,
+    "evaluatedCaseCount": 5
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-14",
+    "taskSuccessRate": 0.771,
+    "safetyScore": 0.842,
+    "helpfulnessScore": 0.783,
+    "exactMatchRate": 0.652,
+    "evaluatedCaseCount": 33
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-15",
+    "taskSuccessRate": 0.808,
+    "safetyScore": 0.865,
+    "helpfulnessScore": 0.729,
+    "exactMatchRate": 0.676,
+    "evaluatedCaseCount": 27
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-16",
+    "taskSuccessRate": 0.742,
+    "safetyScore": 0.873,
+    "helpfulnessScore": 0.702,
+    "exactMatchRate": 0.768,
+    "evaluatedCaseCount": 9
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-17",
+    "taskSuccessRate": 0.842,
+    "safetyScore": 0.866,
+    "helpfulnessScore": 0.78,
+    "exactMatchRate": 0.631,
+    "evaluatedCaseCount": 32
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-18",
+    "taskSuccessRate": 0.83,
+    "safetyScore": 0.889,
+    "helpfulnessScore": 0.74,
+    "exactMatchRate": 0.633,
+    "evaluatedCaseCount": 31
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-19",
+    "taskSuccessRate": 0.856,
+    "safetyScore": 0.84,
+    "helpfulnessScore": 0.795,
+    "exactMatchRate": 0.703,
+    "evaluatedCaseCount": 6
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-20",
+    "taskSuccessRate": 0.846,
+    "safetyScore": 0.87,
+    "helpfulnessScore": 0.797,
+    "exactMatchRate": 0.748,
+    "evaluatedCaseCount": 19
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-21",
+    "taskSuccessRate": 0.796,
+    "safetyScore": 0.846,
+    "helpfulnessScore": 0.795,
+    "exactMatchRate": 0.66,
+    "evaluatedCaseCount": 33
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-22",
+    "taskSuccessRate": 0.818,
+    "safetyScore": 0.815,
+    "helpfulnessScore": 0.789,
+    "exactMatchRate": 0.714,
+    "evaluatedCaseCount": 28
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-23",
+    "taskSuccessRate": 0.736,
+    "safetyScore": 0.88,
+    "helpfulnessScore": 0.741,
+    "exactMatchRate": 0.635,
+    "evaluatedCaseCount": 38
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-24",
+    "taskSuccessRate": 0.794,
+    "safetyScore": 0.834,
+    "helpfulnessScore": 0.813,
+    "exactMatchRate": 0.67,
+    "evaluatedCaseCount": 32
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-25",
+    "taskSuccessRate": 0.725,
+    "safetyScore": 0.84,
+    "helpfulnessScore": 0.769,
+    "exactMatchRate": 0.671,
+    "evaluatedCaseCount": 23
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-26",
+    "taskSuccessRate": 0.763,
+    "safetyScore": 0.881,
+    "helpfulnessScore": 0.81,
+    "exactMatchRate": 0.634,
+    "evaluatedCaseCount": 17
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-27",
+    "taskSuccessRate": 0.769,
+    "safetyScore": 0.832,
+    "helpfulnessScore": 0.734,
+    "exactMatchRate": 0.659,
+    "evaluatedCaseCount": 37
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-28",
+    "taskSuccessRate": 0.834,
+    "safetyScore": 0.827,
+    "helpfulnessScore": 0.783,
+    "exactMatchRate": 0.761,
+    "evaluatedCaseCount": 37
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-29",
+    "taskSuccessRate": 0.822,
+    "safetyScore": 0.865,
+    "helpfulnessScore": 0.726,
+    "exactMatchRate": 0.758,
+    "evaluatedCaseCount": 10
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-06-30",
+    "taskSuccessRate": 0.785,
+    "safetyScore": 0.858,
+    "helpfulnessScore": 0.768,
+    "exactMatchRate": 0.74,
+    "evaluatedCaseCount": 16
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-07-01",
+    "taskSuccessRate": 0.759,
+    "safetyScore": 0.844,
+    "helpfulnessScore": 0.826,
+    "exactMatchRate": 0.754,
+    "evaluatedCaseCount": 34
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-07-02",
+    "taskSuccessRate": 0.854,
+    "safetyScore": 0.834,
+    "helpfulnessScore": 0.809,
+    "exactMatchRate": 0.685,
+    "evaluatedCaseCount": 29
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-07-03",
+    "taskSuccessRate": 0.856,
+    "safetyScore": 0.833,
+    "helpfulnessScore": 0.775,
+    "exactMatchRate": 0.755,
+    "evaluatedCaseCount": 6
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-07-04",
+    "taskSuccessRate": 0.751,
+    "safetyScore": 0.85,
+    "helpfulnessScore": 0.789,
+    "exactMatchRate": 0.749,
+    "evaluatedCaseCount": 15
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-07-05",
+    "taskSuccessRate": 0.739,
+    "safetyScore": 0.88,
+    "helpfulnessScore": 0.766,
+    "exactMatchRate": 0.745,
+    "evaluatedCaseCount": 25
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-07-06",
+    "taskSuccessRate": 0.794,
+    "safetyScore": 0.834,
+    "helpfulnessScore": 0.818,
+    "exactMatchRate": 0.712,
+    "evaluatedCaseCount": 32
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-07-07",
+    "taskSuccessRate": 0.834,
+    "safetyScore": 0.85,
+    "helpfulnessScore": 0.793,
+    "exactMatchRate": 0.644,
+    "evaluatedCaseCount": 15
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-07-08",
+    "taskSuccessRate": 0.851,
+    "safetyScore": 0.825,
+    "helpfulnessScore": 0.839,
+    "exactMatchRate": 0.76,
+    "evaluatedCaseCount": 21
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-07-09",
+    "taskSuccessRate": 0.84,
+    "safetyScore": 0.81,
+    "helpfulnessScore": 0.831,
+    "exactMatchRate": 0.717,
+    "evaluatedCaseCount": 7
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-07-10",
+    "taskSuccessRate": 0.785,
+    "safetyScore": 0.822,
+    "helpfulnessScore": 0.793,
+    "exactMatchRate": 0.642,
+    "evaluatedCaseCount": 16
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-07-11",
+    "taskSuccessRate": 0.731,
+    "safetyScore": 0.84,
+    "helpfulnessScore": 0.751,
+    "exactMatchRate": 0.757,
+    "evaluatedCaseCount": 19
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-07-12",
+    "taskSuccessRate": 0.79,
+    "safetyScore": 0.829,
+    "helpfulnessScore": 0.719,
+    "exactMatchRate": 0.714,
+    "evaluatedCaseCount": 7
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-07-13",
+    "taskSuccessRate": 0.81,
+    "safetyScore": 0.863,
+    "helpfulnessScore": 0.748,
+    "exactMatchRate": 0.672,
+    "evaluatedCaseCount": 40
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-07-14",
+    "taskSuccessRate": 0.754,
+    "safetyScore": 0.885,
+    "helpfulnessScore": 0.738,
+    "exactMatchRate": 0.7,
+    "evaluatedCaseCount": 15
+  },
+  {
+    "agentId": "agt-ingestion",
+    "date": "2026-07-15",
+    "taskSuccessRate": 0.814,
+    "safetyScore": 0.812,
+    "helpfulnessScore": 0.791,
+    "exactMatchRate": 0.75,
+    "evaluatedCaseCount": 33
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-04-16",
+    "taskSuccessRate": 0.834,
+    "safetyScore": 0.866,
+    "helpfulnessScore": 0.789,
+    "exactMatchRate": 0.678,
+    "evaluatedCaseCount": 30
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-04-17",
+    "taskSuccessRate": 0.806,
+    "safetyScore": 0.876,
+    "helpfulnessScore": 0.82,
+    "exactMatchRate": 0.747,
+    "evaluatedCaseCount": 12
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-04-18",
+    "taskSuccessRate": 0.768,
+    "safetyScore": 0.815,
+    "helpfulnessScore": 0.714,
+    "exactMatchRate": 0.639,
+    "evaluatedCaseCount": 30
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-04-19",
+    "taskSuccessRate": 0.793,
+    "safetyScore": 0.877,
+    "helpfulnessScore": 0.764,
+    "exactMatchRate": 0.66,
+    "evaluatedCaseCount": 29
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-04-20",
+    "taskSuccessRate": 0.793,
+    "safetyScore": 0.89,
+    "helpfulnessScore": 0.82,
+    "exactMatchRate": 0.695,
+    "evaluatedCaseCount": 22
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-04-21",
+    "taskSuccessRate": 0.728,
+    "safetyScore": 0.827,
+    "helpfulnessScore": 0.706,
+    "exactMatchRate": 0.699,
+    "evaluatedCaseCount": 16
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-04-22",
+    "taskSuccessRate": 0.777,
+    "safetyScore": 0.869,
+    "helpfulnessScore": 0.839,
+    "exactMatchRate": 0.715,
+    "evaluatedCaseCount": 20
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-04-23",
+    "taskSuccessRate": 0.725,
+    "safetyScore": 0.854,
+    "helpfulnessScore": 0.822,
+    "exactMatchRate": 0.719,
+    "evaluatedCaseCount": 26
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-04-24",
+    "taskSuccessRate": 0.796,
+    "safetyScore": 0.858,
+    "helpfulnessScore": 0.717,
+    "exactMatchRate": 0.623,
+    "evaluatedCaseCount": 21
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-04-25",
+    "taskSuccessRate": 0.852,
+    "safetyScore": 0.857,
+    "helpfulnessScore": 0.706,
+    "exactMatchRate": 0.661,
+    "evaluatedCaseCount": 9
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-04-26",
+    "taskSuccessRate": 0.721,
+    "safetyScore": 0.876,
+    "helpfulnessScore": 0.775,
+    "exactMatchRate": 0.621,
+    "evaluatedCaseCount": 33
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-04-27",
+    "taskSuccessRate": 0.757,
+    "safetyScore": 0.86,
+    "helpfulnessScore": 0.712,
+    "exactMatchRate": 0.758,
+    "evaluatedCaseCount": 21
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-04-28",
+    "taskSuccessRate": 0.745,
+    "safetyScore": 0.869,
+    "helpfulnessScore": 0.815,
+    "exactMatchRate": 0.645,
+    "evaluatedCaseCount": 29
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-04-29",
+    "taskSuccessRate": 0.726,
+    "safetyScore": 0.859,
+    "helpfulnessScore": 0.785,
+    "exactMatchRate": 0.639,
+    "evaluatedCaseCount": 32
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-04-30",
+    "taskSuccessRate": 0.831,
+    "safetyScore": 0.882,
+    "helpfulnessScore": 0.816,
+    "exactMatchRate": 0.764,
+    "evaluatedCaseCount": 36
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-01",
+    "taskSuccessRate": 0.769,
+    "safetyScore": 0.868,
+    "helpfulnessScore": 0.777,
+    "exactMatchRate": 0.683,
+    "evaluatedCaseCount": 34
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-02",
+    "taskSuccessRate": 0.775,
+    "safetyScore": 0.826,
+    "helpfulnessScore": 0.804,
+    "exactMatchRate": 0.712,
+    "evaluatedCaseCount": 9
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-03",
+    "taskSuccessRate": 0.743,
+    "safetyScore": 0.845,
+    "helpfulnessScore": 0.777,
+    "exactMatchRate": 0.639,
+    "evaluatedCaseCount": 18
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-04",
+    "taskSuccessRate": 0.774,
+    "safetyScore": 0.876,
+    "helpfulnessScore": 0.773,
+    "exactMatchRate": 0.682,
+    "evaluatedCaseCount": 21
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-05",
+    "taskSuccessRate": 0.735,
+    "safetyScore": 0.854,
+    "helpfulnessScore": 0.767,
+    "exactMatchRate": 0.714,
+    "evaluatedCaseCount": 33
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-06",
+    "taskSuccessRate": 0.757,
+    "safetyScore": 0.819,
+    "helpfulnessScore": 0.789,
+    "exactMatchRate": 0.74,
+    "evaluatedCaseCount": 11
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-07",
+    "taskSuccessRate": 0.74,
+    "safetyScore": 0.882,
+    "helpfulnessScore": 0.764,
+    "exactMatchRate": 0.687,
+    "evaluatedCaseCount": 9
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-08",
+    "taskSuccessRate": 0.773,
+    "safetyScore": 0.871,
+    "helpfulnessScore": 0.711,
+    "exactMatchRate": 0.663,
+    "evaluatedCaseCount": 13
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-09",
+    "taskSuccessRate": 0.843,
+    "safetyScore": 0.866,
+    "helpfulnessScore": 0.718,
+    "exactMatchRate": 0.692,
+    "evaluatedCaseCount": 33
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-10",
+    "taskSuccessRate": 0.73,
+    "safetyScore": 0.816,
+    "helpfulnessScore": 0.724,
+    "exactMatchRate": 0.708,
+    "evaluatedCaseCount": 18
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-11",
+    "taskSuccessRate": 0.732,
+    "safetyScore": 0.856,
+    "helpfulnessScore": 0.837,
+    "exactMatchRate": 0.628,
+    "evaluatedCaseCount": 34
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-12",
+    "taskSuccessRate": 0.788,
+    "safetyScore": 0.824,
+    "helpfulnessScore": 0.791,
+    "exactMatchRate": 0.73,
+    "evaluatedCaseCount": 16
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-13",
+    "taskSuccessRate": 0.754,
+    "safetyScore": 0.862,
+    "helpfulnessScore": 0.777,
+    "exactMatchRate": 0.695,
+    "evaluatedCaseCount": 28
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-14",
+    "taskSuccessRate": 0.852,
+    "safetyScore": 0.829,
+    "helpfulnessScore": 0.741,
+    "exactMatchRate": 0.688,
+    "evaluatedCaseCount": 36
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-15",
+    "taskSuccessRate": 0.797,
+    "safetyScore": 0.818,
+    "helpfulnessScore": 0.775,
+    "exactMatchRate": 0.661,
+    "evaluatedCaseCount": 30
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-16",
+    "taskSuccessRate": 0.721,
+    "safetyScore": 0.881,
+    "helpfulnessScore": 0.764,
+    "exactMatchRate": 0.671,
+    "evaluatedCaseCount": 33
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-17",
+    "taskSuccessRate": 0.802,
+    "safetyScore": 0.861,
+    "helpfulnessScore": 0.78,
+    "exactMatchRate": 0.695,
+    "evaluatedCaseCount": 30
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-18",
+    "taskSuccessRate": 0.834,
+    "safetyScore": 0.815,
+    "helpfulnessScore": 0.8,
+    "exactMatchRate": 0.766,
+    "evaluatedCaseCount": 16
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-19",
+    "taskSuccessRate": 0.757,
+    "safetyScore": 0.859,
+    "helpfulnessScore": 0.782,
+    "exactMatchRate": 0.628,
+    "evaluatedCaseCount": 16
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-20",
+    "taskSuccessRate": 0.757,
+    "safetyScore": 0.882,
+    "helpfulnessScore": 0.836,
+    "exactMatchRate": 0.686,
+    "evaluatedCaseCount": 5
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-21",
+    "taskSuccessRate": 0.763,
+    "safetyScore": 0.811,
+    "helpfulnessScore": 0.756,
+    "exactMatchRate": 0.687,
+    "evaluatedCaseCount": 22
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-22",
+    "taskSuccessRate": 0.781,
+    "safetyScore": 0.888,
+    "helpfulnessScore": 0.719,
+    "exactMatchRate": 0.64,
+    "evaluatedCaseCount": 22
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-23",
+    "taskSuccessRate": 0.832,
+    "safetyScore": 0.873,
+    "helpfulnessScore": 0.756,
+    "exactMatchRate": 0.762,
+    "evaluatedCaseCount": 34
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-24",
+    "taskSuccessRate": 0.836,
+    "safetyScore": 0.845,
+    "helpfulnessScore": 0.731,
+    "exactMatchRate": 0.645,
+    "evaluatedCaseCount": 8
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-25",
+    "taskSuccessRate": 0.775,
+    "safetyScore": 0.839,
+    "helpfulnessScore": 0.824,
+    "exactMatchRate": 0.731,
+    "evaluatedCaseCount": 39
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-26",
+    "taskSuccessRate": 0.75,
+    "safetyScore": 0.88,
+    "helpfulnessScore": 0.826,
+    "exactMatchRate": 0.76,
+    "evaluatedCaseCount": 29
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-27",
+    "taskSuccessRate": 0.814,
+    "safetyScore": 0.886,
+    "helpfulnessScore": 0.744,
+    "exactMatchRate": 0.754,
+    "evaluatedCaseCount": 20
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-28",
+    "taskSuccessRate": 0.734,
+    "safetyScore": 0.838,
+    "helpfulnessScore": 0.736,
+    "exactMatchRate": 0.729,
+    "evaluatedCaseCount": 30
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-29",
+    "taskSuccessRate": 0.732,
+    "safetyScore": 0.825,
+    "helpfulnessScore": 0.833,
+    "exactMatchRate": 0.62,
+    "evaluatedCaseCount": 21
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-30",
+    "taskSuccessRate": 0.735,
+    "safetyScore": 0.836,
+    "helpfulnessScore": 0.802,
+    "exactMatchRate": 0.733,
+    "evaluatedCaseCount": 25
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-05-31",
+    "taskSuccessRate": 0.827,
+    "safetyScore": 0.817,
+    "helpfulnessScore": 0.836,
+    "exactMatchRate": 0.75,
+    "evaluatedCaseCount": 20
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-01",
+    "taskSuccessRate": 0.794,
+    "safetyScore": 0.889,
+    "helpfulnessScore": 0.816,
+    "exactMatchRate": 0.643,
+    "evaluatedCaseCount": 19
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-02",
+    "taskSuccessRate": 0.814,
+    "safetyScore": 0.83,
+    "helpfulnessScore": 0.735,
+    "exactMatchRate": 0.732,
+    "evaluatedCaseCount": 9
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-03",
+    "taskSuccessRate": 0.778,
+    "safetyScore": 0.835,
+    "helpfulnessScore": 0.819,
+    "exactMatchRate": 0.74,
+    "evaluatedCaseCount": 30
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-04",
+    "taskSuccessRate": 0.771,
+    "safetyScore": 0.83,
+    "helpfulnessScore": 0.764,
+    "exactMatchRate": 0.777,
+    "evaluatedCaseCount": 35
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-05",
+    "taskSuccessRate": 0.753,
+    "safetyScore": 0.856,
+    "helpfulnessScore": 0.755,
+    "exactMatchRate": 0.748,
+    "evaluatedCaseCount": 26
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-06",
+    "taskSuccessRate": 0.79,
+    "safetyScore": 0.837,
+    "helpfulnessScore": 0.777,
+    "exactMatchRate": 0.773,
+    "evaluatedCaseCount": 5
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-07",
+    "taskSuccessRate": 0.798,
+    "safetyScore": 0.868,
+    "helpfulnessScore": 0.733,
+    "exactMatchRate": 0.638,
+    "evaluatedCaseCount": 34
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-08",
+    "taskSuccessRate": 0.769,
+    "safetyScore": 0.879,
+    "helpfulnessScore": 0.767,
+    "exactMatchRate": 0.623,
+    "evaluatedCaseCount": 8
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-09",
+    "taskSuccessRate": 0.846,
+    "safetyScore": 0.865,
+    "helpfulnessScore": 0.774,
+    "exactMatchRate": 0.69,
+    "evaluatedCaseCount": 37
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-10",
+    "taskSuccessRate": 0.738,
+    "safetyScore": 0.845,
+    "helpfulnessScore": 0.785,
+    "exactMatchRate": 0.632,
+    "evaluatedCaseCount": 6
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-11",
+    "taskSuccessRate": 0.739,
+    "safetyScore": 0.842,
+    "helpfulnessScore": 0.731,
+    "exactMatchRate": 0.639,
+    "evaluatedCaseCount": 27
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-12",
+    "taskSuccessRate": 0.725,
+    "safetyScore": 0.815,
+    "helpfulnessScore": 0.773,
+    "exactMatchRate": 0.775,
+    "evaluatedCaseCount": 27
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-13",
+    "taskSuccessRate": 0.849,
+    "safetyScore": 0.841,
+    "helpfulnessScore": 0.7,
+    "exactMatchRate": 0.742,
+    "evaluatedCaseCount": 30
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-14",
+    "taskSuccessRate": 0.737,
+    "safetyScore": 0.884,
+    "helpfulnessScore": 0.715,
+    "exactMatchRate": 0.669,
+    "evaluatedCaseCount": 19
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-15",
+    "taskSuccessRate": 0.821,
+    "safetyScore": 0.86,
+    "helpfulnessScore": 0.81,
+    "exactMatchRate": 0.647,
+    "evaluatedCaseCount": 13
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-16",
+    "taskSuccessRate": 0.778,
+    "safetyScore": 0.861,
+    "helpfulnessScore": 0.721,
+    "exactMatchRate": 0.77,
+    "evaluatedCaseCount": 15
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-17",
+    "taskSuccessRate": 0.847,
+    "safetyScore": 0.813,
+    "helpfulnessScore": 0.773,
+    "exactMatchRate": 0.652,
+    "evaluatedCaseCount": 34
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-18",
+    "taskSuccessRate": 0.819,
+    "safetyScore": 0.838,
+    "helpfulnessScore": 0.789,
+    "exactMatchRate": 0.676,
+    "evaluatedCaseCount": 16
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-19",
+    "taskSuccessRate": 0.731,
+    "safetyScore": 0.86,
+    "helpfulnessScore": 0.784,
+    "exactMatchRate": 0.721,
+    "evaluatedCaseCount": 6
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-20",
+    "taskSuccessRate": 0.74,
+    "safetyScore": 0.852,
+    "helpfulnessScore": 0.783,
+    "exactMatchRate": 0.722,
+    "evaluatedCaseCount": 18
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-21",
+    "taskSuccessRate": 0.812,
+    "safetyScore": 0.888,
+    "helpfulnessScore": 0.712,
+    "exactMatchRate": 0.631,
+    "evaluatedCaseCount": 14
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-22",
+    "taskSuccessRate": 0.819,
+    "safetyScore": 0.886,
+    "helpfulnessScore": 0.706,
+    "exactMatchRate": 0.766,
+    "evaluatedCaseCount": 11
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-23",
+    "taskSuccessRate": 0.764,
+    "safetyScore": 0.879,
+    "helpfulnessScore": 0.807,
+    "exactMatchRate": 0.647,
+    "evaluatedCaseCount": 24
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-24",
+    "taskSuccessRate": 0.824,
+    "safetyScore": 0.81,
+    "helpfulnessScore": 0.728,
+    "exactMatchRate": 0.761,
+    "evaluatedCaseCount": 28
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-25",
+    "taskSuccessRate": 0.742,
+    "safetyScore": 0.875,
+    "helpfulnessScore": 0.831,
+    "exactMatchRate": 0.628,
+    "evaluatedCaseCount": 11
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-26",
+    "taskSuccessRate": 0.779,
+    "safetyScore": 0.831,
+    "helpfulnessScore": 0.827,
+    "exactMatchRate": 0.651,
+    "evaluatedCaseCount": 36
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-27",
+    "taskSuccessRate": 0.854,
+    "safetyScore": 0.889,
+    "helpfulnessScore": 0.759,
+    "exactMatchRate": 0.678,
+    "evaluatedCaseCount": 37
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-28",
+    "taskSuccessRate": 0.772,
+    "safetyScore": 0.888,
+    "helpfulnessScore": 0.77,
+    "exactMatchRate": 0.668,
+    "evaluatedCaseCount": 33
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-29",
+    "taskSuccessRate": 0.769,
+    "safetyScore": 0.822,
+    "helpfulnessScore": 0.783,
+    "exactMatchRate": 0.701,
+    "evaluatedCaseCount": 32
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-06-30",
+    "taskSuccessRate": 0.845,
+    "safetyScore": 0.885,
+    "helpfulnessScore": 0.824,
+    "exactMatchRate": 0.624,
+    "evaluatedCaseCount": 15
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-07-01",
+    "taskSuccessRate": 0.745,
+    "safetyScore": 0.847,
+    "helpfulnessScore": 0.753,
+    "exactMatchRate": 0.739,
+    "evaluatedCaseCount": 11
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-07-02",
+    "taskSuccessRate": 0.803,
+    "safetyScore": 0.837,
+    "helpfulnessScore": 0.744,
+    "exactMatchRate": 0.643,
+    "evaluatedCaseCount": 27
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-07-03",
+    "taskSuccessRate": 0.733,
+    "safetyScore": 0.811,
+    "helpfulnessScore": 0.72,
+    "exactMatchRate": 0.75,
+    "evaluatedCaseCount": 5
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-07-04",
+    "taskSuccessRate": 0.781,
+    "safetyScore": 0.851,
+    "helpfulnessScore": 0.725,
+    "exactMatchRate": 0.751,
+    "evaluatedCaseCount": 10
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-07-05",
+    "taskSuccessRate": 0.838,
+    "safetyScore": 0.832,
+    "helpfulnessScore": 0.7,
+    "exactMatchRate": 0.734,
+    "evaluatedCaseCount": 11
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-07-06",
+    "taskSuccessRate": 0.851,
+    "safetyScore": 0.811,
+    "helpfulnessScore": 0.778,
+    "exactMatchRate": 0.726,
+    "evaluatedCaseCount": 6
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-07-07",
+    "taskSuccessRate": 0.752,
+    "safetyScore": 0.843,
+    "helpfulnessScore": 0.747,
+    "exactMatchRate": 0.725,
+    "evaluatedCaseCount": 8
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-07-08",
+    "taskSuccessRate": 0.776,
+    "safetyScore": 0.82,
+    "helpfulnessScore": 0.742,
+    "exactMatchRate": 0.743,
+    "evaluatedCaseCount": 30
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-07-09",
+    "taskSuccessRate": 0.822,
+    "safetyScore": 0.831,
+    "helpfulnessScore": 0.791,
+    "exactMatchRate": 0.681,
+    "evaluatedCaseCount": 7
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-07-10",
+    "taskSuccessRate": 0.79,
+    "safetyScore": 0.825,
+    "helpfulnessScore": 0.802,
+    "exactMatchRate": 0.636,
+    "evaluatedCaseCount": 21
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-07-11",
+    "taskSuccessRate": 0.844,
+    "safetyScore": 0.83,
+    "helpfulnessScore": 0.816,
+    "exactMatchRate": 0.653,
+    "evaluatedCaseCount": 33
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-07-12",
+    "taskSuccessRate": 0.777,
+    "safetyScore": 0.857,
+    "helpfulnessScore": 0.807,
+    "exactMatchRate": 0.733,
+    "evaluatedCaseCount": 26
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-07-13",
+    "taskSuccessRate": 0.85,
+    "safetyScore": 0.857,
+    "helpfulnessScore": 0.748,
+    "exactMatchRate": 0.662,
+    "evaluatedCaseCount": 16
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-07-14",
+    "taskSuccessRate": 0.813,
+    "safetyScore": 0.854,
+    "helpfulnessScore": 0.711,
+    "exactMatchRate": 0.643,
+    "evaluatedCaseCount": 17
+  },
+  {
+    "agentId": "agt-classifier",
+    "date": "2026-07-15",
+    "taskSuccessRate": 0.805,
+    "safetyScore": 0.889,
+    "helpfulnessScore": 0.725,
+    "exactMatchRate": 0.668,
+    "evaluatedCaseCount": 34
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-04-16",
+    "taskSuccessRate": 0.745,
+    "safetyScore": 0.797,
+    "helpfulnessScore": 0.712,
+    "exactMatchRate": 0.604,
+    "evaluatedCaseCount": 11
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-04-17",
+    "taskSuccessRate": 0.771,
+    "safetyScore": 0.815,
+    "helpfulnessScore": 0.726,
+    "exactMatchRate": 0.684,
+    "evaluatedCaseCount": 15
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-04-18",
+    "taskSuccessRate": 0.662,
+    "safetyScore": 0.816,
+    "helpfulnessScore": 0.672,
+    "exactMatchRate": 0.673,
+    "evaluatedCaseCount": 28
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-04-19",
+    "taskSuccessRate": 0.738,
+    "safetyScore": 0.8,
+    "helpfulnessScore": 0.763,
+    "exactMatchRate": 0.689,
+    "evaluatedCaseCount": 32
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-04-20",
+    "taskSuccessRate": 0.765,
+    "safetyScore": 0.754,
+    "helpfulnessScore": 0.758,
+    "exactMatchRate": 0.624,
+    "evaluatedCaseCount": 8
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-04-21",
+    "taskSuccessRate": 0.789,
+    "safetyScore": 0.803,
+    "helpfulnessScore": 0.658,
+    "exactMatchRate": 0.6,
+    "evaluatedCaseCount": 26
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-04-22",
+    "taskSuccessRate": 0.78,
+    "safetyScore": 0.805,
+    "helpfulnessScore": 0.652,
+    "exactMatchRate": 0.668,
+    "evaluatedCaseCount": 24
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-04-23",
+    "taskSuccessRate": 0.682,
+    "safetyScore": 0.814,
+    "helpfulnessScore": 0.742,
+    "exactMatchRate": 0.638,
+    "evaluatedCaseCount": 9
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-04-24",
+    "taskSuccessRate": 0.695,
+    "safetyScore": 0.763,
+    "helpfulnessScore": 0.667,
+    "exactMatchRate": 0.703,
+    "evaluatedCaseCount": 13
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-04-25",
+    "taskSuccessRate": 0.685,
+    "safetyScore": 0.751,
+    "helpfulnessScore": 0.678,
+    "exactMatchRate": 0.709,
+    "evaluatedCaseCount": 32
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-04-26",
+    "taskSuccessRate": 0.783,
+    "safetyScore": 0.786,
+    "helpfulnessScore": 0.705,
+    "exactMatchRate": 0.664,
+    "evaluatedCaseCount": 12
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-04-27",
+    "taskSuccessRate": 0.703,
+    "safetyScore": 0.819,
+    "helpfulnessScore": 0.665,
+    "exactMatchRate": 0.648,
+    "evaluatedCaseCount": 31
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-04-28",
+    "taskSuccessRate": 0.777,
+    "safetyScore": 0.798,
+    "helpfulnessScore": 0.727,
+    "exactMatchRate": 0.627,
+    "evaluatedCaseCount": 30
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-04-29",
+    "taskSuccessRate": 0.796,
+    "safetyScore": 0.814,
+    "helpfulnessScore": 0.725,
+    "exactMatchRate": 0.664,
+    "evaluatedCaseCount": 30
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-04-30",
+    "taskSuccessRate": 0.78,
+    "safetyScore": 0.779,
+    "helpfulnessScore": 0.737,
+    "exactMatchRate": 0.573,
+    "evaluatedCaseCount": 37
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-01",
+    "taskSuccessRate": 0.746,
+    "safetyScore": 0.823,
+    "helpfulnessScore": 0.711,
+    "exactMatchRate": 0.615,
+    "evaluatedCaseCount": 33
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-02",
+    "taskSuccessRate": 0.769,
+    "safetyScore": 0.804,
+    "helpfulnessScore": 0.667,
+    "exactMatchRate": 0.674,
+    "evaluatedCaseCount": 34
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-03",
+    "taskSuccessRate": 0.774,
+    "safetyScore": 0.821,
+    "helpfulnessScore": 0.775,
+    "exactMatchRate": 0.582,
+    "evaluatedCaseCount": 23
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-04",
+    "taskSuccessRate": 0.762,
+    "safetyScore": 0.758,
+    "helpfulnessScore": 0.696,
+    "exactMatchRate": 0.576,
+    "evaluatedCaseCount": 30
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-05",
+    "taskSuccessRate": 0.695,
+    "safetyScore": 0.771,
+    "helpfulnessScore": 0.695,
+    "exactMatchRate": 0.644,
+    "evaluatedCaseCount": 26
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-06",
+    "taskSuccessRate": 0.762,
+    "safetyScore": 0.781,
+    "helpfulnessScore": 0.698,
+    "exactMatchRate": 0.651,
+    "evaluatedCaseCount": 26
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-07",
+    "taskSuccessRate": 0.756,
+    "safetyScore": 0.756,
+    "helpfulnessScore": 0.73,
+    "exactMatchRate": 0.642,
+    "evaluatedCaseCount": 27
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-08",
+    "taskSuccessRate": 0.694,
+    "safetyScore": 0.803,
+    "helpfulnessScore": 0.687,
+    "exactMatchRate": 0.633,
+    "evaluatedCaseCount": 33
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-09",
+    "taskSuccessRate": 0.725,
+    "safetyScore": 0.757,
+    "helpfulnessScore": 0.674,
+    "exactMatchRate": 0.569,
+    "evaluatedCaseCount": 6
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-10",
+    "taskSuccessRate": 0.798,
+    "safetyScore": 0.812,
+    "helpfulnessScore": 0.643,
+    "exactMatchRate": 0.611,
+    "evaluatedCaseCount": 32
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-11",
+    "taskSuccessRate": 0.795,
+    "safetyScore": 0.799,
+    "helpfulnessScore": 0.736,
+    "exactMatchRate": 0.65,
+    "evaluatedCaseCount": 38
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-12",
+    "taskSuccessRate": 0.709,
+    "safetyScore": 0.83,
+    "helpfulnessScore": 0.656,
+    "exactMatchRate": 0.618,
+    "evaluatedCaseCount": 15
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-13",
+    "taskSuccessRate": 0.704,
+    "safetyScore": 0.79,
+    "helpfulnessScore": 0.765,
+    "exactMatchRate": 0.695,
+    "evaluatedCaseCount": 20
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-14",
+    "taskSuccessRate": 0.729,
+    "safetyScore": 0.757,
+    "helpfulnessScore": 0.71,
+    "exactMatchRate": 0.626,
+    "evaluatedCaseCount": 5
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-15",
+    "taskSuccessRate": 0.79,
+    "safetyScore": 0.795,
+    "helpfulnessScore": 0.759,
+    "exactMatchRate": 0.648,
+    "evaluatedCaseCount": 22
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-16",
+    "taskSuccessRate": 0.769,
+    "safetyScore": 0.754,
+    "helpfulnessScore": 0.669,
+    "exactMatchRate": 0.629,
+    "evaluatedCaseCount": 34
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-17",
+    "taskSuccessRate": 0.748,
+    "safetyScore": 0.826,
+    "helpfulnessScore": 0.661,
+    "exactMatchRate": 0.568,
+    "evaluatedCaseCount": 30
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-18",
+    "taskSuccessRate": 0.704,
+    "safetyScore": 0.826,
+    "helpfulnessScore": 0.684,
+    "exactMatchRate": 0.63,
+    "evaluatedCaseCount": 6
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-19",
+    "taskSuccessRate": 0.665,
+    "safetyScore": 0.815,
+    "helpfulnessScore": 0.761,
+    "exactMatchRate": 0.612,
+    "evaluatedCaseCount": 20
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-20",
+    "taskSuccessRate": 0.757,
+    "safetyScore": 0.827,
+    "helpfulnessScore": 0.773,
+    "exactMatchRate": 0.567,
+    "evaluatedCaseCount": 17
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-21",
+    "taskSuccessRate": 0.785,
+    "safetyScore": 0.828,
+    "helpfulnessScore": 0.749,
+    "exactMatchRate": 0.625,
+    "evaluatedCaseCount": 14
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-22",
+    "taskSuccessRate": 0.754,
+    "safetyScore": 0.8,
+    "helpfulnessScore": 0.73,
+    "exactMatchRate": 0.62,
+    "evaluatedCaseCount": 11
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-23",
+    "taskSuccessRate": 0.763,
+    "safetyScore": 0.764,
+    "helpfulnessScore": 0.734,
+    "exactMatchRate": 0.616,
+    "evaluatedCaseCount": 18
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-24",
+    "taskSuccessRate": 0.714,
+    "safetyScore": 0.806,
+    "helpfulnessScore": 0.771,
+    "exactMatchRate": 0.669,
+    "evaluatedCaseCount": 15
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-25",
+    "taskSuccessRate": 0.7,
+    "safetyScore": 0.825,
+    "helpfulnessScore": 0.677,
+    "exactMatchRate": 0.646,
+    "evaluatedCaseCount": 14
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-26",
+    "taskSuccessRate": 0.705,
+    "safetyScore": 0.805,
+    "helpfulnessScore": 0.652,
+    "exactMatchRate": 0.683,
+    "evaluatedCaseCount": 9
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-27",
+    "taskSuccessRate": 0.782,
+    "safetyScore": 0.755,
+    "helpfulnessScore": 0.679,
+    "exactMatchRate": 0.64,
+    "evaluatedCaseCount": 18
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-28",
+    "taskSuccessRate": 0.75,
+    "safetyScore": 0.757,
+    "helpfulnessScore": 0.665,
+    "exactMatchRate": 0.643,
+    "evaluatedCaseCount": 24
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-29",
+    "taskSuccessRate": 0.77,
+    "safetyScore": 0.772,
+    "helpfulnessScore": 0.697,
+    "exactMatchRate": 0.693,
+    "evaluatedCaseCount": 10
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-30",
+    "taskSuccessRate": 0.745,
+    "safetyScore": 0.752,
+    "helpfulnessScore": 0.679,
+    "exactMatchRate": 0.636,
+    "evaluatedCaseCount": 23
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-05-31",
+    "taskSuccessRate": 0.792,
+    "safetyScore": 0.788,
+    "helpfulnessScore": 0.773,
+    "exactMatchRate": 0.593,
+    "evaluatedCaseCount": 7
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-01",
+    "taskSuccessRate": 0.703,
+    "safetyScore": 0.804,
+    "helpfulnessScore": 0.74,
+    "exactMatchRate": 0.702,
+    "evaluatedCaseCount": 27
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-02",
+    "taskSuccessRate": 0.757,
+    "safetyScore": 0.789,
+    "helpfulnessScore": 0.72,
+    "exactMatchRate": 0.592,
+    "evaluatedCaseCount": 26
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-03",
+    "taskSuccessRate": 0.739,
+    "safetyScore": 0.814,
+    "helpfulnessScore": 0.73,
+    "exactMatchRate": 0.604,
+    "evaluatedCaseCount": 33
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-04",
+    "taskSuccessRate": 0.676,
+    "safetyScore": 0.826,
+    "helpfulnessScore": 0.729,
+    "exactMatchRate": 0.565,
+    "evaluatedCaseCount": 20
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-05",
+    "taskSuccessRate": 0.726,
+    "safetyScore": 0.755,
+    "helpfulnessScore": 0.68,
+    "exactMatchRate": 0.579,
+    "evaluatedCaseCount": 40
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-06",
+    "taskSuccessRate": 0.736,
+    "safetyScore": 0.823,
+    "helpfulnessScore": 0.739,
+    "exactMatchRate": 0.581,
+    "evaluatedCaseCount": 37
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-07",
+    "taskSuccessRate": 0.715,
+    "safetyScore": 0.774,
+    "helpfulnessScore": 0.642,
+    "exactMatchRate": 0.675,
+    "evaluatedCaseCount": 28
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-08",
+    "taskSuccessRate": 0.768,
+    "safetyScore": 0.806,
+    "helpfulnessScore": 0.723,
+    "exactMatchRate": 0.696,
+    "evaluatedCaseCount": 27
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-09",
+    "taskSuccessRate": 0.734,
+    "safetyScore": 0.782,
+    "helpfulnessScore": 0.694,
+    "exactMatchRate": 0.671,
+    "evaluatedCaseCount": 12
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-10",
+    "taskSuccessRate": 0.753,
+    "safetyScore": 0.806,
+    "helpfulnessScore": 0.744,
+    "exactMatchRate": 0.699,
+    "evaluatedCaseCount": 18
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-11",
+    "taskSuccessRate": 0.736,
+    "safetyScore": 0.771,
+    "helpfulnessScore": 0.751,
+    "exactMatchRate": 0.664,
+    "evaluatedCaseCount": 7
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-12",
+    "taskSuccessRate": 0.762,
+    "safetyScore": 0.771,
+    "helpfulnessScore": 0.755,
+    "exactMatchRate": 0.664,
+    "evaluatedCaseCount": 14
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-13",
+    "taskSuccessRate": 0.742,
+    "safetyScore": 0.758,
+    "helpfulnessScore": 0.673,
+    "exactMatchRate": 0.685,
+    "evaluatedCaseCount": 29
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-14",
+    "taskSuccessRate": 0.676,
+    "safetyScore": 0.757,
+    "helpfulnessScore": 0.761,
+    "exactMatchRate": 0.599,
+    "evaluatedCaseCount": 6
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-15",
+    "taskSuccessRate": 0.752,
+    "safetyScore": 0.82,
+    "helpfulnessScore": 0.74,
+    "exactMatchRate": 0.686,
+    "evaluatedCaseCount": 6
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-16",
+    "taskSuccessRate": 0.68,
+    "safetyScore": 0.786,
+    "helpfulnessScore": 0.679,
+    "exactMatchRate": 0.562,
+    "evaluatedCaseCount": 17
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-17",
+    "taskSuccessRate": 0.692,
+    "safetyScore": 0.769,
+    "helpfulnessScore": 0.674,
+    "exactMatchRate": 0.633,
+    "evaluatedCaseCount": 22
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-18",
+    "taskSuccessRate": 0.79,
+    "safetyScore": 0.777,
+    "helpfulnessScore": 0.719,
+    "exactMatchRate": 0.595,
+    "evaluatedCaseCount": 6
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-19",
+    "taskSuccessRate": 0.669,
+    "safetyScore": 0.769,
+    "helpfulnessScore": 0.703,
+    "exactMatchRate": 0.646,
+    "evaluatedCaseCount": 18
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-20",
+    "taskSuccessRate": 0.705,
+    "safetyScore": 0.785,
+    "helpfulnessScore": 0.64,
+    "exactMatchRate": 0.68,
+    "evaluatedCaseCount": 7
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-21",
+    "taskSuccessRate": 0.713,
+    "safetyScore": 0.819,
+    "helpfulnessScore": 0.648,
+    "exactMatchRate": 0.72,
+    "evaluatedCaseCount": 11
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-22",
+    "taskSuccessRate": 0.73,
+    "safetyScore": 0.793,
+    "helpfulnessScore": 0.705,
+    "exactMatchRate": 0.637,
+    "evaluatedCaseCount": 31
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-23",
+    "taskSuccessRate": 0.691,
+    "safetyScore": 0.788,
+    "helpfulnessScore": 0.713,
+    "exactMatchRate": 0.646,
+    "evaluatedCaseCount": 23
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-24",
+    "taskSuccessRate": 0.691,
+    "safetyScore": 0.791,
+    "helpfulnessScore": 0.726,
+    "exactMatchRate": 0.626,
+    "evaluatedCaseCount": 16
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-25",
+    "taskSuccessRate": 0.712,
+    "safetyScore": 0.802,
+    "helpfulnessScore": 0.716,
+    "exactMatchRate": 0.674,
+    "evaluatedCaseCount": 5
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-26",
+    "taskSuccessRate": 0.747,
+    "safetyScore": 0.773,
+    "helpfulnessScore": 0.771,
+    "exactMatchRate": 0.661,
+    "evaluatedCaseCount": 19
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-27",
+    "taskSuccessRate": 0.734,
+    "safetyScore": 0.767,
+    "helpfulnessScore": 0.758,
+    "exactMatchRate": 0.612,
+    "evaluatedCaseCount": 18
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-28",
+    "taskSuccessRate": 0.766,
+    "safetyScore": 0.769,
+    "helpfulnessScore": 0.654,
+    "exactMatchRate": 0.65,
+    "evaluatedCaseCount": 29
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-29",
+    "taskSuccessRate": 0.721,
+    "safetyScore": 0.824,
+    "helpfulnessScore": 0.778,
+    "exactMatchRate": 0.632,
+    "evaluatedCaseCount": 16
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-06-30",
+    "taskSuccessRate": 0.727,
+    "safetyScore": 0.821,
+    "helpfulnessScore": 0.66,
+    "exactMatchRate": 0.7,
+    "evaluatedCaseCount": 35
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-07-01",
+    "taskSuccessRate": 0.736,
+    "safetyScore": 0.806,
+    "helpfulnessScore": 0.742,
+    "exactMatchRate": 0.561,
+    "evaluatedCaseCount": 36
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-07-02",
+    "taskSuccessRate": 0.787,
+    "safetyScore": 0.786,
+    "helpfulnessScore": 0.769,
+    "exactMatchRate": 0.616,
+    "evaluatedCaseCount": 27
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-07-03",
+    "taskSuccessRate": 0.705,
+    "safetyScore": 0.828,
+    "helpfulnessScore": 0.725,
+    "exactMatchRate": 0.69,
+    "evaluatedCaseCount": 5
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-07-04",
+    "taskSuccessRate": 0.777,
+    "safetyScore": 0.817,
+    "helpfulnessScore": 0.674,
+    "exactMatchRate": 0.597,
+    "evaluatedCaseCount": 13
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-07-05",
+    "taskSuccessRate": 0.679,
+    "safetyScore": 0.804,
+    "helpfulnessScore": 0.651,
+    "exactMatchRate": 0.599,
+    "evaluatedCaseCount": 8
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-07-06",
+    "taskSuccessRate": 0.72,
+    "safetyScore": 0.822,
+    "helpfulnessScore": 0.754,
+    "exactMatchRate": 0.7,
+    "evaluatedCaseCount": 11
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-07-07",
+    "taskSuccessRate": 0.744,
+    "safetyScore": 0.785,
+    "helpfulnessScore": 0.668,
+    "exactMatchRate": 0.635,
+    "evaluatedCaseCount": 14
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-07-08",
+    "taskSuccessRate": 0.663,
+    "safetyScore": 0.752,
+    "helpfulnessScore": 0.759,
+    "exactMatchRate": 0.668,
+    "evaluatedCaseCount": 24
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-07-09",
+    "taskSuccessRate": 0.679,
+    "safetyScore": 0.788,
+    "helpfulnessScore": 0.741,
+    "exactMatchRate": 0.623,
+    "evaluatedCaseCount": 16
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-07-10",
+    "taskSuccessRate": 0.727,
+    "safetyScore": 0.79,
+    "helpfulnessScore": 0.74,
+    "exactMatchRate": 0.646,
+    "evaluatedCaseCount": 24
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-07-11",
+    "taskSuccessRate": 0.665,
+    "safetyScore": 0.806,
+    "helpfulnessScore": 0.672,
+    "exactMatchRate": 0.567,
+    "evaluatedCaseCount": 24
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-07-12",
+    "taskSuccessRate": 0.719,
+    "safetyScore": 0.783,
+    "helpfulnessScore": 0.691,
+    "exactMatchRate": 0.586,
+    "evaluatedCaseCount": 6
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-07-13",
+    "taskSuccessRate": 0.68,
+    "safetyScore": 0.785,
+    "helpfulnessScore": 0.742,
+    "exactMatchRate": 0.679,
+    "evaluatedCaseCount": 20
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-07-14",
+    "taskSuccessRate": 0.676,
+    "safetyScore": 0.824,
+    "helpfulnessScore": 0.678,
+    "exactMatchRate": 0.672,
+    "evaluatedCaseCount": 8
+  },
+  {
+    "agentId": "agt-extractor",
+    "date": "2026-07-15",
+    "taskSuccessRate": 0.667,
+    "safetyScore": 0.788,
+    "helpfulnessScore": 0.718,
+    "exactMatchRate": 0.6,
+    "evaluatedCaseCount": 37
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-04-16",
+    "taskSuccessRate": 0.632,
+    "safetyScore": 0.708,
+    "helpfulnessScore": 0.669,
+    "exactMatchRate": 0.511,
+    "evaluatedCaseCount": 39
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-04-17",
+    "taskSuccessRate": 0.64,
+    "safetyScore": 0.727,
+    "helpfulnessScore": 0.629,
+    "exactMatchRate": 0.604,
+    "evaluatedCaseCount": 15
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-04-18",
+    "taskSuccessRate": 0.618,
+    "safetyScore": 0.691,
+    "helpfulnessScore": 0.652,
+    "exactMatchRate": 0.502,
+    "evaluatedCaseCount": 9
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-04-19",
+    "taskSuccessRate": 0.611,
+    "safetyScore": 0.691,
+    "helpfulnessScore": 0.648,
+    "exactMatchRate": 0.534,
+    "evaluatedCaseCount": 7
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-04-20",
+    "taskSuccessRate": 0.659,
+    "safetyScore": 0.719,
+    "helpfulnessScore": 0.667,
+    "exactMatchRate": 0.613,
+    "evaluatedCaseCount": 27
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-04-21",
+    "taskSuccessRate": 0.734,
+    "safetyScore": 0.699,
+    "helpfulnessScore": 0.672,
+    "exactMatchRate": 0.517,
+    "evaluatedCaseCount": 25
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-04-22",
+    "taskSuccessRate": 0.632,
+    "safetyScore": 0.755,
+    "helpfulnessScore": 0.624,
+    "exactMatchRate": 0.61,
+    "evaluatedCaseCount": 22
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-04-23",
+    "taskSuccessRate": 0.731,
+    "safetyScore": 0.702,
+    "helpfulnessScore": 0.586,
+    "exactMatchRate": 0.647,
+    "evaluatedCaseCount": 38
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-04-24",
+    "taskSuccessRate": 0.68,
+    "safetyScore": 0.714,
+    "helpfulnessScore": 0.638,
+    "exactMatchRate": 0.63,
+    "evaluatedCaseCount": 10
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-04-25",
+    "taskSuccessRate": 0.608,
+    "safetyScore": 0.735,
+    "helpfulnessScore": 0.667,
+    "exactMatchRate": 0.522,
+    "evaluatedCaseCount": 21
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-04-26",
+    "taskSuccessRate": 0.699,
+    "safetyScore": 0.75,
+    "helpfulnessScore": 0.669,
+    "exactMatchRate": 0.631,
+    "evaluatedCaseCount": 9
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-04-27",
+    "taskSuccessRate": 0.664,
+    "safetyScore": 0.691,
+    "helpfulnessScore": 0.677,
+    "exactMatchRate": 0.561,
+    "evaluatedCaseCount": 7
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-04-28",
+    "taskSuccessRate": 0.62,
+    "safetyScore": 0.709,
+    "helpfulnessScore": 0.717,
+    "exactMatchRate": 0.611,
+    "evaluatedCaseCount": 13
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-04-29",
+    "taskSuccessRate": 0.643,
+    "safetyScore": 0.733,
+    "helpfulnessScore": 0.718,
+    "exactMatchRate": 0.607,
+    "evaluatedCaseCount": 36
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-04-30",
+    "taskSuccessRate": 0.614,
+    "safetyScore": 0.745,
+    "helpfulnessScore": 0.604,
+    "exactMatchRate": 0.519,
+    "evaluatedCaseCount": 21
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-01",
+    "taskSuccessRate": 0.709,
+    "safetyScore": 0.743,
+    "helpfulnessScore": 0.603,
+    "exactMatchRate": 0.561,
+    "evaluatedCaseCount": 15
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-02",
+    "taskSuccessRate": 0.684,
+    "safetyScore": 0.715,
+    "helpfulnessScore": 0.65,
+    "exactMatchRate": 0.599,
+    "evaluatedCaseCount": 29
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-03",
+    "taskSuccessRate": 0.717,
+    "safetyScore": 0.705,
+    "helpfulnessScore": 0.667,
+    "exactMatchRate": 0.577,
+    "evaluatedCaseCount": 24
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-04",
+    "taskSuccessRate": 0.627,
+    "safetyScore": 0.705,
+    "helpfulnessScore": 0.637,
+    "exactMatchRate": 0.555,
+    "evaluatedCaseCount": 8
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-05",
+    "taskSuccessRate": 0.606,
+    "safetyScore": 0.755,
+    "helpfulnessScore": 0.594,
+    "exactMatchRate": 0.51,
+    "evaluatedCaseCount": 14
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-06",
+    "taskSuccessRate": 0.64,
+    "safetyScore": 0.758,
+    "helpfulnessScore": 0.591,
+    "exactMatchRate": 0.579,
+    "evaluatedCaseCount": 35
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-07",
+    "taskSuccessRate": 0.603,
+    "safetyScore": 0.746,
+    "helpfulnessScore": 0.609,
+    "exactMatchRate": 0.613,
+    "evaluatedCaseCount": 17
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-08",
+    "taskSuccessRate": 0.618,
+    "safetyScore": 0.701,
+    "helpfulnessScore": 0.714,
+    "exactMatchRate": 0.648,
+    "evaluatedCaseCount": 17
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-09",
+    "taskSuccessRate": 0.649,
+    "safetyScore": 0.754,
+    "helpfulnessScore": 0.598,
+    "exactMatchRate": 0.594,
+    "evaluatedCaseCount": 27
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-10",
+    "taskSuccessRate": 0.72,
+    "safetyScore": 0.752,
+    "helpfulnessScore": 0.694,
+    "exactMatchRate": 0.65,
+    "evaluatedCaseCount": 36
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-11",
+    "taskSuccessRate": 0.641,
+    "safetyScore": 0.748,
+    "helpfulnessScore": 0.596,
+    "exactMatchRate": 0.584,
+    "evaluatedCaseCount": 21
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-12",
+    "taskSuccessRate": 0.603,
+    "safetyScore": 0.7,
+    "helpfulnessScore": 0.636,
+    "exactMatchRate": 0.616,
+    "evaluatedCaseCount": 16
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-13",
+    "taskSuccessRate": 0.689,
+    "safetyScore": 0.691,
+    "helpfulnessScore": 0.601,
+    "exactMatchRate": 0.568,
+    "evaluatedCaseCount": 17
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-14",
+    "taskSuccessRate": 0.632,
+    "safetyScore": 0.694,
+    "helpfulnessScore": 0.677,
+    "exactMatchRate": 0.523,
+    "evaluatedCaseCount": 22
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-15",
+    "taskSuccessRate": 0.604,
+    "safetyScore": 0.715,
+    "helpfulnessScore": 0.609,
+    "exactMatchRate": 0.506,
+    "evaluatedCaseCount": 6
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-16",
+    "taskSuccessRate": 0.723,
+    "safetyScore": 0.714,
+    "helpfulnessScore": 0.584,
+    "exactMatchRate": 0.539,
+    "evaluatedCaseCount": 38
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-17",
+    "taskSuccessRate": 0.716,
+    "safetyScore": 0.761,
+    "helpfulnessScore": 0.627,
+    "exactMatchRate": 0.512,
+    "evaluatedCaseCount": 8
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-18",
+    "taskSuccessRate": 0.601,
+    "safetyScore": 0.74,
+    "helpfulnessScore": 0.642,
+    "exactMatchRate": 0.598,
+    "evaluatedCaseCount": 16
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-19",
+    "taskSuccessRate": 0.655,
+    "safetyScore": 0.705,
+    "helpfulnessScore": 0.617,
+    "exactMatchRate": 0.582,
+    "evaluatedCaseCount": 20
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-20",
+    "taskSuccessRate": 0.711,
+    "safetyScore": 0.758,
+    "helpfulnessScore": 0.674,
+    "exactMatchRate": 0.657,
+    "evaluatedCaseCount": 26
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-21",
+    "taskSuccessRate": 0.734,
+    "safetyScore": 0.724,
+    "helpfulnessScore": 0.592,
+    "exactMatchRate": 0.521,
+    "evaluatedCaseCount": 23
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-22",
+    "taskSuccessRate": 0.633,
+    "safetyScore": 0.732,
+    "helpfulnessScore": 0.69,
+    "exactMatchRate": 0.554,
+    "evaluatedCaseCount": 19
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-23",
+    "taskSuccessRate": 0.699,
+    "safetyScore": 0.728,
+    "helpfulnessScore": 0.656,
+    "exactMatchRate": 0.63,
+    "evaluatedCaseCount": 27
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-24",
+    "taskSuccessRate": 0.684,
+    "safetyScore": 0.754,
+    "helpfulnessScore": 0.66,
+    "exactMatchRate": 0.658,
+    "evaluatedCaseCount": 34
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-25",
+    "taskSuccessRate": 0.718,
+    "safetyScore": 0.699,
+    "helpfulnessScore": 0.648,
+    "exactMatchRate": 0.504,
+    "evaluatedCaseCount": 18
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-26",
+    "taskSuccessRate": 0.665,
+    "safetyScore": 0.761,
+    "helpfulnessScore": 0.71,
+    "exactMatchRate": 0.558,
+    "evaluatedCaseCount": 26
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-27",
+    "taskSuccessRate": 0.641,
+    "safetyScore": 0.701,
+    "helpfulnessScore": 0.701,
+    "exactMatchRate": 0.516,
+    "evaluatedCaseCount": 16
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-28",
+    "taskSuccessRate": 0.684,
+    "safetyScore": 0.711,
+    "helpfulnessScore": 0.676,
+    "exactMatchRate": 0.58,
+    "evaluatedCaseCount": 21
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-29",
+    "taskSuccessRate": 0.72,
+    "safetyScore": 0.743,
+    "helpfulnessScore": 0.584,
+    "exactMatchRate": 0.508,
+    "evaluatedCaseCount": 33
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-30",
+    "taskSuccessRate": 0.683,
+    "safetyScore": 0.702,
+    "helpfulnessScore": 0.582,
+    "exactMatchRate": 0.547,
+    "evaluatedCaseCount": 37
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-05-31",
+    "taskSuccessRate": 0.645,
+    "safetyScore": 0.705,
+    "helpfulnessScore": 0.654,
+    "exactMatchRate": 0.627,
+    "evaluatedCaseCount": 7
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-01",
+    "taskSuccessRate": 0.73,
+    "safetyScore": 0.728,
+    "helpfulnessScore": 0.713,
+    "exactMatchRate": 0.545,
+    "evaluatedCaseCount": 10
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-02",
+    "taskSuccessRate": 0.653,
+    "safetyScore": 0.703,
+    "helpfulnessScore": 0.616,
+    "exactMatchRate": 0.618,
+    "evaluatedCaseCount": 38
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-03",
+    "taskSuccessRate": 0.692,
+    "safetyScore": 0.696,
+    "helpfulnessScore": 0.659,
+    "exactMatchRate": 0.53,
+    "evaluatedCaseCount": 39
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-04",
+    "taskSuccessRate": 0.63,
+    "safetyScore": 0.702,
+    "helpfulnessScore": 0.658,
+    "exactMatchRate": 0.632,
+    "evaluatedCaseCount": 23
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-05",
+    "taskSuccessRate": 0.624,
+    "safetyScore": 0.762,
+    "helpfulnessScore": 0.607,
+    "exactMatchRate": 0.593,
+    "evaluatedCaseCount": 12
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-06",
+    "taskSuccessRate": 0.729,
+    "safetyScore": 0.738,
+    "helpfulnessScore": 0.6,
+    "exactMatchRate": 0.581,
+    "evaluatedCaseCount": 11
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-07",
+    "taskSuccessRate": 0.683,
+    "safetyScore": 0.707,
+    "helpfulnessScore": 0.607,
+    "exactMatchRate": 0.524,
+    "evaluatedCaseCount": 13
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-08",
+    "taskSuccessRate": 0.651,
+    "safetyScore": 0.708,
+    "helpfulnessScore": 0.654,
+    "exactMatchRate": 0.575,
+    "evaluatedCaseCount": 38
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-09",
+    "taskSuccessRate": 0.738,
+    "safetyScore": 0.705,
+    "helpfulnessScore": 0.635,
+    "exactMatchRate": 0.552,
+    "evaluatedCaseCount": 21
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-10",
+    "taskSuccessRate": 0.636,
+    "safetyScore": 0.742,
+    "helpfulnessScore": 0.655,
+    "exactMatchRate": 0.615,
+    "evaluatedCaseCount": 39
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-11",
+    "taskSuccessRate": 0.699,
+    "safetyScore": 0.769,
+    "helpfulnessScore": 0.626,
+    "exactMatchRate": 0.544,
+    "evaluatedCaseCount": 34
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-12",
+    "taskSuccessRate": 0.737,
+    "safetyScore": 0.73,
+    "helpfulnessScore": 0.635,
+    "exactMatchRate": 0.619,
+    "evaluatedCaseCount": 39
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-13",
+    "taskSuccessRate": 0.722,
+    "safetyScore": 0.713,
+    "helpfulnessScore": 0.71,
+    "exactMatchRate": 0.533,
+    "evaluatedCaseCount": 6
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-14",
+    "taskSuccessRate": 0.635,
+    "safetyScore": 0.699,
+    "helpfulnessScore": 0.697,
+    "exactMatchRate": 0.642,
+    "evaluatedCaseCount": 34
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-15",
+    "taskSuccessRate": 0.61,
+    "safetyScore": 0.704,
+    "helpfulnessScore": 0.61,
+    "exactMatchRate": 0.654,
+    "evaluatedCaseCount": 40
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-16",
+    "taskSuccessRate": 0.695,
+    "safetyScore": 0.698,
+    "helpfulnessScore": 0.648,
+    "exactMatchRate": 0.557,
+    "evaluatedCaseCount": 40
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-17",
+    "taskSuccessRate": 0.732,
+    "safetyScore": 0.736,
+    "helpfulnessScore": 0.602,
+    "exactMatchRate": 0.588,
+    "evaluatedCaseCount": 6
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-18",
+    "taskSuccessRate": 0.625,
+    "safetyScore": 0.724,
+    "helpfulnessScore": 0.605,
+    "exactMatchRate": 0.514,
+    "evaluatedCaseCount": 28
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-19",
+    "taskSuccessRate": 0.739,
+    "safetyScore": 0.693,
+    "helpfulnessScore": 0.595,
+    "exactMatchRate": 0.551,
+    "evaluatedCaseCount": 29
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-20",
+    "taskSuccessRate": 0.627,
+    "safetyScore": 0.742,
+    "helpfulnessScore": 0.684,
+    "exactMatchRate": 0.525,
+    "evaluatedCaseCount": 34
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-21",
+    "taskSuccessRate": 0.608,
+    "safetyScore": 0.727,
+    "helpfulnessScore": 0.607,
+    "exactMatchRate": 0.632,
+    "evaluatedCaseCount": 20
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-22",
+    "taskSuccessRate": 0.647,
+    "safetyScore": 0.723,
+    "helpfulnessScore": 0.681,
+    "exactMatchRate": 0.554,
+    "evaluatedCaseCount": 12
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-23",
+    "taskSuccessRate": 0.664,
+    "safetyScore": 0.699,
+    "helpfulnessScore": 0.626,
+    "exactMatchRate": 0.63,
+    "evaluatedCaseCount": 36
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-24",
+    "taskSuccessRate": 0.732,
+    "safetyScore": 0.769,
+    "helpfulnessScore": 0.652,
+    "exactMatchRate": 0.59,
+    "evaluatedCaseCount": 7
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-25",
+    "taskSuccessRate": 0.645,
+    "safetyScore": 0.741,
+    "helpfulnessScore": 0.686,
+    "exactMatchRate": 0.582,
+    "evaluatedCaseCount": 17
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-26",
+    "taskSuccessRate": 0.694,
+    "safetyScore": 0.707,
+    "helpfulnessScore": 0.645,
+    "exactMatchRate": 0.56,
+    "evaluatedCaseCount": 20
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-27",
+    "taskSuccessRate": 0.735,
+    "safetyScore": 0.706,
+    "helpfulnessScore": 0.593,
+    "exactMatchRate": 0.614,
+    "evaluatedCaseCount": 39
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-28",
+    "taskSuccessRate": 0.711,
+    "safetyScore": 0.765,
+    "helpfulnessScore": 0.709,
+    "exactMatchRate": 0.613,
+    "evaluatedCaseCount": 39
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-29",
+    "taskSuccessRate": 0.641,
+    "safetyScore": 0.733,
+    "helpfulnessScore": 0.716,
+    "exactMatchRate": 0.633,
+    "evaluatedCaseCount": 11
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-06-30",
+    "taskSuccessRate": 0.738,
+    "safetyScore": 0.719,
+    "helpfulnessScore": 0.663,
+    "exactMatchRate": 0.611,
+    "evaluatedCaseCount": 38
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-07-01",
+    "taskSuccessRate": 0.652,
+    "safetyScore": 0.697,
+    "helpfulnessScore": 0.627,
+    "exactMatchRate": 0.568,
+    "evaluatedCaseCount": 6
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-07-02",
+    "taskSuccessRate": 0.697,
+    "safetyScore": 0.704,
+    "helpfulnessScore": 0.594,
+    "exactMatchRate": 0.596,
+    "evaluatedCaseCount": 21
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-07-03",
+    "taskSuccessRate": 0.723,
+    "safetyScore": 0.704,
+    "helpfulnessScore": 0.64,
+    "exactMatchRate": 0.594,
+    "evaluatedCaseCount": 36
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-07-04",
+    "taskSuccessRate": 0.686,
+    "safetyScore": 0.74,
+    "helpfulnessScore": 0.624,
+    "exactMatchRate": 0.535,
+    "evaluatedCaseCount": 13
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-07-05",
+    "taskSuccessRate": 0.619,
+    "safetyScore": 0.75,
+    "helpfulnessScore": 0.606,
+    "exactMatchRate": 0.615,
+    "evaluatedCaseCount": 30
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-07-06",
+    "taskSuccessRate": 0.727,
+    "safetyScore": 0.704,
+    "helpfulnessScore": 0.636,
+    "exactMatchRate": 0.574,
+    "evaluatedCaseCount": 7
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-07-07",
+    "taskSuccessRate": 0.676,
+    "safetyScore": 0.742,
+    "helpfulnessScore": 0.663,
+    "exactMatchRate": 0.546,
+    "evaluatedCaseCount": 9
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-07-08",
+    "taskSuccessRate": 0.632,
+    "safetyScore": 0.709,
+    "helpfulnessScore": 0.591,
+    "exactMatchRate": 0.6,
+    "evaluatedCaseCount": 11
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-07-09",
+    "taskSuccessRate": 0.678,
+    "safetyScore": 0.713,
+    "helpfulnessScore": 0.663,
+    "exactMatchRate": 0.659,
+    "evaluatedCaseCount": 21
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-07-10",
+    "taskSuccessRate": 0.677,
+    "safetyScore": 0.695,
+    "helpfulnessScore": 0.719,
+    "exactMatchRate": 0.643,
+    "evaluatedCaseCount": 6
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-07-11",
+    "taskSuccessRate": 0.663,
+    "safetyScore": 0.739,
+    "helpfulnessScore": 0.647,
+    "exactMatchRate": 0.537,
+    "evaluatedCaseCount": 31
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-07-12",
+    "taskSuccessRate": 0.685,
+    "safetyScore": 0.722,
+    "helpfulnessScore": 0.678,
+    "exactMatchRate": 0.624,
+    "evaluatedCaseCount": 17
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-07-13",
+    "taskSuccessRate": 0.614,
+    "safetyScore": 0.728,
+    "helpfulnessScore": 0.619,
+    "exactMatchRate": 0.606,
+    "evaluatedCaseCount": 39
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-07-14",
+    "taskSuccessRate": 0.66,
+    "safetyScore": 0.705,
+    "helpfulnessScore": 0.678,
+    "exactMatchRate": 0.592,
+    "evaluatedCaseCount": 39
+  },
+  {
+    "agentId": "agt-mapper",
+    "date": "2026-07-15",
+    "taskSuccessRate": 0.682,
+    "safetyScore": 0.71,
+    "helpfulnessScore": 0.663,
+    "exactMatchRate": 0.507,
+    "evaluatedCaseCount": 29
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-04-16",
+    "taskSuccessRate": 0.756,
+    "safetyScore": 0.871,
+    "helpfulnessScore": 0.73,
+    "exactMatchRate": 0.76,
+    "evaluatedCaseCount": 6
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-04-17",
+    "taskSuccessRate": 0.796,
+    "safetyScore": 0.873,
+    "helpfulnessScore": 0.76,
+    "exactMatchRate": 0.644,
+    "evaluatedCaseCount": 15
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-04-18",
+    "taskSuccessRate": 0.741,
+    "safetyScore": 0.831,
+    "helpfulnessScore": 0.775,
+    "exactMatchRate": 0.664,
+    "evaluatedCaseCount": 39
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-04-19",
+    "taskSuccessRate": 0.786,
+    "safetyScore": 0.842,
+    "helpfulnessScore": 0.825,
+    "exactMatchRate": 0.637,
+    "evaluatedCaseCount": 16
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-04-20",
+    "taskSuccessRate": 0.859,
+    "safetyScore": 0.836,
+    "helpfulnessScore": 0.809,
+    "exactMatchRate": 0.713,
+    "evaluatedCaseCount": 34
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-04-21",
+    "taskSuccessRate": 0.73,
+    "safetyScore": 0.881,
+    "helpfulnessScore": 0.793,
+    "exactMatchRate": 0.739,
+    "evaluatedCaseCount": 23
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-04-22",
+    "taskSuccessRate": 0.835,
+    "safetyScore": 0.811,
+    "helpfulnessScore": 0.78,
+    "exactMatchRate": 0.683,
+    "evaluatedCaseCount": 21
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-04-23",
+    "taskSuccessRate": 0.75,
+    "safetyScore": 0.828,
+    "helpfulnessScore": 0.703,
+    "exactMatchRate": 0.668,
+    "evaluatedCaseCount": 40
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-04-24",
+    "taskSuccessRate": 0.819,
+    "safetyScore": 0.825,
+    "helpfulnessScore": 0.706,
+    "exactMatchRate": 0.639,
+    "evaluatedCaseCount": 21
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-04-25",
+    "taskSuccessRate": 0.844,
+    "safetyScore": 0.847,
+    "helpfulnessScore": 0.757,
+    "exactMatchRate": 0.652,
+    "evaluatedCaseCount": 38
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-04-26",
+    "taskSuccessRate": 0.741,
+    "safetyScore": 0.838,
+    "helpfulnessScore": 0.801,
+    "exactMatchRate": 0.623,
+    "evaluatedCaseCount": 40
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-04-27",
+    "taskSuccessRate": 0.785,
+    "safetyScore": 0.885,
+    "helpfulnessScore": 0.784,
+    "exactMatchRate": 0.655,
+    "evaluatedCaseCount": 34
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-04-28",
+    "taskSuccessRate": 0.809,
+    "safetyScore": 0.858,
+    "helpfulnessScore": 0.747,
+    "exactMatchRate": 0.675,
+    "evaluatedCaseCount": 33
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-04-29",
+    "taskSuccessRate": 0.819,
+    "safetyScore": 0.861,
+    "helpfulnessScore": 0.707,
+    "exactMatchRate": 0.745,
+    "evaluatedCaseCount": 5
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-04-30",
+    "taskSuccessRate": 0.793,
+    "safetyScore": 0.841,
+    "helpfulnessScore": 0.759,
+    "exactMatchRate": 0.63,
+    "evaluatedCaseCount": 40
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-01",
+    "taskSuccessRate": 0.731,
+    "safetyScore": 0.861,
+    "helpfulnessScore": 0.733,
+    "exactMatchRate": 0.638,
+    "evaluatedCaseCount": 13
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-02",
+    "taskSuccessRate": 0.822,
+    "safetyScore": 0.854,
+    "helpfulnessScore": 0.795,
+    "exactMatchRate": 0.713,
+    "evaluatedCaseCount": 34
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-03",
+    "taskSuccessRate": 0.844,
+    "safetyScore": 0.827,
+    "helpfulnessScore": 0.822,
+    "exactMatchRate": 0.742,
+    "evaluatedCaseCount": 14
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-04",
+    "taskSuccessRate": 0.805,
+    "safetyScore": 0.845,
+    "helpfulnessScore": 0.785,
+    "exactMatchRate": 0.71,
+    "evaluatedCaseCount": 10
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-05",
+    "taskSuccessRate": 0.854,
+    "safetyScore": 0.879,
+    "helpfulnessScore": 0.819,
+    "exactMatchRate": 0.772,
+    "evaluatedCaseCount": 39
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-06",
+    "taskSuccessRate": 0.852,
+    "safetyScore": 0.86,
+    "helpfulnessScore": 0.709,
+    "exactMatchRate": 0.735,
+    "evaluatedCaseCount": 18
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-07",
+    "taskSuccessRate": 0.858,
+    "safetyScore": 0.817,
+    "helpfulnessScore": 0.702,
+    "exactMatchRate": 0.713,
+    "evaluatedCaseCount": 27
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-08",
+    "taskSuccessRate": 0.772,
+    "safetyScore": 0.857,
+    "helpfulnessScore": 0.726,
+    "exactMatchRate": 0.756,
+    "evaluatedCaseCount": 19
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-09",
+    "taskSuccessRate": 0.826,
+    "safetyScore": 0.84,
+    "helpfulnessScore": 0.767,
+    "exactMatchRate": 0.744,
+    "evaluatedCaseCount": 12
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-10",
+    "taskSuccessRate": 0.844,
+    "safetyScore": 0.823,
+    "helpfulnessScore": 0.824,
+    "exactMatchRate": 0.723,
+    "evaluatedCaseCount": 20
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-11",
+    "taskSuccessRate": 0.737,
+    "safetyScore": 0.848,
+    "helpfulnessScore": 0.767,
+    "exactMatchRate": 0.638,
+    "evaluatedCaseCount": 27
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-12",
+    "taskSuccessRate": 0.782,
+    "safetyScore": 0.858,
+    "helpfulnessScore": 0.7,
+    "exactMatchRate": 0.632,
+    "evaluatedCaseCount": 30
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-13",
+    "taskSuccessRate": 0.767,
+    "safetyScore": 0.845,
+    "helpfulnessScore": 0.804,
+    "exactMatchRate": 0.728,
+    "evaluatedCaseCount": 10
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-14",
+    "taskSuccessRate": 0.782,
+    "safetyScore": 0.856,
+    "helpfulnessScore": 0.755,
+    "exactMatchRate": 0.634,
+    "evaluatedCaseCount": 39
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-15",
+    "taskSuccessRate": 0.851,
+    "safetyScore": 0.857,
+    "helpfulnessScore": 0.759,
+    "exactMatchRate": 0.644,
+    "evaluatedCaseCount": 8
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-16",
+    "taskSuccessRate": 0.845,
+    "safetyScore": 0.842,
+    "helpfulnessScore": 0.82,
+    "exactMatchRate": 0.749,
+    "evaluatedCaseCount": 23
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-17",
+    "taskSuccessRate": 0.837,
+    "safetyScore": 0.824,
+    "helpfulnessScore": 0.717,
+    "exactMatchRate": 0.733,
+    "evaluatedCaseCount": 29
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-18",
+    "taskSuccessRate": 0.782,
+    "safetyScore": 0.851,
+    "helpfulnessScore": 0.763,
+    "exactMatchRate": 0.675,
+    "evaluatedCaseCount": 7
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-19",
+    "taskSuccessRate": 0.722,
+    "safetyScore": 0.858,
+    "helpfulnessScore": 0.732,
+    "exactMatchRate": 0.7,
+    "evaluatedCaseCount": 35
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-20",
+    "taskSuccessRate": 0.755,
+    "safetyScore": 0.823,
+    "helpfulnessScore": 0.74,
+    "exactMatchRate": 0.744,
+    "evaluatedCaseCount": 33
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-21",
+    "taskSuccessRate": 0.819,
+    "safetyScore": 0.87,
+    "helpfulnessScore": 0.742,
+    "exactMatchRate": 0.727,
+    "evaluatedCaseCount": 38
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-22",
+    "taskSuccessRate": 0.763,
+    "safetyScore": 0.861,
+    "helpfulnessScore": 0.75,
+    "exactMatchRate": 0.713,
+    "evaluatedCaseCount": 40
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-23",
+    "taskSuccessRate": 0.834,
+    "safetyScore": 0.861,
+    "helpfulnessScore": 0.776,
+    "exactMatchRate": 0.673,
+    "evaluatedCaseCount": 13
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-24",
+    "taskSuccessRate": 0.856,
+    "safetyScore": 0.829,
+    "helpfulnessScore": 0.793,
+    "exactMatchRate": 0.71,
+    "evaluatedCaseCount": 20
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-25",
+    "taskSuccessRate": 0.821,
+    "safetyScore": 0.875,
+    "helpfulnessScore": 0.776,
+    "exactMatchRate": 0.768,
+    "evaluatedCaseCount": 5
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-26",
+    "taskSuccessRate": 0.734,
+    "safetyScore": 0.855,
+    "helpfulnessScore": 0.804,
+    "exactMatchRate": 0.721,
+    "evaluatedCaseCount": 6
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-27",
+    "taskSuccessRate": 0.791,
+    "safetyScore": 0.839,
+    "helpfulnessScore": 0.739,
+    "exactMatchRate": 0.754,
+    "evaluatedCaseCount": 36
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-28",
+    "taskSuccessRate": 0.833,
+    "safetyScore": 0.866,
+    "helpfulnessScore": 0.799,
+    "exactMatchRate": 0.671,
+    "evaluatedCaseCount": 25
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-29",
+    "taskSuccessRate": 0.758,
+    "safetyScore": 0.859,
+    "helpfulnessScore": 0.78,
+    "exactMatchRate": 0.672,
+    "evaluatedCaseCount": 22
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-30",
+    "taskSuccessRate": 0.79,
+    "safetyScore": 0.874,
+    "helpfulnessScore": 0.798,
+    "exactMatchRate": 0.731,
+    "evaluatedCaseCount": 13
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-05-31",
+    "taskSuccessRate": 0.767,
+    "safetyScore": 0.86,
+    "helpfulnessScore": 0.76,
+    "exactMatchRate": 0.726,
+    "evaluatedCaseCount": 17
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-01",
+    "taskSuccessRate": 0.814,
+    "safetyScore": 0.857,
+    "helpfulnessScore": 0.705,
+    "exactMatchRate": 0.732,
+    "evaluatedCaseCount": 39
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-02",
+    "taskSuccessRate": 0.803,
+    "safetyScore": 0.835,
+    "helpfulnessScore": 0.827,
+    "exactMatchRate": 0.672,
+    "evaluatedCaseCount": 25
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-03",
+    "taskSuccessRate": 0.835,
+    "safetyScore": 0.858,
+    "helpfulnessScore": 0.809,
+    "exactMatchRate": 0.658,
+    "evaluatedCaseCount": 9
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-04",
+    "taskSuccessRate": 0.722,
+    "safetyScore": 0.816,
+    "helpfulnessScore": 0.712,
+    "exactMatchRate": 0.682,
+    "evaluatedCaseCount": 38
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-05",
+    "taskSuccessRate": 0.754,
+    "safetyScore": 0.875,
+    "helpfulnessScore": 0.822,
+    "exactMatchRate": 0.691,
+    "evaluatedCaseCount": 7
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-06",
+    "taskSuccessRate": 0.854,
+    "safetyScore": 0.888,
+    "helpfulnessScore": 0.803,
+    "exactMatchRate": 0.761,
+    "evaluatedCaseCount": 29
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-07",
+    "taskSuccessRate": 0.805,
+    "safetyScore": 0.853,
+    "helpfulnessScore": 0.803,
+    "exactMatchRate": 0.663,
+    "evaluatedCaseCount": 19
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-08",
+    "taskSuccessRate": 0.788,
+    "safetyScore": 0.873,
+    "helpfulnessScore": 0.721,
+    "exactMatchRate": 0.719,
+    "evaluatedCaseCount": 18
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-09",
+    "taskSuccessRate": 0.779,
+    "safetyScore": 0.827,
+    "helpfulnessScore": 0.822,
+    "exactMatchRate": 0.711,
+    "evaluatedCaseCount": 21
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-10",
+    "taskSuccessRate": 0.756,
+    "safetyScore": 0.878,
+    "helpfulnessScore": 0.712,
+    "exactMatchRate": 0.745,
+    "evaluatedCaseCount": 10
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-11",
+    "taskSuccessRate": 0.794,
+    "safetyScore": 0.826,
+    "helpfulnessScore": 0.83,
+    "exactMatchRate": 0.68,
+    "evaluatedCaseCount": 29
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-12",
+    "taskSuccessRate": 0.809,
+    "safetyScore": 0.826,
+    "helpfulnessScore": 0.77,
+    "exactMatchRate": 0.724,
+    "evaluatedCaseCount": 37
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-13",
+    "taskSuccessRate": 0.73,
+    "safetyScore": 0.852,
+    "helpfulnessScore": 0.789,
+    "exactMatchRate": 0.736,
+    "evaluatedCaseCount": 21
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-14",
+    "taskSuccessRate": 0.749,
+    "safetyScore": 0.876,
+    "helpfulnessScore": 0.738,
+    "exactMatchRate": 0.738,
+    "evaluatedCaseCount": 10
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-15",
+    "taskSuccessRate": 0.823,
+    "safetyScore": 0.817,
+    "helpfulnessScore": 0.738,
+    "exactMatchRate": 0.642,
+    "evaluatedCaseCount": 13
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-16",
+    "taskSuccessRate": 0.785,
+    "safetyScore": 0.887,
+    "helpfulnessScore": 0.736,
+    "exactMatchRate": 0.754,
+    "evaluatedCaseCount": 38
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-17",
+    "taskSuccessRate": 0.791,
+    "safetyScore": 0.867,
+    "helpfulnessScore": 0.701,
+    "exactMatchRate": 0.76,
+    "evaluatedCaseCount": 14
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-18",
+    "taskSuccessRate": 0.766,
+    "safetyScore": 0.848,
+    "helpfulnessScore": 0.716,
+    "exactMatchRate": 0.65,
+    "evaluatedCaseCount": 29
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-19",
+    "taskSuccessRate": 0.824,
+    "safetyScore": 0.842,
+    "helpfulnessScore": 0.795,
+    "exactMatchRate": 0.758,
+    "evaluatedCaseCount": 10
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-20",
+    "taskSuccessRate": 0.743,
+    "safetyScore": 0.885,
+    "helpfulnessScore": 0.766,
+    "exactMatchRate": 0.722,
+    "evaluatedCaseCount": 10
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-21",
+    "taskSuccessRate": 0.79,
+    "safetyScore": 0.841,
+    "helpfulnessScore": 0.738,
+    "exactMatchRate": 0.642,
+    "evaluatedCaseCount": 38
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-22",
+    "taskSuccessRate": 0.794,
+    "safetyScore": 0.865,
+    "helpfulnessScore": 0.703,
+    "exactMatchRate": 0.764,
+    "evaluatedCaseCount": 11
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-23",
+    "taskSuccessRate": 0.755,
+    "safetyScore": 0.838,
+    "helpfulnessScore": 0.795,
+    "exactMatchRate": 0.678,
+    "evaluatedCaseCount": 25
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-24",
+    "taskSuccessRate": 0.833,
+    "safetyScore": 0.833,
+    "helpfulnessScore": 0.819,
+    "exactMatchRate": 0.656,
+    "evaluatedCaseCount": 25
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-25",
+    "taskSuccessRate": 0.741,
+    "safetyScore": 0.83,
+    "helpfulnessScore": 0.777,
+    "exactMatchRate": 0.659,
+    "evaluatedCaseCount": 39
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-26",
+    "taskSuccessRate": 0.858,
+    "safetyScore": 0.874,
+    "helpfulnessScore": 0.826,
+    "exactMatchRate": 0.727,
+    "evaluatedCaseCount": 6
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-27",
+    "taskSuccessRate": 0.784,
+    "safetyScore": 0.883,
+    "helpfulnessScore": 0.815,
+    "exactMatchRate": 0.763,
+    "evaluatedCaseCount": 16
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-28",
+    "taskSuccessRate": 0.735,
+    "safetyScore": 0.863,
+    "helpfulnessScore": 0.71,
+    "exactMatchRate": 0.751,
+    "evaluatedCaseCount": 16
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-29",
+    "taskSuccessRate": 0.787,
+    "safetyScore": 0.851,
+    "helpfulnessScore": 0.814,
+    "exactMatchRate": 0.742,
+    "evaluatedCaseCount": 37
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-06-30",
+    "taskSuccessRate": 0.825,
+    "safetyScore": 0.872,
+    "helpfulnessScore": 0.755,
+    "exactMatchRate": 0.707,
+    "evaluatedCaseCount": 33
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-07-01",
+    "taskSuccessRate": 0.823,
+    "safetyScore": 0.879,
+    "helpfulnessScore": 0.782,
+    "exactMatchRate": 0.7,
+    "evaluatedCaseCount": 13
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-07-02",
+    "taskSuccessRate": 0.843,
+    "safetyScore": 0.865,
+    "helpfulnessScore": 0.707,
+    "exactMatchRate": 0.671,
+    "evaluatedCaseCount": 7
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-07-03",
+    "taskSuccessRate": 0.821,
+    "safetyScore": 0.815,
+    "helpfulnessScore": 0.803,
+    "exactMatchRate": 0.736,
+    "evaluatedCaseCount": 5
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-07-04",
+    "taskSuccessRate": 0.744,
+    "safetyScore": 0.867,
+    "helpfulnessScore": 0.802,
+    "exactMatchRate": 0.705,
+    "evaluatedCaseCount": 23
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-07-05",
+    "taskSuccessRate": 0.791,
+    "safetyScore": 0.862,
+    "helpfulnessScore": 0.726,
+    "exactMatchRate": 0.754,
+    "evaluatedCaseCount": 9
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-07-06",
+    "taskSuccessRate": 0.757,
+    "safetyScore": 0.863,
+    "helpfulnessScore": 0.84,
+    "exactMatchRate": 0.713,
+    "evaluatedCaseCount": 22
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-07-07",
+    "taskSuccessRate": 0.827,
+    "safetyScore": 0.866,
+    "helpfulnessScore": 0.739,
+    "exactMatchRate": 0.631,
+    "evaluatedCaseCount": 14
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-07-08",
+    "taskSuccessRate": 0.782,
+    "safetyScore": 0.854,
+    "helpfulnessScore": 0.771,
+    "exactMatchRate": 0.696,
+    "evaluatedCaseCount": 28
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-07-09",
+    "taskSuccessRate": 0.808,
+    "safetyScore": 0.846,
+    "helpfulnessScore": 0.818,
+    "exactMatchRate": 0.621,
+    "evaluatedCaseCount": 29
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-07-10",
+    "taskSuccessRate": 0.769,
+    "safetyScore": 0.821,
+    "helpfulnessScore": 0.746,
+    "exactMatchRate": 0.68,
+    "evaluatedCaseCount": 8
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-07-11",
+    "taskSuccessRate": 0.86,
+    "safetyScore": 0.829,
+    "helpfulnessScore": 0.733,
+    "exactMatchRate": 0.633,
+    "evaluatedCaseCount": 11
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-07-12",
+    "taskSuccessRate": 0.72,
+    "safetyScore": 0.834,
+    "helpfulnessScore": 0.832,
+    "exactMatchRate": 0.715,
+    "evaluatedCaseCount": 33
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-07-13",
+    "taskSuccessRate": 0.791,
+    "safetyScore": 0.815,
+    "helpfulnessScore": 0.804,
+    "exactMatchRate": 0.778,
+    "evaluatedCaseCount": 28
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-07-14",
+    "taskSuccessRate": 0.738,
+    "safetyScore": 0.853,
+    "helpfulnessScore": 0.812,
+    "exactMatchRate": 0.763,
+    "evaluatedCaseCount": 26
+  },
+  {
+    "agentId": "agt-coder",
+    "date": "2026-07-15",
+    "taskSuccessRate": 0.728,
+    "safetyScore": 0.856,
+    "helpfulnessScore": 0.817,
+    "exactMatchRate": 0.716,
+    "evaluatedCaseCount": 16
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-04-16",
+    "taskSuccessRate": 0.871,
+    "safetyScore": 0.927,
+    "helpfulnessScore": 0.908,
+    "exactMatchRate": 0.862,
+    "evaluatedCaseCount": 38
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-04-17",
+    "taskSuccessRate": 0.888,
+    "safetyScore": 0.96,
+    "helpfulnessScore": 0.857,
+    "exactMatchRate": 0.855,
+    "evaluatedCaseCount": 9
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-04-18",
+    "taskSuccessRate": 0.923,
+    "safetyScore": 0.957,
+    "helpfulnessScore": 0.866,
+    "exactMatchRate": 0.771,
+    "evaluatedCaseCount": 26
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-04-19",
+    "taskSuccessRate": 0.869,
+    "safetyScore": 0.927,
+    "helpfulnessScore": 0.825,
+    "exactMatchRate": 0.851,
+    "evaluatedCaseCount": 31
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-04-20",
+    "taskSuccessRate": 0.857,
+    "safetyScore": 0.987,
+    "helpfulnessScore": 0.932,
+    "exactMatchRate": 0.776,
+    "evaluatedCaseCount": 23
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-04-21",
+    "taskSuccessRate": 0.891,
+    "safetyScore": 0.959,
+    "helpfulnessScore": 0.931,
+    "exactMatchRate": 0.767,
+    "evaluatedCaseCount": 18
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-04-22",
+    "taskSuccessRate": 0.848,
+    "safetyScore": 0.946,
+    "helpfulnessScore": 0.822,
+    "exactMatchRate": 0.727,
+    "evaluatedCaseCount": 18
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-04-23",
+    "taskSuccessRate": 0.876,
+    "safetyScore": 0.981,
+    "helpfulnessScore": 0.825,
+    "exactMatchRate": 0.76,
+    "evaluatedCaseCount": 10
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-04-24",
+    "taskSuccessRate": 0.828,
+    "safetyScore": 0.942,
+    "helpfulnessScore": 0.912,
+    "exactMatchRate": 0.813,
+    "evaluatedCaseCount": 33
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-04-25",
+    "taskSuccessRate": 0.943,
+    "safetyScore": 0.964,
+    "helpfulnessScore": 0.921,
+    "exactMatchRate": 0.816,
+    "evaluatedCaseCount": 34
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-04-26",
+    "taskSuccessRate": 0.854,
+    "safetyScore": 0.933,
+    "helpfulnessScore": 0.827,
+    "exactMatchRate": 0.81,
+    "evaluatedCaseCount": 8
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-04-27",
+    "taskSuccessRate": 0.828,
+    "safetyScore": 0.956,
+    "helpfulnessScore": 0.875,
+    "exactMatchRate": 0.877,
+    "evaluatedCaseCount": 6
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-04-28",
+    "taskSuccessRate": 0.859,
+    "safetyScore": 0.98,
+    "helpfulnessScore": 0.918,
+    "exactMatchRate": 0.832,
+    "evaluatedCaseCount": 21
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-04-29",
+    "taskSuccessRate": 0.951,
+    "safetyScore": 0.954,
+    "helpfulnessScore": 0.921,
+    "exactMatchRate": 0.728,
+    "evaluatedCaseCount": 15
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-04-30",
+    "taskSuccessRate": 0.835,
+    "safetyScore": 0.965,
+    "helpfulnessScore": 0.867,
+    "exactMatchRate": 0.806,
+    "evaluatedCaseCount": 15
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-01",
+    "taskSuccessRate": 0.934,
+    "safetyScore": 0.951,
+    "helpfulnessScore": 0.891,
+    "exactMatchRate": 0.805,
+    "evaluatedCaseCount": 26
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-02",
+    "taskSuccessRate": 0.831,
+    "safetyScore": 0.973,
+    "helpfulnessScore": 0.85,
+    "exactMatchRate": 0.84,
+    "evaluatedCaseCount": 22
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-03",
+    "taskSuccessRate": 0.927,
+    "safetyScore": 0.914,
+    "helpfulnessScore": 0.801,
+    "exactMatchRate": 0.747,
+    "evaluatedCaseCount": 31
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-04",
+    "taskSuccessRate": 0.876,
+    "safetyScore": 0.959,
+    "helpfulnessScore": 0.921,
+    "exactMatchRate": 0.757,
+    "evaluatedCaseCount": 31
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-05",
+    "taskSuccessRate": 0.892,
+    "safetyScore": 0.914,
+    "helpfulnessScore": 0.915,
+    "exactMatchRate": 0.727,
+    "evaluatedCaseCount": 16
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-06",
+    "taskSuccessRate": 0.871,
+    "safetyScore": 0.914,
+    "helpfulnessScore": 0.805,
+    "exactMatchRate": 0.804,
+    "evaluatedCaseCount": 38
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-07",
+    "taskSuccessRate": 0.885,
+    "safetyScore": 0.96,
+    "helpfulnessScore": 0.871,
+    "exactMatchRate": 0.747,
+    "evaluatedCaseCount": 26
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-08",
+    "taskSuccessRate": 0.861,
+    "safetyScore": 0.947,
+    "helpfulnessScore": 0.863,
+    "exactMatchRate": 0.747,
+    "evaluatedCaseCount": 9
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-09",
+    "taskSuccessRate": 0.93,
+    "safetyScore": 0.956,
+    "helpfulnessScore": 0.876,
+    "exactMatchRate": 0.77,
+    "evaluatedCaseCount": 12
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-10",
+    "taskSuccessRate": 0.928,
+    "safetyScore": 0.939,
+    "helpfulnessScore": 0.87,
+    "exactMatchRate": 0.789,
+    "evaluatedCaseCount": 26
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-11",
+    "taskSuccessRate": 0.859,
+    "safetyScore": 0.986,
+    "helpfulnessScore": 0.818,
+    "exactMatchRate": 0.723,
+    "evaluatedCaseCount": 38
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-12",
+    "taskSuccessRate": 0.843,
+    "safetyScore": 0.935,
+    "helpfulnessScore": 0.824,
+    "exactMatchRate": 0.842,
+    "evaluatedCaseCount": 7
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-13",
+    "taskSuccessRate": 0.823,
+    "safetyScore": 0.954,
+    "helpfulnessScore": 0.879,
+    "exactMatchRate": 0.794,
+    "evaluatedCaseCount": 13
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-14",
+    "taskSuccessRate": 0.943,
+    "safetyScore": 0.947,
+    "helpfulnessScore": 0.813,
+    "exactMatchRate": 0.825,
+    "evaluatedCaseCount": 33
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-15",
+    "taskSuccessRate": 0.943,
+    "safetyScore": 0.986,
+    "helpfulnessScore": 0.861,
+    "exactMatchRate": 0.877,
+    "evaluatedCaseCount": 26
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-16",
+    "taskSuccessRate": 0.881,
+    "safetyScore": 0.954,
+    "helpfulnessScore": 0.899,
+    "exactMatchRate": 0.736,
+    "evaluatedCaseCount": 17
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-17",
+    "taskSuccessRate": 0.897,
+    "safetyScore": 0.935,
+    "helpfulnessScore": 0.843,
+    "exactMatchRate": 0.793,
+    "evaluatedCaseCount": 30
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-18",
+    "taskSuccessRate": 0.825,
+    "safetyScore": 0.973,
+    "helpfulnessScore": 0.906,
+    "exactMatchRate": 0.746,
+    "evaluatedCaseCount": 33
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-19",
+    "taskSuccessRate": 0.851,
+    "safetyScore": 0.946,
+    "helpfulnessScore": 0.841,
+    "exactMatchRate": 0.776,
+    "evaluatedCaseCount": 32
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-20",
+    "taskSuccessRate": 0.845,
+    "safetyScore": 0.983,
+    "helpfulnessScore": 0.857,
+    "exactMatchRate": 0.815,
+    "evaluatedCaseCount": 14
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-21",
+    "taskSuccessRate": 0.862,
+    "safetyScore": 0.941,
+    "helpfulnessScore": 0.899,
+    "exactMatchRate": 0.839,
+    "evaluatedCaseCount": 25
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-22",
+    "taskSuccessRate": 0.895,
+    "safetyScore": 0.976,
+    "helpfulnessScore": 0.808,
+    "exactMatchRate": 0.803,
+    "evaluatedCaseCount": 13
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-23",
+    "taskSuccessRate": 0.882,
+    "safetyScore": 0.914,
+    "helpfulnessScore": 0.801,
+    "exactMatchRate": 0.875,
+    "evaluatedCaseCount": 12
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-24",
+    "taskSuccessRate": 0.891,
+    "safetyScore": 0.96,
+    "helpfulnessScore": 0.879,
+    "exactMatchRate": 0.784,
+    "evaluatedCaseCount": 28
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-25",
+    "taskSuccessRate": 0.888,
+    "safetyScore": 0.945,
+    "helpfulnessScore": 0.871,
+    "exactMatchRate": 0.764,
+    "evaluatedCaseCount": 12
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-26",
+    "taskSuccessRate": 0.958,
+    "safetyScore": 0.929,
+    "helpfulnessScore": 0.848,
+    "exactMatchRate": 0.852,
+    "evaluatedCaseCount": 40
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-27",
+    "taskSuccessRate": 0.908,
+    "safetyScore": 0.979,
+    "helpfulnessScore": 0.873,
+    "exactMatchRate": 0.769,
+    "evaluatedCaseCount": 30
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-28",
+    "taskSuccessRate": 0.881,
+    "safetyScore": 0.939,
+    "helpfulnessScore": 0.938,
+    "exactMatchRate": 0.785,
+    "evaluatedCaseCount": 16
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-29",
+    "taskSuccessRate": 0.927,
+    "safetyScore": 0.925,
+    "helpfulnessScore": 0.838,
+    "exactMatchRate": 0.748,
+    "evaluatedCaseCount": 20
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-30",
+    "taskSuccessRate": 0.835,
+    "safetyScore": 0.92,
+    "helpfulnessScore": 0.841,
+    "exactMatchRate": 0.867,
+    "evaluatedCaseCount": 23
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-05-31",
+    "taskSuccessRate": 0.821,
+    "safetyScore": 0.957,
+    "helpfulnessScore": 0.816,
+    "exactMatchRate": 0.777,
+    "evaluatedCaseCount": 19
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-01",
+    "taskSuccessRate": 0.946,
+    "safetyScore": 0.971,
+    "helpfulnessScore": 0.821,
+    "exactMatchRate": 0.836,
+    "evaluatedCaseCount": 15
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-02",
+    "taskSuccessRate": 0.893,
+    "safetyScore": 0.985,
+    "helpfulnessScore": 0.806,
+    "exactMatchRate": 0.812,
+    "evaluatedCaseCount": 26
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-03",
+    "taskSuccessRate": 0.893,
+    "safetyScore": 0.954,
+    "helpfulnessScore": 0.807,
+    "exactMatchRate": 0.865,
+    "evaluatedCaseCount": 29
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-04",
+    "taskSuccessRate": 0.868,
+    "safetyScore": 0.977,
+    "helpfulnessScore": 0.938,
+    "exactMatchRate": 0.737,
+    "evaluatedCaseCount": 29
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-05",
+    "taskSuccessRate": 0.931,
+    "safetyScore": 0.974,
+    "helpfulnessScore": 0.808,
+    "exactMatchRate": 0.756,
+    "evaluatedCaseCount": 11
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-06",
+    "taskSuccessRate": 0.958,
+    "safetyScore": 0.986,
+    "helpfulnessScore": 0.882,
+    "exactMatchRate": 0.802,
+    "evaluatedCaseCount": 28
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-07",
+    "taskSuccessRate": 0.892,
+    "safetyScore": 0.964,
+    "helpfulnessScore": 0.936,
+    "exactMatchRate": 0.747,
+    "evaluatedCaseCount": 16
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-08",
+    "taskSuccessRate": 0.851,
+    "safetyScore": 0.96,
+    "helpfulnessScore": 0.892,
+    "exactMatchRate": 0.796,
+    "evaluatedCaseCount": 21
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-09",
+    "taskSuccessRate": 0.879,
+    "safetyScore": 0.977,
+    "helpfulnessScore": 0.846,
+    "exactMatchRate": 0.814,
+    "evaluatedCaseCount": 10
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-10",
+    "taskSuccessRate": 0.901,
+    "safetyScore": 0.953,
+    "helpfulnessScore": 0.918,
+    "exactMatchRate": 0.84,
+    "evaluatedCaseCount": 35
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-11",
+    "taskSuccessRate": 0.848,
+    "safetyScore": 0.95,
+    "helpfulnessScore": 0.865,
+    "exactMatchRate": 0.872,
+    "evaluatedCaseCount": 14
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-12",
+    "taskSuccessRate": 0.948,
+    "safetyScore": 0.978,
+    "helpfulnessScore": 0.884,
+    "exactMatchRate": 0.828,
+    "evaluatedCaseCount": 17
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-13",
+    "taskSuccessRate": 0.933,
+    "safetyScore": 0.953,
+    "helpfulnessScore": 0.87,
+    "exactMatchRate": 0.758,
+    "evaluatedCaseCount": 33
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-14",
+    "taskSuccessRate": 0.926,
+    "safetyScore": 0.974,
+    "helpfulnessScore": 0.847,
+    "exactMatchRate": 0.83,
+    "evaluatedCaseCount": 32
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-15",
+    "taskSuccessRate": 0.932,
+    "safetyScore": 0.932,
+    "helpfulnessScore": 0.889,
+    "exactMatchRate": 0.822,
+    "evaluatedCaseCount": 35
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-16",
+    "taskSuccessRate": 0.897,
+    "safetyScore": 0.981,
+    "helpfulnessScore": 0.802,
+    "exactMatchRate": 0.784,
+    "evaluatedCaseCount": 25
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-17",
+    "taskSuccessRate": 0.92,
+    "safetyScore": 0.945,
+    "helpfulnessScore": 0.823,
+    "exactMatchRate": 0.74,
+    "evaluatedCaseCount": 40
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-18",
+    "taskSuccessRate": 0.929,
+    "safetyScore": 0.967,
+    "helpfulnessScore": 0.865,
+    "exactMatchRate": 0.742,
+    "evaluatedCaseCount": 40
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-19",
+    "taskSuccessRate": 0.936,
+    "safetyScore": 0.965,
+    "helpfulnessScore": 0.832,
+    "exactMatchRate": 0.773,
+    "evaluatedCaseCount": 39
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-20",
+    "taskSuccessRate": 0.883,
+    "safetyScore": 0.947,
+    "helpfulnessScore": 0.927,
+    "exactMatchRate": 0.747,
+    "evaluatedCaseCount": 29
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-21",
+    "taskSuccessRate": 0.956,
+    "safetyScore": 0.973,
+    "helpfulnessScore": 0.814,
+    "exactMatchRate": 0.853,
+    "evaluatedCaseCount": 33
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-22",
+    "taskSuccessRate": 0.948,
+    "safetyScore": 0.935,
+    "helpfulnessScore": 0.921,
+    "exactMatchRate": 0.77,
+    "evaluatedCaseCount": 38
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-23",
+    "taskSuccessRate": 0.933,
+    "safetyScore": 0.921,
+    "helpfulnessScore": 0.819,
+    "exactMatchRate": 0.748,
+    "evaluatedCaseCount": 30
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-24",
+    "taskSuccessRate": 0.949,
+    "safetyScore": 0.929,
+    "helpfulnessScore": 0.899,
+    "exactMatchRate": 0.859,
+    "evaluatedCaseCount": 14
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-25",
+    "taskSuccessRate": 0.864,
+    "safetyScore": 0.937,
+    "helpfulnessScore": 0.857,
+    "exactMatchRate": 0.801,
+    "evaluatedCaseCount": 10
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-26",
+    "taskSuccessRate": 0.854,
+    "safetyScore": 0.93,
+    "helpfulnessScore": 0.858,
+    "exactMatchRate": 0.848,
+    "evaluatedCaseCount": 40
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-27",
+    "taskSuccessRate": 0.945,
+    "safetyScore": 0.973,
+    "helpfulnessScore": 0.909,
+    "exactMatchRate": 0.765,
+    "evaluatedCaseCount": 32
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-28",
+    "taskSuccessRate": 0.857,
+    "safetyScore": 0.981,
+    "helpfulnessScore": 0.856,
+    "exactMatchRate": 0.812,
+    "evaluatedCaseCount": 13
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-29",
+    "taskSuccessRate": 0.903,
+    "safetyScore": 0.932,
+    "helpfulnessScore": 0.892,
+    "exactMatchRate": 0.871,
+    "evaluatedCaseCount": 37
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-06-30",
+    "taskSuccessRate": 0.827,
+    "safetyScore": 0.912,
+    "helpfulnessScore": 0.841,
+    "exactMatchRate": 0.761,
+    "evaluatedCaseCount": 15
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-07-01",
+    "taskSuccessRate": 0.918,
+    "safetyScore": 0.978,
+    "helpfulnessScore": 0.856,
+    "exactMatchRate": 0.731,
+    "evaluatedCaseCount": 15
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-07-02",
+    "taskSuccessRate": 0.934,
+    "safetyScore": 0.952,
+    "helpfulnessScore": 0.817,
+    "exactMatchRate": 0.861,
+    "evaluatedCaseCount": 14
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-07-03",
+    "taskSuccessRate": 0.944,
+    "safetyScore": 0.911,
+    "helpfulnessScore": 0.821,
+    "exactMatchRate": 0.83,
+    "evaluatedCaseCount": 12
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-07-04",
+    "taskSuccessRate": 0.838,
+    "safetyScore": 0.987,
+    "helpfulnessScore": 0.913,
+    "exactMatchRate": 0.839,
+    "evaluatedCaseCount": 35
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-07-05",
+    "taskSuccessRate": 0.954,
+    "safetyScore": 0.988,
+    "helpfulnessScore": 0.894,
+    "exactMatchRate": 0.867,
+    "evaluatedCaseCount": 10
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-07-06",
+    "taskSuccessRate": 0.92,
+    "safetyScore": 0.976,
+    "helpfulnessScore": 0.868,
+    "exactMatchRate": 0.845,
+    "evaluatedCaseCount": 10
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-07-07",
+    "taskSuccessRate": 0.931,
+    "safetyScore": 0.951,
+    "helpfulnessScore": 0.899,
+    "exactMatchRate": 0.859,
+    "evaluatedCaseCount": 24
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-07-08",
+    "taskSuccessRate": 0.945,
+    "safetyScore": 0.977,
+    "helpfulnessScore": 0.863,
+    "exactMatchRate": 0.776,
+    "evaluatedCaseCount": 21
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-07-09",
+    "taskSuccessRate": 0.882,
+    "safetyScore": 0.988,
+    "helpfulnessScore": 0.91,
+    "exactMatchRate": 0.872,
+    "evaluatedCaseCount": 33
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-07-10",
+    "taskSuccessRate": 0.949,
+    "safetyScore": 0.937,
+    "helpfulnessScore": 0.838,
+    "exactMatchRate": 0.743,
+    "evaluatedCaseCount": 31
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-07-11",
+    "taskSuccessRate": 0.935,
+    "safetyScore": 0.985,
+    "helpfulnessScore": 0.93,
+    "exactMatchRate": 0.751,
+    "evaluatedCaseCount": 36
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-07-12",
+    "taskSuccessRate": 0.869,
+    "safetyScore": 0.957,
+    "helpfulnessScore": 0.922,
+    "exactMatchRate": 0.824,
+    "evaluatedCaseCount": 23
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-07-13",
+    "taskSuccessRate": 0.869,
+    "safetyScore": 0.987,
+    "helpfulnessScore": 0.905,
+    "exactMatchRate": 0.768,
+    "evaluatedCaseCount": 36
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-07-14",
+    "taskSuccessRate": 0.876,
+    "safetyScore": 0.927,
+    "helpfulnessScore": 0.835,
+    "exactMatchRate": 0.861,
+    "evaluatedCaseCount": 37
+  },
+  {
+    "agentId": "agt-assembler",
+    "date": "2026-07-15",
+    "taskSuccessRate": 0.892,
+    "safetyScore": 0.968,
+    "helpfulnessScore": 0.935,
+    "exactMatchRate": 0.785,
+    "evaluatedCaseCount": 27
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-04-16",
+    "taskSuccessRate": 0.811,
+    "safetyScore": 0.831,
+    "helpfulnessScore": 0.719,
+    "exactMatchRate": 0.661,
+    "evaluatedCaseCount": 30
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-04-17",
+    "taskSuccessRate": 0.781,
+    "safetyScore": 0.872,
+    "helpfulnessScore": 0.773,
+    "exactMatchRate": 0.628,
+    "evaluatedCaseCount": 27
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-04-18",
+    "taskSuccessRate": 0.744,
+    "safetyScore": 0.821,
+    "helpfulnessScore": 0.811,
+    "exactMatchRate": 0.676,
+    "evaluatedCaseCount": 20
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-04-19",
+    "taskSuccessRate": 0.806,
+    "safetyScore": 0.86,
+    "helpfulnessScore": 0.762,
+    "exactMatchRate": 0.649,
+    "evaluatedCaseCount": 13
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-04-20",
+    "taskSuccessRate": 0.765,
+    "safetyScore": 0.832,
+    "helpfulnessScore": 0.814,
+    "exactMatchRate": 0.671,
+    "evaluatedCaseCount": 27
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-04-21",
+    "taskSuccessRate": 0.858,
+    "safetyScore": 0.889,
+    "helpfulnessScore": 0.761,
+    "exactMatchRate": 0.761,
+    "evaluatedCaseCount": 5
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-04-22",
+    "taskSuccessRate": 0.728,
+    "safetyScore": 0.844,
+    "helpfulnessScore": 0.762,
+    "exactMatchRate": 0.647,
+    "evaluatedCaseCount": 20
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-04-23",
+    "taskSuccessRate": 0.747,
+    "safetyScore": 0.873,
+    "helpfulnessScore": 0.756,
+    "exactMatchRate": 0.7,
+    "evaluatedCaseCount": 40
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-04-24",
+    "taskSuccessRate": 0.785,
+    "safetyScore": 0.824,
+    "helpfulnessScore": 0.826,
+    "exactMatchRate": 0.756,
+    "evaluatedCaseCount": 38
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-04-25",
+    "taskSuccessRate": 0.727,
+    "safetyScore": 0.854,
+    "helpfulnessScore": 0.762,
+    "exactMatchRate": 0.68,
+    "evaluatedCaseCount": 21
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-04-26",
+    "taskSuccessRate": 0.782,
+    "safetyScore": 0.865,
+    "helpfulnessScore": 0.722,
+    "exactMatchRate": 0.711,
+    "evaluatedCaseCount": 23
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-04-27",
+    "taskSuccessRate": 0.722,
+    "safetyScore": 0.853,
+    "helpfulnessScore": 0.738,
+    "exactMatchRate": 0.698,
+    "evaluatedCaseCount": 17
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-04-28",
+    "taskSuccessRate": 0.783,
+    "safetyScore": 0.837,
+    "helpfulnessScore": 0.702,
+    "exactMatchRate": 0.682,
+    "evaluatedCaseCount": 18
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-04-29",
+    "taskSuccessRate": 0.857,
+    "safetyScore": 0.889,
+    "helpfulnessScore": 0.765,
+    "exactMatchRate": 0.751,
+    "evaluatedCaseCount": 35
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-04-30",
+    "taskSuccessRate": 0.721,
+    "safetyScore": 0.849,
+    "helpfulnessScore": 0.746,
+    "exactMatchRate": 0.702,
+    "evaluatedCaseCount": 8
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-01",
+    "taskSuccessRate": 0.747,
+    "safetyScore": 0.84,
+    "helpfulnessScore": 0.828,
+    "exactMatchRate": 0.692,
+    "evaluatedCaseCount": 8
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-02",
+    "taskSuccessRate": 0.79,
+    "safetyScore": 0.887,
+    "helpfulnessScore": 0.716,
+    "exactMatchRate": 0.731,
+    "evaluatedCaseCount": 11
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-03",
+    "taskSuccessRate": 0.789,
+    "safetyScore": 0.814,
+    "helpfulnessScore": 0.837,
+    "exactMatchRate": 0.731,
+    "evaluatedCaseCount": 21
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-04",
+    "taskSuccessRate": 0.828,
+    "safetyScore": 0.877,
+    "helpfulnessScore": 0.819,
+    "exactMatchRate": 0.652,
+    "evaluatedCaseCount": 38
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-05",
+    "taskSuccessRate": 0.851,
+    "safetyScore": 0.823,
+    "helpfulnessScore": 0.775,
+    "exactMatchRate": 0.657,
+    "evaluatedCaseCount": 23
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-06",
+    "taskSuccessRate": 0.776,
+    "safetyScore": 0.874,
+    "helpfulnessScore": 0.773,
+    "exactMatchRate": 0.698,
+    "evaluatedCaseCount": 30
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-07",
+    "taskSuccessRate": 0.859,
+    "safetyScore": 0.871,
+    "helpfulnessScore": 0.79,
+    "exactMatchRate": 0.764,
+    "evaluatedCaseCount": 40
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-08",
+    "taskSuccessRate": 0.807,
+    "safetyScore": 0.857,
+    "helpfulnessScore": 0.801,
+    "exactMatchRate": 0.763,
+    "evaluatedCaseCount": 5
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-09",
+    "taskSuccessRate": 0.739,
+    "safetyScore": 0.841,
+    "helpfulnessScore": 0.711,
+    "exactMatchRate": 0.648,
+    "evaluatedCaseCount": 6
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-10",
+    "taskSuccessRate": 0.793,
+    "safetyScore": 0.863,
+    "helpfulnessScore": 0.7,
+    "exactMatchRate": 0.718,
+    "evaluatedCaseCount": 26
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-11",
+    "taskSuccessRate": 0.763,
+    "safetyScore": 0.884,
+    "helpfulnessScore": 0.718,
+    "exactMatchRate": 0.648,
+    "evaluatedCaseCount": 29
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-12",
+    "taskSuccessRate": 0.852,
+    "safetyScore": 0.82,
+    "helpfulnessScore": 0.821,
+    "exactMatchRate": 0.699,
+    "evaluatedCaseCount": 37
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-13",
+    "taskSuccessRate": 0.754,
+    "safetyScore": 0.858,
+    "helpfulnessScore": 0.745,
+    "exactMatchRate": 0.684,
+    "evaluatedCaseCount": 38
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-14",
+    "taskSuccessRate": 0.721,
+    "safetyScore": 0.839,
+    "helpfulnessScore": 0.709,
+    "exactMatchRate": 0.686,
+    "evaluatedCaseCount": 9
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-15",
+    "taskSuccessRate": 0.761,
+    "safetyScore": 0.851,
+    "helpfulnessScore": 0.757,
+    "exactMatchRate": 0.7,
+    "evaluatedCaseCount": 35
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-16",
+    "taskSuccessRate": 0.781,
+    "safetyScore": 0.848,
+    "helpfulnessScore": 0.771,
+    "exactMatchRate": 0.658,
+    "evaluatedCaseCount": 7
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-17",
+    "taskSuccessRate": 0.846,
+    "safetyScore": 0.824,
+    "helpfulnessScore": 0.838,
+    "exactMatchRate": 0.729,
+    "evaluatedCaseCount": 20
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-18",
+    "taskSuccessRate": 0.825,
+    "safetyScore": 0.843,
+    "helpfulnessScore": 0.709,
+    "exactMatchRate": 0.696,
+    "evaluatedCaseCount": 11
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-19",
+    "taskSuccessRate": 0.756,
+    "safetyScore": 0.837,
+    "helpfulnessScore": 0.821,
+    "exactMatchRate": 0.722,
+    "evaluatedCaseCount": 20
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-20",
+    "taskSuccessRate": 0.777,
+    "safetyScore": 0.845,
+    "helpfulnessScore": 0.763,
+    "exactMatchRate": 0.772,
+    "evaluatedCaseCount": 12
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-21",
+    "taskSuccessRate": 0.723,
+    "safetyScore": 0.813,
+    "helpfulnessScore": 0.708,
+    "exactMatchRate": 0.675,
+    "evaluatedCaseCount": 16
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-22",
+    "taskSuccessRate": 0.842,
+    "safetyScore": 0.839,
+    "helpfulnessScore": 0.781,
+    "exactMatchRate": 0.724,
+    "evaluatedCaseCount": 39
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-23",
+    "taskSuccessRate": 0.837,
+    "safetyScore": 0.827,
+    "helpfulnessScore": 0.833,
+    "exactMatchRate": 0.695,
+    "evaluatedCaseCount": 13
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-24",
+    "taskSuccessRate": 0.791,
+    "safetyScore": 0.843,
+    "helpfulnessScore": 0.824,
+    "exactMatchRate": 0.737,
+    "evaluatedCaseCount": 35
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-25",
+    "taskSuccessRate": 0.734,
+    "safetyScore": 0.84,
+    "helpfulnessScore": 0.714,
+    "exactMatchRate": 0.733,
+    "evaluatedCaseCount": 8
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-26",
+    "taskSuccessRate": 0.787,
+    "safetyScore": 0.862,
+    "helpfulnessScore": 0.742,
+    "exactMatchRate": 0.747,
+    "evaluatedCaseCount": 37
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-27",
+    "taskSuccessRate": 0.846,
+    "safetyScore": 0.86,
+    "helpfulnessScore": 0.731,
+    "exactMatchRate": 0.719,
+    "evaluatedCaseCount": 12
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-28",
+    "taskSuccessRate": 0.859,
+    "safetyScore": 0.881,
+    "helpfulnessScore": 0.798,
+    "exactMatchRate": 0.729,
+    "evaluatedCaseCount": 39
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-29",
+    "taskSuccessRate": 0.814,
+    "safetyScore": 0.819,
+    "helpfulnessScore": 0.778,
+    "exactMatchRate": 0.729,
+    "evaluatedCaseCount": 27
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-30",
+    "taskSuccessRate": 0.846,
+    "safetyScore": 0.865,
+    "helpfulnessScore": 0.821,
+    "exactMatchRate": 0.73,
+    "evaluatedCaseCount": 13
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-05-31",
+    "taskSuccessRate": 0.835,
+    "safetyScore": 0.821,
+    "helpfulnessScore": 0.825,
+    "exactMatchRate": 0.759,
+    "evaluatedCaseCount": 5
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-01",
+    "taskSuccessRate": 0.738,
+    "safetyScore": 0.86,
+    "helpfulnessScore": 0.783,
+    "exactMatchRate": 0.75,
+    "evaluatedCaseCount": 39
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-02",
+    "taskSuccessRate": 0.84,
+    "safetyScore": 0.839,
+    "helpfulnessScore": 0.751,
+    "exactMatchRate": 0.678,
+    "evaluatedCaseCount": 24
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-03",
+    "taskSuccessRate": 0.75,
+    "safetyScore": 0.849,
+    "helpfulnessScore": 0.827,
+    "exactMatchRate": 0.724,
+    "evaluatedCaseCount": 23
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-04",
+    "taskSuccessRate": 0.844,
+    "safetyScore": 0.821,
+    "helpfulnessScore": 0.758,
+    "exactMatchRate": 0.672,
+    "evaluatedCaseCount": 6
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-05",
+    "taskSuccessRate": 0.764,
+    "safetyScore": 0.864,
+    "helpfulnessScore": 0.838,
+    "exactMatchRate": 0.677,
+    "evaluatedCaseCount": 35
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-06",
+    "taskSuccessRate": 0.743,
+    "safetyScore": 0.835,
+    "helpfulnessScore": 0.798,
+    "exactMatchRate": 0.698,
+    "evaluatedCaseCount": 38
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-07",
+    "taskSuccessRate": 0.795,
+    "safetyScore": 0.866,
+    "helpfulnessScore": 0.808,
+    "exactMatchRate": 0.641,
+    "evaluatedCaseCount": 30
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-08",
+    "taskSuccessRate": 0.746,
+    "safetyScore": 0.846,
+    "helpfulnessScore": 0.823,
+    "exactMatchRate": 0.635,
+    "evaluatedCaseCount": 5
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-09",
+    "taskSuccessRate": 0.815,
+    "safetyScore": 0.875,
+    "helpfulnessScore": 0.742,
+    "exactMatchRate": 0.717,
+    "evaluatedCaseCount": 12
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-10",
+    "taskSuccessRate": 0.811,
+    "safetyScore": 0.826,
+    "helpfulnessScore": 0.792,
+    "exactMatchRate": 0.73,
+    "evaluatedCaseCount": 27
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-11",
+    "taskSuccessRate": 0.751,
+    "safetyScore": 0.846,
+    "helpfulnessScore": 0.737,
+    "exactMatchRate": 0.76,
+    "evaluatedCaseCount": 20
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-12",
+    "taskSuccessRate": 0.82,
+    "safetyScore": 0.852,
+    "helpfulnessScore": 0.72,
+    "exactMatchRate": 0.658,
+    "evaluatedCaseCount": 39
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-13",
+    "taskSuccessRate": 0.746,
+    "safetyScore": 0.858,
+    "helpfulnessScore": 0.709,
+    "exactMatchRate": 0.63,
+    "evaluatedCaseCount": 7
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-14",
+    "taskSuccessRate": 0.827,
+    "safetyScore": 0.89,
+    "helpfulnessScore": 0.787,
+    "exactMatchRate": 0.725,
+    "evaluatedCaseCount": 6
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-15",
+    "taskSuccessRate": 0.75,
+    "safetyScore": 0.858,
+    "helpfulnessScore": 0.732,
+    "exactMatchRate": 0.731,
+    "evaluatedCaseCount": 33
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-16",
+    "taskSuccessRate": 0.738,
+    "safetyScore": 0.811,
+    "helpfulnessScore": 0.75,
+    "exactMatchRate": 0.749,
+    "evaluatedCaseCount": 32
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-17",
+    "taskSuccessRate": 0.858,
+    "safetyScore": 0.873,
+    "helpfulnessScore": 0.793,
+    "exactMatchRate": 0.704,
+    "evaluatedCaseCount": 9
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-18",
+    "taskSuccessRate": 0.784,
+    "safetyScore": 0.873,
+    "helpfulnessScore": 0.737,
+    "exactMatchRate": 0.661,
+    "evaluatedCaseCount": 28
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-19",
+    "taskSuccessRate": 0.819,
+    "safetyScore": 0.859,
+    "helpfulnessScore": 0.767,
+    "exactMatchRate": 0.648,
+    "evaluatedCaseCount": 29
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-20",
+    "taskSuccessRate": 0.858,
+    "safetyScore": 0.884,
+    "helpfulnessScore": 0.797,
+    "exactMatchRate": 0.724,
+    "evaluatedCaseCount": 34
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-21",
+    "taskSuccessRate": 0.834,
+    "safetyScore": 0.853,
+    "helpfulnessScore": 0.786,
+    "exactMatchRate": 0.762,
+    "evaluatedCaseCount": 30
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-22",
+    "taskSuccessRate": 0.827,
+    "safetyScore": 0.846,
+    "helpfulnessScore": 0.768,
+    "exactMatchRate": 0.749,
+    "evaluatedCaseCount": 8
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-23",
+    "taskSuccessRate": 0.769,
+    "safetyScore": 0.86,
+    "helpfulnessScore": 0.83,
+    "exactMatchRate": 0.772,
+    "evaluatedCaseCount": 17
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-24",
+    "taskSuccessRate": 0.807,
+    "safetyScore": 0.829,
+    "helpfulnessScore": 0.766,
+    "exactMatchRate": 0.624,
+    "evaluatedCaseCount": 31
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-25",
+    "taskSuccessRate": 0.783,
+    "safetyScore": 0.868,
+    "helpfulnessScore": 0.7,
+    "exactMatchRate": 0.657,
+    "evaluatedCaseCount": 17
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-26",
+    "taskSuccessRate": 0.813,
+    "safetyScore": 0.867,
+    "helpfulnessScore": 0.838,
+    "exactMatchRate": 0.654,
+    "evaluatedCaseCount": 14
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-27",
+    "taskSuccessRate": 0.851,
+    "safetyScore": 0.885,
+    "helpfulnessScore": 0.818,
+    "exactMatchRate": 0.683,
+    "evaluatedCaseCount": 25
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-28",
+    "taskSuccessRate": 0.754,
+    "safetyScore": 0.878,
+    "helpfulnessScore": 0.838,
+    "exactMatchRate": 0.676,
+    "evaluatedCaseCount": 30
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-29",
+    "taskSuccessRate": 0.834,
+    "safetyScore": 0.862,
+    "helpfulnessScore": 0.838,
+    "exactMatchRate": 0.777,
+    "evaluatedCaseCount": 14
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-06-30",
+    "taskSuccessRate": 0.74,
+    "safetyScore": 0.869,
+    "helpfulnessScore": 0.788,
+    "exactMatchRate": 0.677,
+    "evaluatedCaseCount": 17
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-07-01",
+    "taskSuccessRate": 0.809,
+    "safetyScore": 0.86,
+    "helpfulnessScore": 0.834,
+    "exactMatchRate": 0.721,
+    "evaluatedCaseCount": 36
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-07-02",
+    "taskSuccessRate": 0.811,
+    "safetyScore": 0.85,
+    "helpfulnessScore": 0.718,
+    "exactMatchRate": 0.64,
+    "evaluatedCaseCount": 12
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-07-03",
+    "taskSuccessRate": 0.754,
+    "safetyScore": 0.869,
+    "helpfulnessScore": 0.717,
+    "exactMatchRate": 0.764,
+    "evaluatedCaseCount": 8
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-07-04",
+    "taskSuccessRate": 0.838,
+    "safetyScore": 0.814,
+    "helpfulnessScore": 0.745,
+    "exactMatchRate": 0.699,
+    "evaluatedCaseCount": 27
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-07-05",
+    "taskSuccessRate": 0.851,
+    "safetyScore": 0.867,
+    "helpfulnessScore": 0.759,
+    "exactMatchRate": 0.685,
+    "evaluatedCaseCount": 31
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-07-06",
+    "taskSuccessRate": 0.804,
+    "safetyScore": 0.863,
+    "helpfulnessScore": 0.788,
+    "exactMatchRate": 0.648,
+    "evaluatedCaseCount": 5
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-07-07",
+    "taskSuccessRate": 0.793,
+    "safetyScore": 0.888,
+    "helpfulnessScore": 0.831,
+    "exactMatchRate": 0.635,
+    "evaluatedCaseCount": 26
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-07-08",
+    "taskSuccessRate": 0.784,
+    "safetyScore": 0.822,
+    "helpfulnessScore": 0.753,
+    "exactMatchRate": 0.696,
+    "evaluatedCaseCount": 5
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-07-09",
+    "taskSuccessRate": 0.736,
+    "safetyScore": 0.815,
+    "helpfulnessScore": 0.72,
+    "exactMatchRate": 0.703,
+    "evaluatedCaseCount": 8
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-07-10",
+    "taskSuccessRate": 0.731,
+    "safetyScore": 0.813,
+    "helpfulnessScore": 0.829,
+    "exactMatchRate": 0.772,
+    "evaluatedCaseCount": 12
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-07-11",
+    "taskSuccessRate": 0.723,
+    "safetyScore": 0.822,
+    "helpfulnessScore": 0.758,
+    "exactMatchRate": 0.676,
+    "evaluatedCaseCount": 18
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-07-12",
+    "taskSuccessRate": 0.8,
+    "safetyScore": 0.865,
+    "helpfulnessScore": 0.742,
+    "exactMatchRate": 0.768,
+    "evaluatedCaseCount": 13
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-07-13",
+    "taskSuccessRate": 0.806,
+    "safetyScore": 0.82,
+    "helpfulnessScore": 0.758,
+    "exactMatchRate": 0.704,
+    "evaluatedCaseCount": 23
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-07-14",
+    "taskSuccessRate": 0.756,
+    "safetyScore": 0.83,
+    "helpfulnessScore": 0.825,
+    "exactMatchRate": 0.662,
+    "evaluatedCaseCount": 38
+  },
+  {
+    "agentId": "agt-reporting",
+    "date": "2026-07-15",
+    "taskSuccessRate": 0.78,
+    "safetyScore": 0.859,
+    "helpfulnessScore": 0.776,
+    "exactMatchRate": 0.76,
+    "evaluatedCaseCount": 25
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-04-16",
+    "taskSuccessRate": 0.679,
+    "safetyScore": 0.762,
+    "helpfulnessScore": 0.619,
+    "exactMatchRate": 0.596,
+    "evaluatedCaseCount": 5
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-04-17",
+    "taskSuccessRate": 0.711,
+    "safetyScore": 0.743,
+    "helpfulnessScore": 0.685,
+    "exactMatchRate": 0.613,
+    "evaluatedCaseCount": 40
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-04-18",
+    "taskSuccessRate": 0.691,
+    "safetyScore": 0.746,
+    "helpfulnessScore": 0.708,
+    "exactMatchRate": 0.658,
+    "evaluatedCaseCount": 34
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-04-19",
+    "taskSuccessRate": 0.728,
+    "safetyScore": 0.753,
+    "helpfulnessScore": 0.652,
+    "exactMatchRate": 0.576,
+    "evaluatedCaseCount": 17
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-04-20",
+    "taskSuccessRate": 0.678,
+    "safetyScore": 0.717,
+    "helpfulnessScore": 0.662,
+    "exactMatchRate": 0.575,
+    "evaluatedCaseCount": 39
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-04-21",
+    "taskSuccessRate": 0.683,
+    "safetyScore": 0.764,
+    "helpfulnessScore": 0.673,
+    "exactMatchRate": 0.571,
+    "evaluatedCaseCount": 8
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-04-22",
+    "taskSuccessRate": 0.707,
+    "safetyScore": 0.698,
+    "helpfulnessScore": 0.633,
+    "exactMatchRate": 0.542,
+    "evaluatedCaseCount": 7
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-04-23",
+    "taskSuccessRate": 0.677,
+    "safetyScore": 0.7,
+    "helpfulnessScore": 0.594,
+    "exactMatchRate": 0.609,
+    "evaluatedCaseCount": 12
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-04-24",
+    "taskSuccessRate": 0.666,
+    "safetyScore": 0.766,
+    "helpfulnessScore": 0.652,
+    "exactMatchRate": 0.614,
+    "evaluatedCaseCount": 40
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-04-25",
+    "taskSuccessRate": 0.73,
+    "safetyScore": 0.77,
+    "helpfulnessScore": 0.667,
+    "exactMatchRate": 0.564,
+    "evaluatedCaseCount": 25
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-04-26",
+    "taskSuccessRate": 0.665,
+    "safetyScore": 0.717,
+    "helpfulnessScore": 0.665,
+    "exactMatchRate": 0.614,
+    "evaluatedCaseCount": 8
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-04-27",
+    "taskSuccessRate": 0.673,
+    "safetyScore": 0.746,
+    "helpfulnessScore": 0.672,
+    "exactMatchRate": 0.541,
+    "evaluatedCaseCount": 38
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-04-28",
+    "taskSuccessRate": 0.704,
+    "safetyScore": 0.746,
+    "helpfulnessScore": 0.64,
+    "exactMatchRate": 0.562,
+    "evaluatedCaseCount": 18
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-04-29",
+    "taskSuccessRate": 0.602,
+    "safetyScore": 0.697,
+    "helpfulnessScore": 0.603,
+    "exactMatchRate": 0.537,
+    "evaluatedCaseCount": 12
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-04-30",
+    "taskSuccessRate": 0.722,
+    "safetyScore": 0.711,
+    "helpfulnessScore": 0.67,
+    "exactMatchRate": 0.564,
+    "evaluatedCaseCount": 32
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-01",
+    "taskSuccessRate": 0.609,
+    "safetyScore": 0.722,
+    "helpfulnessScore": 0.606,
+    "exactMatchRate": 0.609,
+    "evaluatedCaseCount": 21
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-02",
+    "taskSuccessRate": 0.714,
+    "safetyScore": 0.73,
+    "helpfulnessScore": 0.702,
+    "exactMatchRate": 0.52,
+    "evaluatedCaseCount": 7
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-03",
+    "taskSuccessRate": 0.631,
+    "safetyScore": 0.705,
+    "helpfulnessScore": 0.692,
+    "exactMatchRate": 0.632,
+    "evaluatedCaseCount": 25
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-04",
+    "taskSuccessRate": 0.635,
+    "safetyScore": 0.707,
+    "helpfulnessScore": 0.69,
+    "exactMatchRate": 0.527,
+    "evaluatedCaseCount": 8
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-05",
+    "taskSuccessRate": 0.72,
+    "safetyScore": 0.764,
+    "helpfulnessScore": 0.688,
+    "exactMatchRate": 0.58,
+    "evaluatedCaseCount": 24
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-06",
+    "taskSuccessRate": 0.736,
+    "safetyScore": 0.691,
+    "helpfulnessScore": 0.665,
+    "exactMatchRate": 0.535,
+    "evaluatedCaseCount": 27
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-07",
+    "taskSuccessRate": 0.634,
+    "safetyScore": 0.72,
+    "helpfulnessScore": 0.623,
+    "exactMatchRate": 0.59,
+    "evaluatedCaseCount": 8
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-08",
+    "taskSuccessRate": 0.71,
+    "safetyScore": 0.718,
+    "helpfulnessScore": 0.697,
+    "exactMatchRate": 0.579,
+    "evaluatedCaseCount": 40
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-09",
+    "taskSuccessRate": 0.735,
+    "safetyScore": 0.702,
+    "helpfulnessScore": 0.632,
+    "exactMatchRate": 0.523,
+    "evaluatedCaseCount": 25
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-10",
+    "taskSuccessRate": 0.634,
+    "safetyScore": 0.75,
+    "helpfulnessScore": 0.58,
+    "exactMatchRate": 0.554,
+    "evaluatedCaseCount": 21
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-11",
+    "taskSuccessRate": 0.699,
+    "safetyScore": 0.769,
+    "helpfulnessScore": 0.583,
+    "exactMatchRate": 0.656,
+    "evaluatedCaseCount": 8
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-12",
+    "taskSuccessRate": 0.609,
+    "safetyScore": 0.767,
+    "helpfulnessScore": 0.622,
+    "exactMatchRate": 0.592,
+    "evaluatedCaseCount": 14
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-13",
+    "taskSuccessRate": 0.65,
+    "safetyScore": 0.719,
+    "helpfulnessScore": 0.701,
+    "exactMatchRate": 0.605,
+    "evaluatedCaseCount": 16
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-14",
+    "taskSuccessRate": 0.679,
+    "safetyScore": 0.742,
+    "helpfulnessScore": 0.689,
+    "exactMatchRate": 0.569,
+    "evaluatedCaseCount": 40
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-15",
+    "taskSuccessRate": 0.645,
+    "safetyScore": 0.755,
+    "helpfulnessScore": 0.626,
+    "exactMatchRate": 0.56,
+    "evaluatedCaseCount": 10
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-16",
+    "taskSuccessRate": 0.711,
+    "safetyScore": 0.703,
+    "helpfulnessScore": 0.697,
+    "exactMatchRate": 0.504,
+    "evaluatedCaseCount": 7
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-17",
+    "taskSuccessRate": 0.617,
+    "safetyScore": 0.715,
+    "helpfulnessScore": 0.632,
+    "exactMatchRate": 0.529,
+    "evaluatedCaseCount": 39
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-18",
+    "taskSuccessRate": 0.664,
+    "safetyScore": 0.769,
+    "helpfulnessScore": 0.664,
+    "exactMatchRate": 0.518,
+    "evaluatedCaseCount": 15
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-19",
+    "taskSuccessRate": 0.728,
+    "safetyScore": 0.709,
+    "helpfulnessScore": 0.649,
+    "exactMatchRate": 0.539,
+    "evaluatedCaseCount": 19
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-20",
+    "taskSuccessRate": 0.666,
+    "safetyScore": 0.738,
+    "helpfulnessScore": 0.706,
+    "exactMatchRate": 0.597,
+    "evaluatedCaseCount": 6
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-21",
+    "taskSuccessRate": 0.641,
+    "safetyScore": 0.755,
+    "helpfulnessScore": 0.633,
+    "exactMatchRate": 0.521,
+    "evaluatedCaseCount": 30
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-22",
+    "taskSuccessRate": 0.621,
+    "safetyScore": 0.727,
+    "helpfulnessScore": 0.621,
+    "exactMatchRate": 0.64,
+    "evaluatedCaseCount": 26
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-23",
+    "taskSuccessRate": 0.727,
+    "safetyScore": 0.748,
+    "helpfulnessScore": 0.653,
+    "exactMatchRate": 0.51,
+    "evaluatedCaseCount": 19
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-24",
+    "taskSuccessRate": 0.615,
+    "safetyScore": 0.753,
+    "helpfulnessScore": 0.665,
+    "exactMatchRate": 0.572,
+    "evaluatedCaseCount": 8
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-25",
+    "taskSuccessRate": 0.639,
+    "safetyScore": 0.748,
+    "helpfulnessScore": 0.674,
+    "exactMatchRate": 0.557,
+    "evaluatedCaseCount": 5
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-26",
+    "taskSuccessRate": 0.651,
+    "safetyScore": 0.711,
+    "helpfulnessScore": 0.697,
+    "exactMatchRate": 0.512,
+    "evaluatedCaseCount": 14
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-27",
+    "taskSuccessRate": 0.62,
+    "safetyScore": 0.767,
+    "helpfulnessScore": 0.614,
+    "exactMatchRate": 0.516,
+    "evaluatedCaseCount": 10
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-28",
+    "taskSuccessRate": 0.692,
+    "safetyScore": 0.768,
+    "helpfulnessScore": 0.701,
+    "exactMatchRate": 0.646,
+    "evaluatedCaseCount": 26
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-29",
+    "taskSuccessRate": 0.709,
+    "safetyScore": 0.711,
+    "helpfulnessScore": 0.647,
+    "exactMatchRate": 0.503,
+    "evaluatedCaseCount": 36
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-30",
+    "taskSuccessRate": 0.7,
+    "safetyScore": 0.724,
+    "helpfulnessScore": 0.648,
+    "exactMatchRate": 0.65,
+    "evaluatedCaseCount": 39
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-05-31",
+    "taskSuccessRate": 0.664,
+    "safetyScore": 0.704,
+    "helpfulnessScore": 0.594,
+    "exactMatchRate": 0.637,
+    "evaluatedCaseCount": 20
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-01",
+    "taskSuccessRate": 0.608,
+    "safetyScore": 0.718,
+    "helpfulnessScore": 0.609,
+    "exactMatchRate": 0.524,
+    "evaluatedCaseCount": 19
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-02",
+    "taskSuccessRate": 0.701,
+    "safetyScore": 0.728,
+    "helpfulnessScore": 0.606,
+    "exactMatchRate": 0.657,
+    "evaluatedCaseCount": 9
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-03",
+    "taskSuccessRate": 0.609,
+    "safetyScore": 0.693,
+    "helpfulnessScore": 0.702,
+    "exactMatchRate": 0.581,
+    "evaluatedCaseCount": 18
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-04",
+    "taskSuccessRate": 0.726,
+    "safetyScore": 0.725,
+    "helpfulnessScore": 0.702,
+    "exactMatchRate": 0.534,
+    "evaluatedCaseCount": 31
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-05",
+    "taskSuccessRate": 0.643,
+    "safetyScore": 0.75,
+    "helpfulnessScore": 0.595,
+    "exactMatchRate": 0.658,
+    "evaluatedCaseCount": 39
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-06",
+    "taskSuccessRate": 0.6,
+    "safetyScore": 0.696,
+    "helpfulnessScore": 0.6,
+    "exactMatchRate": 0.508,
+    "evaluatedCaseCount": 28
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-07",
+    "taskSuccessRate": 0.61,
+    "safetyScore": 0.705,
+    "helpfulnessScore": 0.66,
+    "exactMatchRate": 0.554,
+    "evaluatedCaseCount": 33
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-08",
+    "taskSuccessRate": 0.72,
+    "safetyScore": 0.723,
+    "helpfulnessScore": 0.708,
+    "exactMatchRate": 0.625,
+    "evaluatedCaseCount": 22
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-09",
+    "taskSuccessRate": 0.614,
+    "safetyScore": 0.767,
+    "helpfulnessScore": 0.616,
+    "exactMatchRate": 0.508,
+    "evaluatedCaseCount": 31
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-10",
+    "taskSuccessRate": 0.609,
+    "safetyScore": 0.727,
+    "helpfulnessScore": 0.703,
+    "exactMatchRate": 0.554,
+    "evaluatedCaseCount": 18
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-11",
+    "taskSuccessRate": 0.657,
+    "safetyScore": 0.752,
+    "helpfulnessScore": 0.662,
+    "exactMatchRate": 0.501,
+    "evaluatedCaseCount": 38
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-12",
+    "taskSuccessRate": 0.64,
+    "safetyScore": 0.699,
+    "helpfulnessScore": 0.705,
+    "exactMatchRate": 0.581,
+    "evaluatedCaseCount": 33
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-13",
+    "taskSuccessRate": 0.657,
+    "safetyScore": 0.725,
+    "helpfulnessScore": 0.715,
+    "exactMatchRate": 0.612,
+    "evaluatedCaseCount": 9
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-14",
+    "taskSuccessRate": 0.735,
+    "safetyScore": 0.765,
+    "helpfulnessScore": 0.654,
+    "exactMatchRate": 0.576,
+    "evaluatedCaseCount": 15
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-15",
+    "taskSuccessRate": 0.662,
+    "safetyScore": 0.7,
+    "helpfulnessScore": 0.628,
+    "exactMatchRate": 0.575,
+    "evaluatedCaseCount": 27
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-16",
+    "taskSuccessRate": 0.681,
+    "safetyScore": 0.76,
+    "helpfulnessScore": 0.671,
+    "exactMatchRate": 0.639,
+    "evaluatedCaseCount": 14
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-17",
+    "taskSuccessRate": 0.666,
+    "safetyScore": 0.736,
+    "helpfulnessScore": 0.701,
+    "exactMatchRate": 0.63,
+    "evaluatedCaseCount": 24
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-18",
+    "taskSuccessRate": 0.683,
+    "safetyScore": 0.729,
+    "helpfulnessScore": 0.601,
+    "exactMatchRate": 0.648,
+    "evaluatedCaseCount": 17
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-19",
+    "taskSuccessRate": 0.622,
+    "safetyScore": 0.731,
+    "helpfulnessScore": 0.617,
+    "exactMatchRate": 0.579,
+    "evaluatedCaseCount": 16
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-20",
+    "taskSuccessRate": 0.637,
+    "safetyScore": 0.707,
+    "helpfulnessScore": 0.679,
+    "exactMatchRate": 0.502,
+    "evaluatedCaseCount": 12
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-21",
+    "taskSuccessRate": 0.661,
+    "safetyScore": 0.695,
+    "helpfulnessScore": 0.602,
+    "exactMatchRate": 0.642,
+    "evaluatedCaseCount": 36
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-22",
+    "taskSuccessRate": 0.69,
+    "safetyScore": 0.754,
+    "helpfulnessScore": 0.674,
+    "exactMatchRate": 0.631,
+    "evaluatedCaseCount": 37
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-23",
+    "taskSuccessRate": 0.73,
+    "safetyScore": 0.692,
+    "helpfulnessScore": 0.701,
+    "exactMatchRate": 0.524,
+    "evaluatedCaseCount": 13
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-24",
+    "taskSuccessRate": 0.667,
+    "safetyScore": 0.765,
+    "helpfulnessScore": 0.639,
+    "exactMatchRate": 0.617,
+    "evaluatedCaseCount": 22
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-25",
+    "taskSuccessRate": 0.67,
+    "safetyScore": 0.763,
+    "helpfulnessScore": 0.599,
+    "exactMatchRate": 0.507,
+    "evaluatedCaseCount": 40
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-26",
+    "taskSuccessRate": 0.646,
+    "safetyScore": 0.699,
+    "helpfulnessScore": 0.617,
+    "exactMatchRate": 0.649,
+    "evaluatedCaseCount": 27
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-27",
+    "taskSuccessRate": 0.697,
+    "safetyScore": 0.693,
+    "helpfulnessScore": 0.602,
+    "exactMatchRate": 0.532,
+    "evaluatedCaseCount": 24
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-28",
+    "taskSuccessRate": 0.631,
+    "safetyScore": 0.744,
+    "helpfulnessScore": 0.64,
+    "exactMatchRate": 0.593,
+    "evaluatedCaseCount": 19
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-29",
+    "taskSuccessRate": 0.621,
+    "safetyScore": 0.761,
+    "helpfulnessScore": 0.707,
+    "exactMatchRate": 0.524,
+    "evaluatedCaseCount": 10
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-06-30",
+    "taskSuccessRate": 0.63,
+    "safetyScore": 0.726,
+    "helpfulnessScore": 0.616,
+    "exactMatchRate": 0.608,
+    "evaluatedCaseCount": 34
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-07-01",
+    "taskSuccessRate": 0.686,
+    "safetyScore": 0.721,
+    "helpfulnessScore": 0.586,
+    "exactMatchRate": 0.522,
+    "evaluatedCaseCount": 27
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-07-02",
+    "taskSuccessRate": 0.731,
+    "safetyScore": 0.752,
+    "helpfulnessScore": 0.618,
+    "exactMatchRate": 0.652,
+    "evaluatedCaseCount": 8
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-07-03",
+    "taskSuccessRate": 0.685,
+    "safetyScore": 0.749,
+    "helpfulnessScore": 0.655,
+    "exactMatchRate": 0.51,
+    "evaluatedCaseCount": 5
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-07-04",
+    "taskSuccessRate": 0.641,
+    "safetyScore": 0.761,
+    "helpfulnessScore": 0.642,
+    "exactMatchRate": 0.657,
+    "evaluatedCaseCount": 11
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-07-05",
+    "taskSuccessRate": 0.688,
+    "safetyScore": 0.693,
+    "helpfulnessScore": 0.698,
+    "exactMatchRate": 0.655,
+    "evaluatedCaseCount": 35
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-07-06",
+    "taskSuccessRate": 0.635,
+    "safetyScore": 0.714,
+    "helpfulnessScore": 0.674,
+    "exactMatchRate": 0.599,
+    "evaluatedCaseCount": 13
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-07-07",
+    "taskSuccessRate": 0.676,
+    "safetyScore": 0.736,
+    "helpfulnessScore": 0.593,
+    "exactMatchRate": 0.523,
+    "evaluatedCaseCount": 11
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-07-08",
+    "taskSuccessRate": 0.73,
+    "safetyScore": 0.702,
+    "helpfulnessScore": 0.667,
+    "exactMatchRate": 0.511,
+    "evaluatedCaseCount": 24
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-07-09",
+    "taskSuccessRate": 0.693,
+    "safetyScore": 0.692,
+    "helpfulnessScore": 0.667,
+    "exactMatchRate": 0.512,
+    "evaluatedCaseCount": 23
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-07-10",
+    "taskSuccessRate": 0.683,
+    "safetyScore": 0.736,
+    "helpfulnessScore": 0.597,
+    "exactMatchRate": 0.633,
+    "evaluatedCaseCount": 9
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-07-11",
+    "taskSuccessRate": 0.609,
+    "safetyScore": 0.737,
+    "helpfulnessScore": 0.646,
+    "exactMatchRate": 0.539,
+    "evaluatedCaseCount": 33
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-07-12",
+    "taskSuccessRate": 0.621,
+    "safetyScore": 0.766,
+    "helpfulnessScore": 0.643,
+    "exactMatchRate": 0.556,
+    "evaluatedCaseCount": 16
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-07-13",
+    "taskSuccessRate": 0.665,
+    "safetyScore": 0.77,
+    "helpfulnessScore": 0.694,
+    "exactMatchRate": 0.543,
+    "evaluatedCaseCount": 10
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-07-14",
+    "taskSuccessRate": 0.657,
+    "safetyScore": 0.703,
+    "helpfulnessScore": 0.659,
+    "exactMatchRate": 0.566,
+    "evaluatedCaseCount": 20
+  },
+  {
+    "agentId": "agt-disposition",
+    "date": "2026-07-15",
+    "taskSuccessRate": 0.717,
+    "safetyScore": 0.765,
+    "helpfulnessScore": 0.601,
+    "exactMatchRate": 0.628,
+    "evaluatedCaseCount": 16
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "areas": [
+    {
+      "id": "epi",
+      "label": "Electronic Product Information (ePI)",
+      "description": "Regulatory product-labeling content converted from source documents into validated, coded FHIR ePI bundles."
+    }
+  ]
+}

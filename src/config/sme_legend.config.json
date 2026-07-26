@@ -1,0 +1,32 @@
+{
+  "legends": [
+    {
+      "id": "quality-lead",
+      "label": "Quality Lead",
+      "visibleScopes": ["emit", "serve"],
+      "defaultRoute": "/hitl",
+      "description": "Focused on HITL acceptance and rejection trends and reviewer feedback volume."
+    },
+    {
+      "id": "platform-engineer",
+      "label": "Platform Engineer",
+      "visibleScopes": ["ingest", "store", "compute"],
+      "defaultRoute": "/technical-health",
+      "description": "Focused on GCP infrastructure health across Pub/Sub, BigQuery, and Vertex AI."
+    },
+    {
+      "id": "governance-lead",
+      "label": "Governance Lead",
+      "visibleScopes": ["model", "serve"],
+      "defaultRoute": "/governance",
+      "description": "Focused on the governed KPI glossary and evidence/audit views."
+    },
+    {
+      "id": "subject-matter-expert",
+      "label": "Subject Matter Expert (SME)",
+      "visibleScopes": ["emit", "model"],
+      "defaultRoute": "/maturity",
+      "description": "Focused on agent maturity, accuracy, and confidence across document areas."
+    }
+  ]
+}

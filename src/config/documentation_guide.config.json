@@ -1,0 +1,223 @@
+{
+  "guide": [
+    {
+      "id": "overview",
+      "title": "1. Overview",
+      "paragraphs": [
+        "The landing page for the dashboard. It gives an at-a-glance health check of the ePI Conversion Pipeline.",
+        "Pipeline trigger — a reviewer can paste a source document GCS URI and start a run through the ePI Conversion Pipeline; triggering a run now navigates straight to the Live Tracking page, where the new run appears at the top of In Progress.",
+        "Live Tracking pointer card — a shortcut into the Live Tracking page, showing how many documents are currently in flight.",
+        "Headline KPIs — total documents processed, cases completed end-to-end, cases quarantined, cases failed/in-progress, HITL accepted/rejected/sent-to-disposition counts, and number of agents in the pipeline."
+      ]
+    },
+    {
+      "id": "live-tracking",
+      "title": "2. Live Tracking",
+      "paragraphs": [
+        "The home for monitoring every document that has been triggered through the pipeline, split into two sections and scoped by a date filter (From/To, matched against when the run started).",
+        "In Progress — every run currently live, with its case id, the node it is currently at, when it started, and elapsed time. Clicking a row opens that run's live tracker (the same detail page reachable from Pipeline Topology and Quarantine), which shows the topology graph with the current node highlighted, full execution steps, and any HITL reviews.",
+        "Completed — every run that has finished, whether it completed successfully, was rejected, failed, or was quarantined, each with a status badge, start/end timestamps, and total duration. Quarantined runs appear here as well as on the dedicated Quarantine page, since Quarantine's focus is the violation detail while Live Tracking's is the overall run timeline.",
+        "Both sections are backed by the same run list and filtered by the same date range, so narrowing the date range to \"today\" is a quick way to see everything triggered in this session."
+      ]
+    },
+    {
+      "id": "ai-performance",
+      "title": "3. AI Performance",
+      "paragraphs": [
+        "Tracks agent output quality over time across all eight agents."
+      ],
+      "subsections": [
+        {
+          "id": "ai-performance-fleet",
+          "title": "Fleet-wide Accuracy & Confidence",
+          "paragraphs": [
+            "A 90-day trailing line chart aggregated across all agents, with two series: Accuracy (blue) — how often the agent's output was judged correct, aggregated fleet-wide over the trailing window; Confidence (green) — the agent's own self-reported confidence score for its output, averaged fleet-wide (the same underlying metric as \"Agent Mean Confidence\" in the KPI glossary, Model & Data layer).",
+            "Reading the two lines together highlights calibration gaps: an agent that is confidently wrong (high confidence, lower accuracy) is a different risk than one that is accurate but under-confident — the former is more dangerous because low-confidence flags normally trigger stricter HITL review, and a confidently-wrong agent may not get that scrutiny."
+          ]
+        },
+        {
+          "id": "ai-performance-eval",
+          "title": "Agent Evaluation Scores",
+          "paragraphs": [
+            "A 90-day trailing line chart, aggregated fleet-wide, with four series: Task Success Rate (reference-free — judged from the agent's own trace, no known-correct answer required), Safety Score (compliance with configured safety guidelines), Helpfulness Score (whether the output is useful and complete for the downstream reviewer or process), and Exact Match Rate (reference-based — compared against a golden-answer eval set, only meaningful for cases with a known correct answer, such as structured field extraction)."
+          ]
+        },
+        {
+          "id": "ai-performance-roster",
+          "title": "Agent Roster",
+          "paragraphs": [
+            "Every agent — Ingestion, Classifier, Extractor, Mapper, Coder, Assembler, Reporting, Disposition — with its model, status, capability-maturity tag(s), execution count, failure count, average confidence, and HITL edit count. Fully filterable by column; clicking a row opens that agent's detail page, which also shows its AGI Level, Autonomy & Risk tier, and (where configured) ePI-specific stage detail."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hitl-queue",
+      "title": "4. Human-in-the-Loop",
+      "paragraphs": [
+        "The review-gate control center for both HITL gates in the pipeline.",
+        "Top-line counts — accepted, rejected, sent to disposition, and pending reviews.",
+        "Outcomes by gate — a bar chart identifying which specific gate (gate-1-ontology-qa or gate-2-labeling) has the highest rejection, disposition, or feedback volume — this is where quality issues concentrate.",
+        "Review queue table — every case awaiting or having gone through review, with the upstream agent that produced the work, severity, decision, and feedback count. Filterable by case, gate, agent, and severity; clicking a HITL node on the Pipeline Topology page pre-filters this table by gate via a `?gate=` query parameter."
+      ]
+    },
+    {
+      "id": "hitl-reviewer",
+      "title": "5. HITL Reviewer (Review Detail)",
+      "paragraphs": [
+        "Opened by clicking any case in the review queue, or a HITL node with a specific case in context. Shows the SME everything needed to make a decision in one screen:",
+        "Agentic Output Under Review — confidence, latency, document area, and severity for the step that triggered this review.",
+        "Case Progress — every agent execution step for this case, in order, each showing the agent's name, status, confidence, latency, and its structured output fields (e.g. Coded Terms Resolved for the Coder Agent, Fidelity Score for the Assembler Agent), plus a View button opening a side-by-side Input/Output inspection modal for that step — so the reviewer sees the document's full transformation history, not just the triggering step.",
+        "Intake Violations — surfaced if this case previously failed the Ingestion fit-for-purpose gate and was reprocessed via Disposition.",
+        "Ontology Sources Applied — which controlled vocabularies were used for this case's document area.",
+        "Reviewer Decision — Accept, Reject, and/or Disposition actions, with only the outcomes the current gate's pipeline edges actually support shown as buttons (Gate 2 has no reject edge, only accept and disposition, for example)."
+      ]
+    },
+    {
+      "id": "quarantine",
+      "title": "6. Quarantine",
+      "paragraphs": [
+        "Documents the pipeline could not resolve automatically. A case lands here in one of two ways: it failed the Ingestion Agent's fit-for-purpose gate outright (OCR confidence below 95%, or a sensitive-data/language violation), or it was rejected at HITL Gate 1 after a human reviewer determined it could not be reworked.",
+        "The table lists each quarantined document's path, name, origin node, and violation summary. Expanding a row (chevron button) reveals every execution step the case went through before quarantine, with the resolving agent's name, its output fields, and a View button for the same Input/Output inspection modal used elsewhere, without leaving the page. Clicking the row itself opens the full run-detail / live-tracker page, which highlights the quarantine origin node with a bold red border on the pipeline graph. Quarantined runs also appear under Live Tracking's Completed section for a timeline view."
+      ]
+    },
+    {
+      "id": "agent-maturity",
+      "title": "7. Agent Maturity",
+      "paragraphs": [
+        "Groups all agents along three independent dimensions:",
+        "Capability-maturity tags — Emerging, Competent, Expert, Exceptional, Virtuoso — each with a plain-language definition (e.g. Expert = \"consistently high-quality output across most inputs in its domain\"). Agents can carry more than one tag.",
+        "Current AGI Level — a depth/breadth capability framing (L1 Emerging through L3-L4 Expert+), assigned per agent based on the task class it performs.",
+        "Autonomy & Risk — the agent's autonomy role (Tool, Consultant, Collaborator, Expert) paired with the risk tier that follows from that level of autonomy (low through maximum). Both frameworks are per arXiv:2311.02462.",
+        "Each agent card links to its detail page, which shows average confidence and links back into AI Performance for the full trend."
+      ]
+    },
+    {
+      "id": "governance",
+      "title": "8. Governance & Evidence",
+      "paragraphs": [
+        "The compliance/audit view, in two parts:",
+        "KPI Glossary — every metric used anywhere in the dashboard, with one governed definition, unit, scope, monitoring layer, and owning team. This is what guarantees a number means the same thing on every screen.",
+        "Ontology & Terminology Coverage — documents are classified into medical document areas (currently a single ePI area), showing which ontology/normalization sources (CENTree, SciBite, Termite) are applied and how many documents fall into that category."
+      ]
+    },
+    {
+      "id": "pipeline-topology",
+      "title": "9. Pipeline Topology",
+      "paragraphs": [
+        "An interactive flow diagram (DAG) of the ePI Conversion Pipeline — 8 agent nodes, 2 HITL gates, and terminal Final/Quarantine outcomes, connected by accept/reject/disposition paths. Clicking any node opens its relevant detail view."
+      ],
+      "subsections": [
+        {
+          "id": "topology-legend",
+          "title": "Node & Edge Legend",
+          "paragraphs": [
+            "Blue fill — an agent processing step. Yellow fill — a HITL gate. Green terminal — the Final accepted outcome. Red terminal — the Quarantine outcome.",
+            "Node border color reflects the agent's Autonomy & Risk tier (green=low, amber=medium, orange=medium-high, red=critical, dark red=maximum), except when overridden: a blue border marks the case's current live position, and a bold red border marks the node where a case was quarantined.",
+            "Solid gray edges are unconditional or accepted transitions; red edges are rejections; amber dashed edges are disposition (rework) loops back toward Ingestion."
+          ]
+        },
+        {
+          "id": "topology-sections",
+          "title": "Pipeline Sections",
+          "paragraphs": [
+            "The six named sections of the pipeline: Ingestion and Intake Quality Gate; AI Classification, Extraction, Mapping & Coding; Ontology/Technical/QA HITL Gate 1 & Content Assembly; FHIR Validation & Fidelity QC; Labeling HITL Gate 2; and Cross-Cutting: Data, Provenance & Governance (which spans every stage rather than owning its own nodes)."
+          ]
+        },
+        {
+          "id": "topology-kpi-framework",
+          "title": "5-Layer KPI Framework",
+          "paragraphs": [
+            "Every KPI in the glossary is grouped into one of five layers: Model & Data, Pipeline, Output, Operational, and Governance — giving a second, cross-cutting lens on the same KPIs shown per-scope on Technical Health."
+          ]
+        },
+        {
+          "id": "topology-external-systems",
+          "title": "External System Stability",
+          "paragraphs": [
+            "CENTree, SciBite, and Termite — the ontology services the Coder Agent depends on — shown with their latest status, uptime, and p95 latency."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technical-health",
+      "title": "10. Technical Health",
+      "paragraphs": [
+        "Organized around the data lifecycle — Emit → Ingest → Store → Compute → Model → Serve — but each tab is framed around how the ePI pipeline actually operates, not just abstract GCP infrastructure."
+      ],
+      "subsections": [
+        {
+          "id": "tech-health-emit",
+          "title": "Emit",
+          "paragraphs": [
+            "The pipeline's own functional signal, grouped into four roles spanning all ten stages: Reader (Ingestion, Classifier), Mapper (Extractor, Mapper), Builder (Coder, Assembler, Reporting), and Inspector: QC Gate & HITL Workbench (Disposition plus both HITL gates). Each role card shows aggregated throughput, confidence, and failure count for its agents, and — for Inspector — the accept/reject/disposition breakdown per gate."
+          ]
+        },
+        {
+          "id": "tech-health-ingest",
+          "title": "Ingest",
+          "paragraphs": ["Pub/Sub message throughput for stage-transition events, and Cloud Audit Trail log volume for administrative/access events."]
+        },
+        {
+          "id": "tech-health-store",
+          "title": "Store",
+          "paragraphs": ["BigQuery Raw Event Store — the durable record of every pipeline transition, backing the governed BigQuery Slot Utilization KPI."]
+        },
+        {
+          "id": "tech-health-compute",
+          "title": "Compute",
+          "paragraphs": [
+            "Vertex AI Reasoning Engine runtime metrics (request volume by response class, p95 latency, token consumption, tool-calling activity) alongside fleet-wide Vertex AI Evaluation scores (Task Success, Safety, Helpfulness, Exact Match) — where KPIs get computed and models get evaluated."
+          ]
+        },
+        {
+          "id": "tech-health-model",
+          "title": "Model",
+          "paragraphs": [
+            "Model Performance — fleet-wide accuracy/confidence trend plus a per-agent breakdown (confidence, failure count) linking into each agent's detail page — alongside the governed KPI semantic layer's own health check."
+          ]
+        },
+        {
+          "id": "tech-health-serve",
+          "title": "Serve",
+          "paragraphs": [
+            "The dashboard UI itself: SME legend access activity, plus a list of the role-based views this dashboard serves (Quality Lead, Platform Engineer, Governance Lead, Subject Matter Expert) and what each is configured to see."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-threats",
+      "title": "11. AI Threats",
+      "paragraphs": [
+        "A STRIDE-based cybersecurity assessment of the pipeline's documented architecture — its AI agents, deterministic processing components, human review gates, data stores, external integrations, and the trust boundaries between them. This page reflects a real security assessment (13 processes, 6 external entities, 9 data stores, 46 data flows, 37 threats), not illustrative/mock data like the rest of the dashboard.",
+        "Stat cards — total threats identified (37) and the count at each rating: High (9), Medium (26), Low (2)."
+      ],
+      "subsections": [
+        {
+          "id": "ai-threats-graph",
+          "title": "Architecture & Threat Overlay",
+          "paragraphs": [
+            "An interactive data-flow diagram of all 28 architecture elements, shaped by type: rounded blue boxes for processes/agents, dashed-border pills for external entities, square-cornered gray boxes for data stores.",
+            "Any element with a documented High threat shows a red badge (threat count) and a thick red border. Data flows that cross the trust boundary between company infrastructure and the GCP pipeline are drawn as thick dashed red edges labeled \"trust boundary\" — the three flows the source assessment calls out explicitly (bundle publication to the FHIR store, the HITL Gate 2 reject via the Disposition API, and the tier promotion/demotion log). Clicking a flagged element scrolls the Threat Register below to its entry."
+          ]
+        },
+        {
+          "id": "ai-threats-breakdown",
+          "title": "Threat Rating Breakdown",
+          "paragraphs": [
+            "A bar chart of the High/Medium/Low counts, with the STRIDE + OWASP Top 10 for Agentic Applications methodology paraphrased beneath it."
+          ]
+        },
+        {
+          "id": "ai-threats-register",
+          "title": "Highest-Risk Threats (Register)",
+          "paragraphs": [
+            "A filterable table of the 9 fully-detailed High-rated threats (T-03, T-05, T-07, T-10, T-12, T-13, T-17, T-27, T-35), each showing its ID, title, affected architecture elements, and rating. Clicking a row expands its full description below. The 26 Medium and 2 Low threats are represented only as aggregate counts — the source assessment does not itemize them individually, and this page does not fabricate that detail."
+          ]
+        }
+      ]
+    }
+  ]
+}

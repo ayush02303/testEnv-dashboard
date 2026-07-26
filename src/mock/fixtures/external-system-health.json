@@ -1,0 +1,2186 @@
+[
+  {
+    "systemId": "ext-centree",
+    "date": "2026-04-16",
+    "status": "healthy",
+    "uptimePercent": 99.19,
+    "latencyP95Ms": 139,
+    "requestCount": 364
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-04-17",
+    "status": "healthy",
+    "uptimePercent": 99.94,
+    "latencyP95Ms": 316,
+    "requestCount": 1107
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-04-18",
+    "status": "healthy",
+    "uptimePercent": 99.81,
+    "latencyP95Ms": 83,
+    "requestCount": 1609
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-04-19",
+    "status": "degraded",
+    "uptimePercent": 97.28,
+    "latencyP95Ms": 718,
+    "requestCount": 1324
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-04-20",
+    "status": "healthy",
+    "uptimePercent": 99.44,
+    "latencyP95Ms": 176,
+    "requestCount": 397
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-04-21",
+    "status": "healthy",
+    "uptimePercent": 99.96,
+    "latencyP95Ms": 173,
+    "requestCount": 599
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-04-22",
+    "status": "healthy",
+    "uptimePercent": 99.01,
+    "latencyP95Ms": 191,
+    "requestCount": 1715
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-04-23",
+    "status": "down",
+    "uptimePercent": 65.54,
+    "latencyP95Ms": 4387,
+    "requestCount": 358
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-04-24",
+    "status": "healthy",
+    "uptimePercent": 99.7,
+    "latencyP95Ms": 288,
+    "requestCount": 1099
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-04-25",
+    "status": "healthy",
+    "uptimePercent": 99.59,
+    "latencyP95Ms": 356,
+    "requestCount": 501
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-04-26",
+    "status": "healthy",
+    "uptimePercent": 99.21,
+    "latencyP95Ms": 382,
+    "requestCount": 255
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-04-27",
+    "status": "healthy",
+    "uptimePercent": 99.83,
+    "latencyP95Ms": 158,
+    "requestCount": 427
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-04-28",
+    "status": "healthy",
+    "uptimePercent": 99.02,
+    "latencyP95Ms": 255,
+    "requestCount": 433
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-04-29",
+    "status": "healthy",
+    "uptimePercent": 99.97,
+    "latencyP95Ms": 88,
+    "requestCount": 1832
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-04-30",
+    "status": "healthy",
+    "uptimePercent": 99.31,
+    "latencyP95Ms": 381,
+    "requestCount": 1600
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-05-01",
+    "status": "healthy",
+    "uptimePercent": 99.75,
+    "latencyP95Ms": 231,
+    "requestCount": 442
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-05-02",
+    "status": "degraded",
+    "uptimePercent": 97.35,
+    "latencyP95Ms": 538,
+    "requestCount": 1987
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-05-03",
+    "status": "healthy",
+    "uptimePercent": 99.08,
+    "latencyP95Ms": 350,
+    "requestCount": 1126
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-05-04",
+    "status": "healthy",
+    "uptimePercent": 99.05,
+    "latencyP95Ms": 377,
+    "requestCount": 1615
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-05-05",
+    "status": "healthy",
+    "uptimePercent": 99.09,
+    "latencyP95Ms": 327,
+    "requestCount": 808
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-05-06",
+    "status": "healthy",
+    "uptimePercent": 99.19,
+    "latencyP95Ms": 88,
+    "requestCount": 846
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-05-07",
+    "status": "healthy",
+    "uptimePercent": 99.73,
+    "latencyP95Ms": 310,
+    "requestCount": 1651
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-05-08",
+    "status": "healthy",
+    "uptimePercent": 99.04,
+    "latencyP95Ms": 124,
+    "requestCount": 957
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-05-09",
+    "status": "healthy",
+    "uptimePercent": 99.14,
+    "latencyP95Ms": 209,
+    "requestCount": 59
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-05-10",
+    "status": "healthy",
+    "uptimePercent": 99.94,
+    "latencyP95Ms": 139,
+    "requestCount": 1141
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-05-11",
+    "status": "healthy",
+    "uptimePercent": 99.6,
+    "latencyP95Ms": 308,
+    "requestCount": 397
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-05-12",
+    "status": "healthy",
+    "uptimePercent": 99.26,
+    "latencyP95Ms": 155,
+    "requestCount": 1048
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-05-13",
+    "status": "degraded",
+    "uptimePercent": 95.39,
+    "latencyP95Ms": 980,
+    "requestCount": 1193
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-05-14",
+    "status": "degraded",
+    "uptimePercent": 97.08,
+    "latencyP95Ms": 999,
+    "requestCount": 1917
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-05-15",
+    "status": "healthy",
+    "uptimePercent": 99.51,
+    "latencyP95Ms": 218,
+    "requestCount": 1675
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-05-16",
+    "status": "healthy",
+    "uptimePercent": 99.63,
+    "latencyP95Ms": 257,
+    "requestCount": 797
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-05-17",
+    "status": "healthy",
+    "uptimePercent": 99.38,
+    "latencyP95Ms": 111,
+    "requestCount": 553
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-05-18",
+    "status": "healthy",
+    "uptimePercent": 99.32,
+    "latencyP95Ms": 96,
+    "requestCount": 348
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-05-19",
+    "status": "healthy",
+    "uptimePercent": 99.46,
+    "latencyP95Ms": 199,
+    "requestCount": 654
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-05-20",
+    "status": "healthy",
+    "uptimePercent": 99.27,
+    "latencyP95Ms": 320,
+    "requestCount": 1710
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-05-21",
+    "status": "healthy",
+    "uptimePercent": 99.87,
+    "latencyP95Ms": 356,
+    "requestCount": 1413
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-05-22",
+    "status": "healthy",
+    "uptimePercent": 99.54,
+    "latencyP95Ms": 321,
+    "requestCount": 1009
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-05-23",
+    "status": "healthy",
+    "uptimePercent": 99.97,
+    "latencyP95Ms": 240,
+    "requestCount": 1614
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-05-24",
+    "status": "healthy",
+    "uptimePercent": 99.81,
+    "latencyP95Ms": 149,
+    "requestCount": 551
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-05-25",
+    "status": "healthy",
+    "uptimePercent": 99.87,
+    "latencyP95Ms": 396,
+    "requestCount": 891
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-05-26",
+    "status": "healthy",
+    "uptimePercent": 99.92,
+    "latencyP95Ms": 231,
+    "requestCount": 1654
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-05-27",
+    "status": "degraded",
+    "uptimePercent": 97.88,
+    "latencyP95Ms": 1425,
+    "requestCount": 1716
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-05-28",
+    "status": "healthy",
+    "uptimePercent": 99.23,
+    "latencyP95Ms": 282,
+    "requestCount": 1323
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-05-29",
+    "status": "healthy",
+    "uptimePercent": 99.15,
+    "latencyP95Ms": 394,
+    "requestCount": 608
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-05-30",
+    "status": "degraded",
+    "uptimePercent": 97.51,
+    "latencyP95Ms": 1354,
+    "requestCount": 1511
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-05-31",
+    "status": "healthy",
+    "uptimePercent": 99.83,
+    "latencyP95Ms": 124,
+    "requestCount": 1462
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-06-01",
+    "status": "healthy",
+    "uptimePercent": 99.89,
+    "latencyP95Ms": 101,
+    "requestCount": 84
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-06-02",
+    "status": "healthy",
+    "uptimePercent": 99.08,
+    "latencyP95Ms": 353,
+    "requestCount": 397
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-06-03",
+    "status": "healthy",
+    "uptimePercent": 99.01,
+    "latencyP95Ms": 367,
+    "requestCount": 1745
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-06-04",
+    "status": "healthy",
+    "uptimePercent": 99.18,
+    "latencyP95Ms": 274,
+    "requestCount": 1414
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-06-05",
+    "status": "healthy",
+    "uptimePercent": 99.13,
+    "latencyP95Ms": 276,
+    "requestCount": 474
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-06-06",
+    "status": "healthy",
+    "uptimePercent": 99.8,
+    "latencyP95Ms": 289,
+    "requestCount": 1894
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-06-07",
+    "status": "healthy",
+    "uptimePercent": 99.98,
+    "latencyP95Ms": 188,
+    "requestCount": 490
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-06-08",
+    "status": "healthy",
+    "uptimePercent": 99.51,
+    "latencyP95Ms": 139,
+    "requestCount": 701
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-06-09",
+    "status": "healthy",
+    "uptimePercent": 99.55,
+    "latencyP95Ms": 365,
+    "requestCount": 974
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-06-10",
+    "status": "degraded",
+    "uptimePercent": 98.83,
+    "latencyP95Ms": 1482,
+    "requestCount": 1440
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-06-11",
+    "status": "healthy",
+    "uptimePercent": 99.84,
+    "latencyP95Ms": 221,
+    "requestCount": 434
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-06-12",
+    "status": "healthy",
+    "uptimePercent": 99.72,
+    "latencyP95Ms": 93,
+    "requestCount": 1629
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-06-13",
+    "status": "healthy",
+    "uptimePercent": 99.54,
+    "latencyP95Ms": 291,
+    "requestCount": 1712
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-06-14",
+    "status": "healthy",
+    "uptimePercent": 99.02,
+    "latencyP95Ms": 367,
+    "requestCount": 287
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-06-15",
+    "status": "healthy",
+    "uptimePercent": 99.89,
+    "latencyP95Ms": 92,
+    "requestCount": 1640
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-06-16",
+    "status": "healthy",
+    "uptimePercent": 99.71,
+    "latencyP95Ms": 193,
+    "requestCount": 1140
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-06-17",
+    "status": "healthy",
+    "uptimePercent": 99.16,
+    "latencyP95Ms": 208,
+    "requestCount": 819
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-06-18",
+    "status": "healthy",
+    "uptimePercent": 99.93,
+    "latencyP95Ms": 136,
+    "requestCount": 450
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-06-19",
+    "status": "healthy",
+    "uptimePercent": 99.67,
+    "latencyP95Ms": 391,
+    "requestCount": 1888
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-06-20",
+    "status": "healthy",
+    "uptimePercent": 99.95,
+    "latencyP95Ms": 309,
+    "requestCount": 1467
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-06-21",
+    "status": "healthy",
+    "uptimePercent": 99.65,
+    "latencyP95Ms": 106,
+    "requestCount": 1119
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-06-22",
+    "status": "healthy",
+    "uptimePercent": 99.86,
+    "latencyP95Ms": 142,
+    "requestCount": 1251
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-06-23",
+    "status": "healthy",
+    "uptimePercent": 99.61,
+    "latencyP95Ms": 235,
+    "requestCount": 1845
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-06-24",
+    "status": "healthy",
+    "uptimePercent": 99.46,
+    "latencyP95Ms": 124,
+    "requestCount": 610
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-06-25",
+    "status": "healthy",
+    "uptimePercent": 99.94,
+    "latencyP95Ms": 328,
+    "requestCount": 1462
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-06-26",
+    "status": "healthy",
+    "uptimePercent": 99.65,
+    "latencyP95Ms": 279,
+    "requestCount": 511
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-06-27",
+    "status": "healthy",
+    "uptimePercent": 99.26,
+    "latencyP95Ms": 157,
+    "requestCount": 1275
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-06-28",
+    "status": "healthy",
+    "uptimePercent": 99.57,
+    "latencyP95Ms": 342,
+    "requestCount": 560
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-06-29",
+    "status": "healthy",
+    "uptimePercent": 99.34,
+    "latencyP95Ms": 150,
+    "requestCount": 1386
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-06-30",
+    "status": "healthy",
+    "uptimePercent": 99.43,
+    "latencyP95Ms": 370,
+    "requestCount": 342
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-07-01",
+    "status": "healthy",
+    "uptimePercent": 99.57,
+    "latencyP95Ms": 148,
+    "requestCount": 355
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-07-02",
+    "status": "healthy",
+    "uptimePercent": 100,
+    "latencyP95Ms": 219,
+    "requestCount": 412
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-07-03",
+    "status": "down",
+    "uptimePercent": 69.26,
+    "latencyP95Ms": 3294,
+    "requestCount": 187
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-07-04",
+    "status": "healthy",
+    "uptimePercent": 99.64,
+    "latencyP95Ms": 239,
+    "requestCount": 1288
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-07-05",
+    "status": "healthy",
+    "uptimePercent": 99.58,
+    "latencyP95Ms": 230,
+    "requestCount": 166
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-07-06",
+    "status": "healthy",
+    "uptimePercent": 99.36,
+    "latencyP95Ms": 287,
+    "requestCount": 1992
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-07-07",
+    "status": "healthy",
+    "uptimePercent": 99.88,
+    "latencyP95Ms": 104,
+    "requestCount": 1577
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-07-08",
+    "status": "degraded",
+    "uptimePercent": 98.23,
+    "latencyP95Ms": 973,
+    "requestCount": 1166
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-07-09",
+    "status": "healthy",
+    "uptimePercent": 99.94,
+    "latencyP95Ms": 231,
+    "requestCount": 1740
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-07-10",
+    "status": "healthy",
+    "uptimePercent": 99,
+    "latencyP95Ms": 295,
+    "requestCount": 1386
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-07-11",
+    "status": "degraded",
+    "uptimePercent": 98.93,
+    "latencyP95Ms": 716,
+    "requestCount": 1508
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-07-12",
+    "status": "healthy",
+    "uptimePercent": 99.56,
+    "latencyP95Ms": 193,
+    "requestCount": 1685
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-07-13",
+    "status": "healthy",
+    "uptimePercent": 99.54,
+    "latencyP95Ms": 247,
+    "requestCount": 170
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-07-14",
+    "status": "healthy",
+    "uptimePercent": 99.09,
+    "latencyP95Ms": 215,
+    "requestCount": 1266
+  },
+  {
+    "systemId": "ext-centree",
+    "date": "2026-07-15",
+    "status": "healthy",
+    "uptimePercent": 99.79,
+    "latencyP95Ms": 338,
+    "requestCount": 1186
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-04-16",
+    "status": "degraded",
+    "uptimePercent": 95.32,
+    "latencyP95Ms": 494,
+    "requestCount": 366
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-04-17",
+    "status": "healthy",
+    "uptimePercent": 99.83,
+    "latencyP95Ms": 235,
+    "requestCount": 1489
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-04-18",
+    "status": "healthy",
+    "uptimePercent": 99.29,
+    "latencyP95Ms": 371,
+    "requestCount": 1064
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-04-19",
+    "status": "healthy",
+    "uptimePercent": 99.76,
+    "latencyP95Ms": 332,
+    "requestCount": 540
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-04-20",
+    "status": "healthy",
+    "uptimePercent": 99.44,
+    "latencyP95Ms": 126,
+    "requestCount": 1789
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-04-21",
+    "status": "healthy",
+    "uptimePercent": 99.58,
+    "latencyP95Ms": 233,
+    "requestCount": 424
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-04-22",
+    "status": "healthy",
+    "uptimePercent": 99.45,
+    "latencyP95Ms": 247,
+    "requestCount": 1840
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-04-23",
+    "status": "healthy",
+    "uptimePercent": 99.01,
+    "latencyP95Ms": 366,
+    "requestCount": 1629
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-04-24",
+    "status": "healthy",
+    "uptimePercent": 99.19,
+    "latencyP95Ms": 149,
+    "requestCount": 1062
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-04-25",
+    "status": "healthy",
+    "uptimePercent": 99.11,
+    "latencyP95Ms": 271,
+    "requestCount": 909
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-04-26",
+    "status": "degraded",
+    "uptimePercent": 96.69,
+    "latencyP95Ms": 495,
+    "requestCount": 1823
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-04-27",
+    "status": "healthy",
+    "uptimePercent": 99.42,
+    "latencyP95Ms": 368,
+    "requestCount": 1322
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-04-28",
+    "status": "healthy",
+    "uptimePercent": 99.09,
+    "latencyP95Ms": 148,
+    "requestCount": 1818
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-04-29",
+    "status": "healthy",
+    "uptimePercent": 99.65,
+    "latencyP95Ms": 167,
+    "requestCount": 1388
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-04-30",
+    "status": "healthy",
+    "uptimePercent": 99.69,
+    "latencyP95Ms": 147,
+    "requestCount": 775
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-05-01",
+    "status": "healthy",
+    "uptimePercent": 99.73,
+    "latencyP95Ms": 149,
+    "requestCount": 1397
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-05-02",
+    "status": "healthy",
+    "uptimePercent": 99.25,
+    "latencyP95Ms": 129,
+    "requestCount": 266
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-05-03",
+    "status": "healthy",
+    "uptimePercent": 99.49,
+    "latencyP95Ms": 201,
+    "requestCount": 1885
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-05-04",
+    "status": "healthy",
+    "uptimePercent": 99.58,
+    "latencyP95Ms": 219,
+    "requestCount": 1477
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-05-05",
+    "status": "healthy",
+    "uptimePercent": 99.87,
+    "latencyP95Ms": 233,
+    "requestCount": 645
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-05-06",
+    "status": "healthy",
+    "uptimePercent": 99.63,
+    "latencyP95Ms": 351,
+    "requestCount": 1135
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-05-07",
+    "status": "healthy",
+    "uptimePercent": 99.55,
+    "latencyP95Ms": 200,
+    "requestCount": 1042
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-05-08",
+    "status": "healthy",
+    "uptimePercent": 99.34,
+    "latencyP95Ms": 359,
+    "requestCount": 1746
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-05-09",
+    "status": "healthy",
+    "uptimePercent": 99.08,
+    "latencyP95Ms": 237,
+    "requestCount": 1787
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-05-10",
+    "status": "healthy",
+    "uptimePercent": 99.85,
+    "latencyP95Ms": 159,
+    "requestCount": 185
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-05-11",
+    "status": "healthy",
+    "uptimePercent": 99.76,
+    "latencyP95Ms": 374,
+    "requestCount": 327
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-05-12",
+    "status": "healthy",
+    "uptimePercent": 99.42,
+    "latencyP95Ms": 286,
+    "requestCount": 260
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-05-13",
+    "status": "healthy",
+    "uptimePercent": 99.07,
+    "latencyP95Ms": 84,
+    "requestCount": 157
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-05-14",
+    "status": "healthy",
+    "uptimePercent": 99.38,
+    "latencyP95Ms": 319,
+    "requestCount": 252
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-05-15",
+    "status": "healthy",
+    "uptimePercent": 99.8,
+    "latencyP95Ms": 101,
+    "requestCount": 1995
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-05-16",
+    "status": "healthy",
+    "uptimePercent": 99.59,
+    "latencyP95Ms": 223,
+    "requestCount": 205
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-05-17",
+    "status": "healthy",
+    "uptimePercent": 99.39,
+    "latencyP95Ms": 153,
+    "requestCount": 1697
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-05-18",
+    "status": "healthy",
+    "uptimePercent": 99.26,
+    "latencyP95Ms": 267,
+    "requestCount": 1197
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-05-19",
+    "status": "healthy",
+    "uptimePercent": 99.46,
+    "latencyP95Ms": 242,
+    "requestCount": 1635
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-05-20",
+    "status": "healthy",
+    "uptimePercent": 99.57,
+    "latencyP95Ms": 275,
+    "requestCount": 1540
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-05-21",
+    "status": "healthy",
+    "uptimePercent": 99.91,
+    "latencyP95Ms": 188,
+    "requestCount": 288
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-05-22",
+    "status": "degraded",
+    "uptimePercent": 97.33,
+    "latencyP95Ms": 1444,
+    "requestCount": 1650
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-05-23",
+    "status": "healthy",
+    "uptimePercent": 99.27,
+    "latencyP95Ms": 347,
+    "requestCount": 1540
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-05-24",
+    "status": "healthy",
+    "uptimePercent": 99.71,
+    "latencyP95Ms": 230,
+    "requestCount": 1848
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-05-25",
+    "status": "healthy",
+    "uptimePercent": 99.97,
+    "latencyP95Ms": 334,
+    "requestCount": 1131
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-05-26",
+    "status": "healthy",
+    "uptimePercent": 99.68,
+    "latencyP95Ms": 161,
+    "requestCount": 1620
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-05-27",
+    "status": "healthy",
+    "uptimePercent": 99.01,
+    "latencyP95Ms": 183,
+    "requestCount": 1004
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-05-28",
+    "status": "healthy",
+    "uptimePercent": 99.15,
+    "latencyP95Ms": 291,
+    "requestCount": 262
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-05-29",
+    "status": "healthy",
+    "uptimePercent": 99.9,
+    "latencyP95Ms": 394,
+    "requestCount": 270
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-05-30",
+    "status": "healthy",
+    "uptimePercent": 99.79,
+    "latencyP95Ms": 93,
+    "requestCount": 969
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-05-31",
+    "status": "healthy",
+    "uptimePercent": 99.11,
+    "latencyP95Ms": 288,
+    "requestCount": 710
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-06-01",
+    "status": "healthy",
+    "uptimePercent": 99.18,
+    "latencyP95Ms": 130,
+    "requestCount": 997
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-06-02",
+    "status": "healthy",
+    "uptimePercent": 99.09,
+    "latencyP95Ms": 276,
+    "requestCount": 1610
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-06-03",
+    "status": "healthy",
+    "uptimePercent": 99.44,
+    "latencyP95Ms": 365,
+    "requestCount": 185
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-06-04",
+    "status": "healthy",
+    "uptimePercent": 99.54,
+    "latencyP95Ms": 185,
+    "requestCount": 1644
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-06-05",
+    "status": "degraded",
+    "uptimePercent": 98.75,
+    "latencyP95Ms": 812,
+    "requestCount": 1926
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-06-06",
+    "status": "healthy",
+    "uptimePercent": 99.32,
+    "latencyP95Ms": 294,
+    "requestCount": 502
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-06-07",
+    "status": "healthy",
+    "uptimePercent": 99.17,
+    "latencyP95Ms": 292,
+    "requestCount": 1189
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-06-08",
+    "status": "healthy",
+    "uptimePercent": 99.34,
+    "latencyP95Ms": 238,
+    "requestCount": 958
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-06-09",
+    "status": "healthy",
+    "uptimePercent": 99.13,
+    "latencyP95Ms": 390,
+    "requestCount": 1184
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-06-10",
+    "status": "healthy",
+    "uptimePercent": 99.98,
+    "latencyP95Ms": 93,
+    "requestCount": 611
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-06-11",
+    "status": "healthy",
+    "uptimePercent": 99.36,
+    "latencyP95Ms": 168,
+    "requestCount": 627
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-06-12",
+    "status": "healthy",
+    "uptimePercent": 99.5,
+    "latencyP95Ms": 200,
+    "requestCount": 208
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-06-13",
+    "status": "healthy",
+    "uptimePercent": 99.7,
+    "latencyP95Ms": 228,
+    "requestCount": 1208
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-06-14",
+    "status": "healthy",
+    "uptimePercent": 99.67,
+    "latencyP95Ms": 157,
+    "requestCount": 775
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-06-15",
+    "status": "healthy",
+    "uptimePercent": 99.54,
+    "latencyP95Ms": 238,
+    "requestCount": 403
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-06-16",
+    "status": "healthy",
+    "uptimePercent": 99.82,
+    "latencyP95Ms": 389,
+    "requestCount": 916
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-06-17",
+    "status": "degraded",
+    "uptimePercent": 98.38,
+    "latencyP95Ms": 997,
+    "requestCount": 1111
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-06-18",
+    "status": "healthy",
+    "uptimePercent": 99.84,
+    "latencyP95Ms": 101,
+    "requestCount": 207
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-06-19",
+    "status": "healthy",
+    "uptimePercent": 99.35,
+    "latencyP95Ms": 147,
+    "requestCount": 1029
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-06-20",
+    "status": "healthy",
+    "uptimePercent": 99.78,
+    "latencyP95Ms": 203,
+    "requestCount": 1701
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-06-21",
+    "status": "healthy",
+    "uptimePercent": 99.7,
+    "latencyP95Ms": 87,
+    "requestCount": 789
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-06-22",
+    "status": "healthy",
+    "uptimePercent": 99.91,
+    "latencyP95Ms": 312,
+    "requestCount": 1510
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-06-23",
+    "status": "healthy",
+    "uptimePercent": 99.77,
+    "latencyP95Ms": 175,
+    "requestCount": 1439
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-06-24",
+    "status": "healthy",
+    "uptimePercent": 99.81,
+    "latencyP95Ms": 220,
+    "requestCount": 1456
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-06-25",
+    "status": "healthy",
+    "uptimePercent": 99.2,
+    "latencyP95Ms": 381,
+    "requestCount": 659
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-06-26",
+    "status": "healthy",
+    "uptimePercent": 99.17,
+    "latencyP95Ms": 347,
+    "requestCount": 1086
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-06-27",
+    "status": "healthy",
+    "uptimePercent": 99.2,
+    "latencyP95Ms": 262,
+    "requestCount": 1005
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-06-28",
+    "status": "healthy",
+    "uptimePercent": 99.99,
+    "latencyP95Ms": 217,
+    "requestCount": 740
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-06-29",
+    "status": "healthy",
+    "uptimePercent": 99.42,
+    "latencyP95Ms": 193,
+    "requestCount": 882
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-06-30",
+    "status": "healthy",
+    "uptimePercent": 99.45,
+    "latencyP95Ms": 258,
+    "requestCount": 674
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-07-01",
+    "status": "healthy",
+    "uptimePercent": 99.35,
+    "latencyP95Ms": 356,
+    "requestCount": 1364
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-07-02",
+    "status": "healthy",
+    "uptimePercent": 99.63,
+    "latencyP95Ms": 194,
+    "requestCount": 110
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-07-03",
+    "status": "healthy",
+    "uptimePercent": 99.74,
+    "latencyP95Ms": 90,
+    "requestCount": 56
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-07-04",
+    "status": "healthy",
+    "uptimePercent": 99.59,
+    "latencyP95Ms": 158,
+    "requestCount": 364
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-07-05",
+    "status": "healthy",
+    "uptimePercent": 99.86,
+    "latencyP95Ms": 280,
+    "requestCount": 1039
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-07-06",
+    "status": "healthy",
+    "uptimePercent": 99.97,
+    "latencyP95Ms": 252,
+    "requestCount": 1909
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-07-07",
+    "status": "healthy",
+    "uptimePercent": 99.91,
+    "latencyP95Ms": 169,
+    "requestCount": 1417
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-07-08",
+    "status": "degraded",
+    "uptimePercent": 97.23,
+    "latencyP95Ms": 456,
+    "requestCount": 1671
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-07-09",
+    "status": "healthy",
+    "uptimePercent": 99.13,
+    "latencyP95Ms": 181,
+    "requestCount": 1540
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-07-10",
+    "status": "healthy",
+    "uptimePercent": 99.3,
+    "latencyP95Ms": 260,
+    "requestCount": 499
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-07-11",
+    "status": "healthy",
+    "uptimePercent": 99.42,
+    "latencyP95Ms": 128,
+    "requestCount": 613
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-07-12",
+    "status": "healthy",
+    "uptimePercent": 99.96,
+    "latencyP95Ms": 239,
+    "requestCount": 464
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-07-13",
+    "status": "healthy",
+    "uptimePercent": 99.78,
+    "latencyP95Ms": 214,
+    "requestCount": 1390
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-07-14",
+    "status": "healthy",
+    "uptimePercent": 99.95,
+    "latencyP95Ms": 144,
+    "requestCount": 451
+  },
+  {
+    "systemId": "ext-scibite",
+    "date": "2026-07-15",
+    "status": "healthy",
+    "uptimePercent": 99.13,
+    "latencyP95Ms": 181,
+    "requestCount": 1777
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-04-16",
+    "status": "degraded",
+    "uptimePercent": 95.02,
+    "latencyP95Ms": 1319,
+    "requestCount": 1015
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-04-17",
+    "status": "healthy",
+    "uptimePercent": 99.78,
+    "latencyP95Ms": 81,
+    "requestCount": 1286
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-04-18",
+    "status": "healthy",
+    "uptimePercent": 99.35,
+    "latencyP95Ms": 282,
+    "requestCount": 1890
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-04-19",
+    "status": "healthy",
+    "uptimePercent": 99.57,
+    "latencyP95Ms": 107,
+    "requestCount": 1386
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-04-20",
+    "status": "healthy",
+    "uptimePercent": 99.4,
+    "latencyP95Ms": 176,
+    "requestCount": 1265
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-04-21",
+    "status": "healthy",
+    "uptimePercent": 99.21,
+    "latencyP95Ms": 356,
+    "requestCount": 1991
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-04-22",
+    "status": "healthy",
+    "uptimePercent": 99.06,
+    "latencyP95Ms": 113,
+    "requestCount": 1129
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-04-23",
+    "status": "healthy",
+    "uptimePercent": 99.02,
+    "latencyP95Ms": 137,
+    "requestCount": 940
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-04-24",
+    "status": "healthy",
+    "uptimePercent": 99.63,
+    "latencyP95Ms": 367,
+    "requestCount": 1222
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-04-25",
+    "status": "healthy",
+    "uptimePercent": 99.22,
+    "latencyP95Ms": 179,
+    "requestCount": 721
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-04-26",
+    "status": "degraded",
+    "uptimePercent": 96.67,
+    "latencyP95Ms": 1200,
+    "requestCount": 1395
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-04-27",
+    "status": "healthy",
+    "uptimePercent": 99.08,
+    "latencyP95Ms": 162,
+    "requestCount": 1465
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-04-28",
+    "status": "healthy",
+    "uptimePercent": 99.61,
+    "latencyP95Ms": 266,
+    "requestCount": 1893
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-04-29",
+    "status": "healthy",
+    "uptimePercent": 99.58,
+    "latencyP95Ms": 173,
+    "requestCount": 1999
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-04-30",
+    "status": "healthy",
+    "uptimePercent": 99.17,
+    "latencyP95Ms": 82,
+    "requestCount": 1019
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-05-01",
+    "status": "healthy",
+    "uptimePercent": 99.81,
+    "latencyP95Ms": 371,
+    "requestCount": 235
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-05-02",
+    "status": "healthy",
+    "uptimePercent": 99.35,
+    "latencyP95Ms": 218,
+    "requestCount": 1155
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-05-03",
+    "status": "healthy",
+    "uptimePercent": 99.38,
+    "latencyP95Ms": 385,
+    "requestCount": 1524
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-05-04",
+    "status": "healthy",
+    "uptimePercent": 99.32,
+    "latencyP95Ms": 167,
+    "requestCount": 1164
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-05-05",
+    "status": "healthy",
+    "uptimePercent": 99.9,
+    "latencyP95Ms": 102,
+    "requestCount": 511
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-05-06",
+    "status": "healthy",
+    "uptimePercent": 99.59,
+    "latencyP95Ms": 378,
+    "requestCount": 1741
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-05-07",
+    "status": "healthy",
+    "uptimePercent": 99.63,
+    "latencyP95Ms": 283,
+    "requestCount": 846
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-05-08",
+    "status": "healthy",
+    "uptimePercent": 99.91,
+    "latencyP95Ms": 104,
+    "requestCount": 512
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-05-09",
+    "status": "healthy",
+    "uptimePercent": 99.99,
+    "latencyP95Ms": 311,
+    "requestCount": 1862
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-05-10",
+    "status": "healthy",
+    "uptimePercent": 99.97,
+    "latencyP95Ms": 232,
+    "requestCount": 797
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-05-11",
+    "status": "healthy",
+    "uptimePercent": 99.77,
+    "latencyP95Ms": 307,
+    "requestCount": 828
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-05-12",
+    "status": "healthy",
+    "uptimePercent": 99.28,
+    "latencyP95Ms": 325,
+    "requestCount": 1417
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-05-13",
+    "status": "healthy",
+    "uptimePercent": 99.92,
+    "latencyP95Ms": 383,
+    "requestCount": 64
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-05-14",
+    "status": "healthy",
+    "uptimePercent": 99.47,
+    "latencyP95Ms": 256,
+    "requestCount": 1676
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-05-15",
+    "status": "healthy",
+    "uptimePercent": 99.78,
+    "latencyP95Ms": 172,
+    "requestCount": 1368
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-05-16",
+    "status": "healthy",
+    "uptimePercent": 99.53,
+    "latencyP95Ms": 310,
+    "requestCount": 636
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-05-17",
+    "status": "healthy",
+    "uptimePercent": 99.66,
+    "latencyP95Ms": 346,
+    "requestCount": 186
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-05-18",
+    "status": "healthy",
+    "uptimePercent": 99.14,
+    "latencyP95Ms": 382,
+    "requestCount": 870
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-05-19",
+    "status": "healthy",
+    "uptimePercent": 99.4,
+    "latencyP95Ms": 386,
+    "requestCount": 769
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-05-20",
+    "status": "healthy",
+    "uptimePercent": 99.06,
+    "latencyP95Ms": 107,
+    "requestCount": 599
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-05-21",
+    "status": "healthy",
+    "uptimePercent": 99.78,
+    "latencyP95Ms": 161,
+    "requestCount": 1192
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-05-22",
+    "status": "down",
+    "uptimePercent": 88.9,
+    "latencyP95Ms": 1947,
+    "requestCount": 745
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-05-23",
+    "status": "healthy",
+    "uptimePercent": 99.37,
+    "latencyP95Ms": 243,
+    "requestCount": 973
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-05-24",
+    "status": "healthy",
+    "uptimePercent": 99.61,
+    "latencyP95Ms": 228,
+    "requestCount": 1657
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-05-25",
+    "status": "healthy",
+    "uptimePercent": 100,
+    "latencyP95Ms": 295,
+    "requestCount": 216
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-05-26",
+    "status": "healthy",
+    "uptimePercent": 99.63,
+    "latencyP95Ms": 274,
+    "requestCount": 464
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-05-27",
+    "status": "down",
+    "uptimePercent": 92.96,
+    "latencyP95Ms": 3828,
+    "requestCount": 317
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-05-28",
+    "status": "healthy",
+    "uptimePercent": 99.77,
+    "latencyP95Ms": 338,
+    "requestCount": 839
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-05-29",
+    "status": "healthy",
+    "uptimePercent": 99.83,
+    "latencyP95Ms": 356,
+    "requestCount": 287
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-05-30",
+    "status": "healthy",
+    "uptimePercent": 99.82,
+    "latencyP95Ms": 159,
+    "requestCount": 725
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-05-31",
+    "status": "healthy",
+    "uptimePercent": 99.6,
+    "latencyP95Ms": 308,
+    "requestCount": 1927
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-06-01",
+    "status": "healthy",
+    "uptimePercent": 99.3,
+    "latencyP95Ms": 277,
+    "requestCount": 1505
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-06-02",
+    "status": "healthy",
+    "uptimePercent": 99.36,
+    "latencyP95Ms": 325,
+    "requestCount": 1959
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-06-03",
+    "status": "healthy",
+    "uptimePercent": 99.81,
+    "latencyP95Ms": 84,
+    "requestCount": 1180
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-06-04",
+    "status": "degraded",
+    "uptimePercent": 98.49,
+    "latencyP95Ms": 539,
+    "requestCount": 185
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-06-05",
+    "status": "degraded",
+    "uptimePercent": 95.68,
+    "latencyP95Ms": 670,
+    "requestCount": 259
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-06-06",
+    "status": "healthy",
+    "uptimePercent": 99.76,
+    "latencyP95Ms": 389,
+    "requestCount": 646
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-06-07",
+    "status": "healthy",
+    "uptimePercent": 99.6,
+    "latencyP95Ms": 81,
+    "requestCount": 1704
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-06-08",
+    "status": "healthy",
+    "uptimePercent": 99.65,
+    "latencyP95Ms": 283,
+    "requestCount": 1653
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-06-09",
+    "status": "healthy",
+    "uptimePercent": 99.47,
+    "latencyP95Ms": 367,
+    "requestCount": 948
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-06-10",
+    "status": "healthy",
+    "uptimePercent": 99.25,
+    "latencyP95Ms": 140,
+    "requestCount": 577
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-06-11",
+    "status": "healthy",
+    "uptimePercent": 99.78,
+    "latencyP95Ms": 245,
+    "requestCount": 549
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-06-12",
+    "status": "healthy",
+    "uptimePercent": 99.62,
+    "latencyP95Ms": 280,
+    "requestCount": 576
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-06-13",
+    "status": "healthy",
+    "uptimePercent": 99.5,
+    "latencyP95Ms": 230,
+    "requestCount": 1829
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-06-14",
+    "status": "healthy",
+    "uptimePercent": 99.35,
+    "latencyP95Ms": 113,
+    "requestCount": 166
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-06-15",
+    "status": "healthy",
+    "uptimePercent": 99,
+    "latencyP95Ms": 399,
+    "requestCount": 886
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-06-16",
+    "status": "healthy",
+    "uptimePercent": 99.36,
+    "latencyP95Ms": 240,
+    "requestCount": 1539
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-06-17",
+    "status": "healthy",
+    "uptimePercent": 99.02,
+    "latencyP95Ms": 300,
+    "requestCount": 605
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-06-18",
+    "status": "healthy",
+    "uptimePercent": 99.18,
+    "latencyP95Ms": 159,
+    "requestCount": 366
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-06-19",
+    "status": "down",
+    "uptimePercent": 73.23,
+    "latencyP95Ms": 2994,
+    "requestCount": 283
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-06-20",
+    "status": "healthy",
+    "uptimePercent": 99.83,
+    "latencyP95Ms": 335,
+    "requestCount": 1947
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-06-21",
+    "status": "degraded",
+    "uptimePercent": 96.88,
+    "latencyP95Ms": 727,
+    "requestCount": 1061
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-06-22",
+    "status": "degraded",
+    "uptimePercent": 97.4,
+    "latencyP95Ms": 901,
+    "requestCount": 1278
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-06-23",
+    "status": "healthy",
+    "uptimePercent": 99.96,
+    "latencyP95Ms": 92,
+    "requestCount": 1433
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-06-24",
+    "status": "healthy",
+    "uptimePercent": 99.21,
+    "latencyP95Ms": 113,
+    "requestCount": 1046
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-06-25",
+    "status": "degraded",
+    "uptimePercent": 98.55,
+    "latencyP95Ms": 527,
+    "requestCount": 1337
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-06-26",
+    "status": "healthy",
+    "uptimePercent": 99.81,
+    "latencyP95Ms": 164,
+    "requestCount": 1435
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-06-27",
+    "status": "healthy",
+    "uptimePercent": 99.35,
+    "latencyP95Ms": 146,
+    "requestCount": 1865
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-06-28",
+    "status": "healthy",
+    "uptimePercent": 99.77,
+    "latencyP95Ms": 110,
+    "requestCount": 1248
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-06-29",
+    "status": "healthy",
+    "uptimePercent": 99.55,
+    "latencyP95Ms": 87,
+    "requestCount": 824
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-06-30",
+    "status": "healthy",
+    "uptimePercent": 99.32,
+    "latencyP95Ms": 353,
+    "requestCount": 1845
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-07-01",
+    "status": "healthy",
+    "uptimePercent": 99.77,
+    "latencyP95Ms": 252,
+    "requestCount": 1976
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-07-02",
+    "status": "healthy",
+    "uptimePercent": 99.66,
+    "latencyP95Ms": 364,
+    "requestCount": 1880
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-07-03",
+    "status": "healthy",
+    "uptimePercent": 99.42,
+    "latencyP95Ms": 258,
+    "requestCount": 114
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-07-04",
+    "status": "healthy",
+    "uptimePercent": 99.02,
+    "latencyP95Ms": 299,
+    "requestCount": 997
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-07-05",
+    "status": "healthy",
+    "uptimePercent": 99.23,
+    "latencyP95Ms": 396,
+    "requestCount": 1452
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-07-06",
+    "status": "healthy",
+    "uptimePercent": 99.13,
+    "latencyP95Ms": 188,
+    "requestCount": 1423
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-07-07",
+    "status": "degraded",
+    "uptimePercent": 97.45,
+    "latencyP95Ms": 1212,
+    "requestCount": 1770
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-07-08",
+    "status": "healthy",
+    "uptimePercent": 99.24,
+    "latencyP95Ms": 350,
+    "requestCount": 115
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-07-09",
+    "status": "healthy",
+    "uptimePercent": 99.61,
+    "latencyP95Ms": 269,
+    "requestCount": 704
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-07-10",
+    "status": "healthy",
+    "uptimePercent": 99.46,
+    "latencyP95Ms": 149,
+    "requestCount": 793
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-07-11",
+    "status": "healthy",
+    "uptimePercent": 99.64,
+    "latencyP95Ms": 103,
+    "requestCount": 1995
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-07-12",
+    "status": "healthy",
+    "uptimePercent": 99.76,
+    "latencyP95Ms": 138,
+    "requestCount": 1196
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-07-13",
+    "status": "healthy",
+    "uptimePercent": 99.06,
+    "latencyP95Ms": 221,
+    "requestCount": 1290
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-07-14",
+    "status": "healthy",
+    "uptimePercent": 99.25,
+    "latencyP95Ms": 298,
+    "requestCount": 796
+  },
+  {
+    "systemId": "ext-termite",
+    "date": "2026-07-15",
+    "status": "healthy",
+    "uptimePercent": 99.58,
+    "latencyP95Ms": 294,
+    "requestCount": 177
+  }
+]

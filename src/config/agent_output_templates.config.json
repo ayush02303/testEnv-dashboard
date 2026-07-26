@@ -1,0 +1,66 @@
+{
+  "templates": [
+    {
+      "agentId": "agt-ingestion",
+      "fields": [
+        { "label": "Detected Format", "kind": "enum", "options": ["Word", "PDF", "SPL", "XML", "Custom XML", "Artwork Files"] },
+        { "label": "OCR Confidence", "kind": "percent", "min": 88, "max": 100 },
+        { "label": "Sensitive Data Scan", "kind": "enum", "options": ["clear", "clear", "clear", "flagged"] },
+        { "label": "Language Detected", "kind": "enum", "options": ["en-US", "en-GB", "de-DE", "fr-FR", "es-ES"] }
+      ]
+    },
+    {
+      "agentId": "agt-classifier",
+      "fields": [
+        { "label": "Content Type Detected", "kind": "enum", "options": ["Package Insert", "Patient Leaflet", "Prescribing Information", "Summary of Product Characteristics"] },
+        { "label": "Classification Confidence", "kind": "percent", "min": 80, "max": 99 }
+      ]
+    },
+    {
+      "agentId": "agt-extractor",
+      "fields": [
+        { "label": "Fields Extracted", "kind": "count", "min": 12, "max": 86 },
+        { "label": "Extraction Completeness", "kind": "percent", "min": 75, "max": 99 },
+        { "label": "Low-Confidence Fields Flagged", "kind": "count", "min": 0, "max": 6 }
+      ]
+    },
+    {
+      "agentId": "agt-mapper",
+      "fields": [
+        { "label": "ePI Sections Mapped", "kind": "count", "min": 4, "max": 18 },
+        { "label": "Mapping Confidence", "kind": "percent", "min": 78, "max": 98 },
+        { "label": "Unmapped Fields", "kind": "count", "min": 0, "max": 4 }
+      ]
+    },
+    {
+      "agentId": "agt-coder",
+      "fields": [
+        { "label": "Coded Terms Resolved", "kind": "count", "min": 8, "max": 64 },
+        { "label": "Ontology Hit Rate", "kind": "percent", "min": 70, "max": 99 },
+        { "label": "External System Used", "kind": "enum", "options": ["CENTree", "SciBite", "Termite"] }
+      ]
+    },
+    {
+      "agentId": "agt-assembler",
+      "fields": [
+        { "label": "Fidelity Score", "kind": "percent", "min": 85, "max": 100 },
+        { "label": "FHIR Structural Validation", "kind": "enum", "options": ["passed", "passed", "passed", "failed"] },
+        { "label": "Provenance Record Written", "kind": "enum", "options": ["yes"] }
+      ]
+    },
+    {
+      "agentId": "agt-reporting",
+      "fields": [
+        { "label": "FHIR Store Status", "kind": "enum", "options": ["draft published"] },
+        { "label": "SMEs Notified", "kind": "count", "min": 1, "max": 4 }
+      ]
+    },
+    {
+      "agentId": "agt-disposition",
+      "fields": [
+        { "label": "Reprocessing Attempt", "kind": "count", "min": 1, "max": 2 },
+        { "label": "Routed Back To", "kind": "text", "text": ["Ingestion & Intake Quality Gate"] }
+      ]
+    }
+  ]
+}

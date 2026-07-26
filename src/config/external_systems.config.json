@@ -1,0 +1,25 @@
+{
+  "systems": [
+    {
+      "id": "ext-centree",
+      "name": "CENTree",
+      "vendor": "IQVIA / MedDRA hosting",
+      "purpose": "Hosts and serves curated clinical terminology hierarchies consumed by the Coder Agent during regulatory/clinical coding.",
+      "appliesToAgentIds": ["agt-coder"]
+    },
+    {
+      "id": "ext-scibite",
+      "name": "SciBite",
+      "vendor": "Elsevier",
+      "purpose": "Provides ontology-driven named entity recognition and semantic tagging for scientific and clinical terms during coding.",
+      "appliesToAgentIds": ["agt-coder"]
+    },
+    {
+      "id": "ext-termite",
+      "name": "Termite",
+      "vendor": "SciBite",
+      "purpose": "Text-mining engine used by the Coder Agent to identify and normalize clinical/regulatory terms against controlled vocabularies.",
+      "appliesToAgentIds": ["agt-coder"]
+    }
+  ]
+}

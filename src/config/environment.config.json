@@ -1,0 +1,8 @@
+{
+  "current": "qa",
+  "environments": {
+    "dev": { "label": "Development", "color": "#64748b" },
+    "qa": { "label": "QA", "color": "#d97706" },
+    "prod": { "label": "Production", "color": "#059669" }
+  }
+}

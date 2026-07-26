@@ -1,0 +1,29 @@
+{
+  "layers": [
+    {
+      "id": "model-and-data",
+      "label": "Model & Data",
+      "description": "KPIs spanning the underlying models and data assets that agents read from and write to."
+    },
+    {
+      "id": "pipeline",
+      "label": "Pipeline",
+      "description": "KPIs tracking the flow of documents through agent stages and HITL gates, including quarantine and disposition rates."
+    },
+    {
+      "id": "output",
+      "label": "Output",
+      "description": "KPIs measuring the quality and fidelity of generated ePI bundles against golden baselines and FHIR structural requirements."
+    },
+    {
+      "id": "operational",
+      "label": "Operational",
+      "description": "KPIs covering infrastructure and external-system health that the pipeline depends on to run reliably."
+    },
+    {
+      "id": "governance",
+      "label": "Governance",
+      "description": "KPIs supporting audit, provenance, and role-based evidence review across the pipeline."
+    }
+  ]
+}

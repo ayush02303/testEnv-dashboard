@@ -1,0 +1,100 @@
+{
+  "agents": [
+    {
+      "id": "agt-ingestion",
+      "name": "Ingestion & Intake Quality Gate Agent",
+      "description": "Picks up source files (Word, PDF, SPL, XML, Custom XML, Artwork) from GCS, uses the Gemini API to parse documents, scans for sensitive data and language, and enforces the fit-for-purpose gate (OCR confidence >= 95%) before admitting a document to the pipeline.",
+      "model": "vertex-ai/gemini-1.5-pro-002",
+      "maturityTags": ["expert"],
+      "agiLevel": { "code": "L3-L4", "label": "Expert+" },
+      "autonomyRisk": { "code": "L4", "role": "Expert", "riskTier": "maximum" },
+      "version": "2.1.0",
+      "owner": "ePI Platform Team",
+      "status": "active"
+    },
+    {
+      "id": "agt-classifier",
+      "name": "Classification Agent",
+      "description": "Classifies the ingested document to determine its ePI content type and downstream extraction path.",
+      "model": "vertex-ai/gemini-1.5-flash-002",
+      "maturityTags": ["expert"],
+      "agiLevel": { "code": "L1", "label": "Emerging" },
+      "autonomyRisk": { "code": "L1", "role": "Tool", "riskTier": "low" },
+      "version": "1.6.0",
+      "owner": "ePI Platform Team",
+      "status": "active"
+    },
+    {
+      "id": "agt-extractor",
+      "name": "Extractor Agent",
+      "description": "Extracts structured and narrative data from the classified document for downstream mapping.",
+      "model": "vertex-ai/gemini-1.5-pro-002",
+      "maturityTags": ["competent", "expert"],
+      "agiLevel": { "code": "L1-L2", "label": "Emerging+" },
+      "autonomyRisk": { "code": "L2", "role": "Consultant", "riskTier": "medium" },
+      "version": "1.9.2",
+      "owner": "ePI Platform Team",
+      "status": "active"
+    },
+    {
+      "id": "agt-mapper",
+      "name": "Mapper Agent",
+      "description": "Aligns extracted data with the target ePI structure prior to clinical/regulatory coding.",
+      "model": "vertex-ai/gemini-1.5-pro-002",
+      "maturityTags": ["competent"],
+      "agiLevel": { "code": "L2", "label": "Competent" },
+      "autonomyRisk": { "code": "L3", "role": "Collaborator", "riskTier": "medium-high" },
+      "version": "1.4.1",
+      "owner": "ePI Platform Team",
+      "status": "active"
+    },
+    {
+      "id": "agt-coder",
+      "name": "Coder Agent",
+      "description": "Performs clinical and regulatory coding by connecting to CENTree, SciBite, and Termite ontology services.",
+      "model": "vertex-ai/gemini-1.5-pro-002",
+      "maturityTags": ["expert"],
+      "agiLevel": { "code": "L3", "label": "Expert" },
+      "autonomyRisk": { "code": "L4", "role": "Expert", "riskTier": "critical" },
+      "version": "2.3.0",
+      "owner": "Ontology & Terminology Team",
+      "status": "active"
+    },
+    {
+      "id": "agt-assembler",
+      "name": "Assembler Agent",
+      "description": "Builds the ePI bundle as a provenance record capturing the target bundle, source document, and model/prompt used, written together as a single transaction. Runs FHIR structural validation and fidelity QC (zero-modification difference score against a golden baseline) before handing off to Reporting.",
+      "model": "vertex-ai/gemini-1.5-pro-002",
+      "maturityTags": ["exceptional"],
+      "agiLevel": { "code": "L3-L4", "label": "Expert+" },
+      "autonomyRisk": { "code": "L4", "role": "Expert", "riskTier": "maximum" },
+      "version": "3.0.0",
+      "owner": "ePI Platform Team",
+      "status": "active"
+    },
+    {
+      "id": "agt-reporting",
+      "name": "Reporting Agent",
+      "description": "Publishes the assembled and validated bundle to the FHIR Store as a draft and notifies HITL Gate 2 SMEs for final review.",
+      "model": "vertex-ai/gemini-1.5-flash-002",
+      "maturityTags": ["expert"],
+      "agiLevel": { "code": "L3-L4", "label": "Expert+" },
+      "autonomyRisk": { "code": "L4", "role": "Expert", "riskTier": "maximum" },
+      "version": "1.5.0",
+      "owner": "ePI Platform Team",
+      "status": "active"
+    },
+    {
+      "id": "agt-disposition",
+      "name": "Disposition Agent",
+      "description": "Routes failed or disputed items back upstream for reprocessing. If reprocessing fails again, sends the item to the quarantine path for HITL review.",
+      "model": "vertex-ai/gemini-1.5-flash-002",
+      "maturityTags": ["competent"],
+      "agiLevel": { "code": "L3-L4", "label": "Expert+" },
+      "autonomyRisk": { "code": "L4", "role": "Expert", "riskTier": "maximum" },
+      "version": "1.2.0",
+      "owner": "ePI Platform Team",
+      "status": "active"
+    }
+  ]
+}
